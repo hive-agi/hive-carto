@@ -1,3 +1,5 @@
+<img src="doc/art/carto-banner.png" width="100%" alt="hive-carto: a map of code with a bee flying along a marked path">
+
 # hive-carto
 
 Code as data for Clojure, and an index of it. hive-carto scans a code base into
