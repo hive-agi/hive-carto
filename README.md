@@ -50,6 +50,18 @@ clojure -M:test:e2e      # the tests that start a JVM of their own
 
 The JVM needs `--add-modules=jdk.incubator.vector`; the `:test` alias sets it.
 
+<!-- addon-links:start -->
+## Connected addons
+
+Builds on [hive-knowledge](https://github.com/hive-agi/hive-knowledge).
+
+These addons build on it:
+
+- [hive-carto-flow](https://store.hive-mcp.com) (closed): Carto's operations as a timeline: every structural edit observed, presented and replayable in an editor vessel.
+
+The [whole graph](https://github.com/hive-agi/.github/blob/main/skills/hive-addons/references/graph.md) shows how all hive addons connect.
+<!-- addon-links:end -->
+
 ## License
 
 [MIT + No Capture License 1.1](LICENSE) (`LicenseRef-MITNC-1.1`). Source-available,
