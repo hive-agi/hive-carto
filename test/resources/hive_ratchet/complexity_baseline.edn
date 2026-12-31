@@ -61,7 +61,7 @@
   "src/hive_carto/artisan/carto/plan/alias.clj::remaining-bare-refs" {:nesting-depth 7}
   "src/hive_carto/artisan/carto/plan/kg_plan/move.clj::add-facts" {:arity 5}
   "src/hive_carto/artisan/carto/plan/ns_refs.clj::bare-symbol-refs" {:nesting-depth 7}
-  "src/hive_carto/artisan/carto/plan/ns_refs.clj::extract-ns-requires" {:body-loc 97, :cyclomatic 20}
+  "src/hive_carto/artisan/carto/plan/ns_refs.clj::extract-ns-requires" {:body-loc 96, :cyclomatic 20}
   "src/hive_carto/artisan/carto/plan/ns_refs.clj::strip-private-meta" {:nesting-depth 7}
   "src/hive_carto/artisan/carto/plan/resolve_qns.clj::resolve-qn-group" {:body-loc 72, :nesting-depth 8}
   "src/hive_carto/artisan/carto/read/callees.clj::batch-call-edges-by-qn" {:body-loc 128, :cyclomatic 20, :nesting-depth 7}
@@ -226,7 +226,7 @@
   "src/hive_carto/carto_editing/update_callers.clj::apply-ops-with-rollback!" {:cyclomatic 10, :nesting-depth 10}
   "src/hive_carto/carto_editing/update_callers.clj::plan-caller-updates" {:body-loc 53}
   "src/hive_carto/carto_editing/update_callers.clj::update-callers-requires!" {:body-loc 78, :nesting-depth 7}
-  "src/hive_carto/carto_editing/write_diff.clj::build-propagation-events" {:arity 5, :body-loc 50}
+  "src/hive_carto/carto_editing/write_diff.clj::build-propagation-events" {:arity 5, :body-loc 49}
   "src/hive_carto/carto_editing/write_diff.clj::resolve-fn-name-to-location*" {:body-loc 178, :cyclomatic 38, :nesting-depth 10}
   "src/hive_carto/carto_init.clj::make-addon" {:body-loc 79, :cyclomatic 11}
   "src/hive_carto/cartography/admission.clj::admit!" {:body-loc 66, :cyclomatic 11, :nesting-depth 7, :rebinding 1}
@@ -412,7 +412,7 @@
   "src/hive_carto/cartography/handlers/scan_run.clj::start-queue-heartbeat!" {:nesting-depth 7}
   "src/hive_carto/cartography/handlers/scan_state.clj::claim-if-idle!**" {:arity 6, :nesting-depth 8}
   "src/hive_carto/cartography/handlers/scan_state.clj::terminalize-failed!*" {:arity 5}
-  "src/hive_carto/cartography/handlers/scope_hint.clj::blind-scope-hint" {:body-loc 52}
+  "src/hive_carto/cartography/handlers/scope_hint.clj::blind-scope-hint" {:body-loc 51}
   "src/hive_carto/cartography/handlers/scope_hint.clj::scope-report" {:rebinding 1}
   "src/hive_carto/cartography/handlers/semantic_grep.clj::handle-semantic-grep" {:body-loc 53}
   "src/hive_carto/cartography/handlers/speculate.clj::coerce-branches" {:cyclomatic 10, :nesting-depth 7}
