@@ -1,0 +1,4 @@
+{:mismatch {:schema {:head-alias "mc" :head-name "=>" :text "(mc/=> foo [:=> [:cat :int] :int]) ; m/=>"} :require {:ns "malli.core" :as "mc"}}
+ :collision {:conflict {:require {:ns "malli.core" :as "m"} :reason :alias-collision}}
+ :refer {:conflict {:require {:ns "malli.core" :refer ["=>"]} :reason :alias-mismatch}}
+ :same {:schema {:head-alias "m" :head-name "=>" :text "(m/=> foo :int)"} :require {:ns "malli.core" :as "m"}}}

@@ -1,0 +1,10 @@
+{:watermarks #{:soft :gc-overhead-frac :hard},
+ :rebase-same "deps.edn",
+ :write-root [nil nil true],
+ :subdir ["src" nil nil],
+ :refusal [nil true nil],
+ :ignore false,
+ :filter ["src/a.clj"],
+ :canonical ["hive-carto" nil "/nonexistent/x/y"],
+ :vendored [true false true false],
+ :reconcile? true}

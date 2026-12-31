@@ -1,0 +1,4 @@
+{:abs-path
+ "No cartography data for `demo.core` in scope `/srv/projects/demo`. Index it with `carto auto --scope /srv/projects/demo`, then query again.",
+ :project-id
+ "No cartography data for `demo.core` in scope `hive-carto`. Index it with `carto auto --scope hive-carto`, then query again."}

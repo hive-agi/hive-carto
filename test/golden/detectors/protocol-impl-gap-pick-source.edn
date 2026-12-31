@@ -1,0 +1,7 @@
+{:elided-snippet-nil nil,
+ :empty-verbatim-falls "(defprotocol Q (-q [this]))",
+ :nothing nil,
+ :plain-snippet-falls "(defprotocol Q (-q [this]))",
+ :verbatim-over-plain
+ "(defprotocol P\n  (-a [this])\n  (-b [this x]))",
+ :verbatim-wins "(defprotocol P\n  (-a [this])\n  (-b [this x]))"}

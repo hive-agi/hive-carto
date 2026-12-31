@@ -1,0 +1,6 @@
+{:parent-read [:parent-greet],
+ :parent-shout [],
+ :path-scope [:parent-greet],
+ :removed-checkout-file [],
+ :worktree-read [:live-greet :parent-greet],
+ :worktree-shout [:live-shout]}

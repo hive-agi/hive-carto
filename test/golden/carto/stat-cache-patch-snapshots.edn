@@ -1,0 +1,9 @@
+{:patched
+ {["p" "hash"] {:at 1, :value {"a.clj" "s1", "c.clj" "s4"}},
+  ["p" "hash-polyglot"] {:at 2, :value {"x.go" "s3"}},
+  ["p2" "hash"] {:at 4, :value {"a.clj" "s9"}},
+  ["q" "hash"] {:at 5, :value {"z.clj" "s0"}}},
+ :dropped
+ {["p2" "hash"] {:at 4, :value {"a.clj" "s9"}},
+  ["q" "hash"] {:at 5, :value {"z.clj" "s0"}}},
+ :removals {"hash" #{"a.clj"}, "hash-polyglot" #{"x.go"}}}

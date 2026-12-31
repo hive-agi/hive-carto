@@ -1,0 +1,24 @@
+{:index-error
+ {:applied? true,
+  :reindexed? false,
+  :ok? true,
+  :file-changed? true,
+  :owed? false},
+ :indexed
+ {:applied? true,
+  :reindexed? true,
+  :ok? true,
+  :file-changed? true,
+  :owed? false},
+ :preview
+ {:applied? false,
+  :reindexed? nil,
+  :ok? true,
+  :file-changed? false,
+  :owed? false},
+ :reprojection-failed
+ {:applied? true,
+  :reindexed? false,
+  :ok? true,
+  :file-changed? true,
+  :owed? true}}

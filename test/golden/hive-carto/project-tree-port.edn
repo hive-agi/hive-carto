@@ -1,0 +1,3 @@
+{:one {:children 1, :scan-via-port? true},
+ :three {:children 3, :scan-via-port? true},
+ :two {:children 2, :scan-via-port? true}}

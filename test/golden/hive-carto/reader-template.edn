@@ -1,0 +1,11 @@
+{:capture-in-string "(str \"?x\" a)",
+ :fn "(map #(str %) items)",
+ :literal-string "(g \"(?reader-fn x)\" a)",
+ :metadata "(g ^:k [a])",
+ :ordinary "(f a)",
+ :overlap "(f b a)",
+ :own-fn "(mapv #(inc %) xs)",
+ :quoted "(g 'k @state #'v a)",
+ :regex "(g #\"a+b\" a)",
+ :segment "(let [] (a) (b))",
+ :string-template "\"(h ?x)\""}

@@ -1,0 +1,20 @@
+{:case-0 {:out [], :in ([{:old-id "n1"}] [nil nil nil "n2"] "p")},
+ :case-1
+ {:out [], :in ([{:old-id nil} {:old-id nil}] ["n2" "n2"] "p")},
+ :case-2 {:out [], :in ([] [nil nil nil] "p")},
+ :case-3 {:out [], :in ([{:old-id nil}] [] "p")},
+ :case-4
+ {:out
+  [{:from "n2",
+    :to "o1",
+    :relation :supersedes,
+    :scope "p",
+    :confidence 1.0}],
+  :in
+  ([{:old-id nil} {:old-id nil} {:old-id "o1"} {:old-id nil}]
+   ["n1" nil "n2" nil]
+   "p")},
+ :case-5
+ {:out [], :in ([{:old-id "n1"} {:old-id "n1"}] ["n1" "n1" nil] "p")},
+ :case-6 {:out [], :in ([] [nil] "p")},
+ :case-7 {:out [], :in ([{:old-id "n1"} {:old-id nil}] [] "p")}}

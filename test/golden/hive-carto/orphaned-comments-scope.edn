@@ -1,0 +1,13 @@
+{:budget-exhausted {:read [], :lines [], :incomplete? true},
+ :complete-empty {:read [], :lines [], :incomplete? false},
+ :foreign-rows
+ {:read ["/scope/app/src/a.clj"], :lines [2], :incomplete? false},
+ :inside
+ {:read ["/scope/app/src/a.clj" "/scope/app/src/b.clj"],
+  :lines [2 2],
+  :incomplete? false},
+ :only-foreign {:read [], :lines [], :incomplete? false},
+ :root-unresolved {:read [], :lines [], :incomplete? true},
+ :scroll-truncated
+ {:read ["/scope/app/src/a.clj"], :lines [2], :incomplete? true},
+ :store-unanswered {:read [], :lines [], :incomplete? true}}

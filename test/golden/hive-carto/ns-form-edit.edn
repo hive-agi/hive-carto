@@ -1,0 +1,36 @@
+{:clerk
+ {:new-content
+  "^{:nextjournal.clerk/visibility {:code :hide}} (ns notebooks.demo (:require [clojure.string :as str]\n                                                                            [clojure.set :as set]))",
+  :changed? true,
+  :reason "appended require"},
+ :crlf
+ {:new-content
+  "^{:nextjournal.clerk/visibility {:code :hide}}\r\n(ns notebooks.demo\r\n  (:require [clojure.string :as str]\r\n            [clojure.set :as set]))\r\n\r\n(def x 1)\r\n",
+  :changed? true,
+  :reason "appended require"},
+ :crlf-noop
+ {:new-content
+  "^{:nextjournal.clerk/visibility {:code :hide}}\r\n(ns notebooks.demo\r\n  (:require [clojure.string :as str]))\r\n\r\n(def x 1)\r\n",
+  :changed? false,
+  :reason "clojure.string already required :as str"},
+ :noop
+ {:new-content
+  "^{:nextjournal.clerk/visibility {:code :hide}} (ns notebooks.demo (:require [clojure.string :as str]))",
+  :changed? false,
+  :reason "clojure.string already required :as str"},
+ :remove
+ {:new-content "^:a ^:b (ns app.old)",
+  :changed? true,
+  :reason
+  "removed require clojure.string (last in :require — dropped clause)"},
+ :stacked
+ {:new-content
+  "^:a ^:b (ns app.old (:require [clojure.string :as str]\n                              [clojure.set :as set]))",
+  :changed? true,
+  :reason "appended require"},
+ :top
+ {:new-content
+  "(ns app.top\n  (:require [clojure.string :as str]\n            [clojure.set :as set]))\n",
+  :changed? true,
+  :reason "appended require"},
+ :unknown {:error "Unknown ns-edit :op :frobnicate"}}

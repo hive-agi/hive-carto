@@ -1,0 +1,43 @@
+;; Hit sites [line col match-str] of every shipped data recipe's :match on
+;; hive-carto.cartography.recipes.shipped-hits-test/fixture, recorded from
+;; base 5345955 (lenient containers: list, vector and #() all matched).
+;; Strict containers drop the vector sites on purpose; every other site must
+;; still be hit by the recipe or its "-reader-fn" twin.
+{:eq-nil-to-nil-pred
+ [[20 46 "[= nil x]"] [27 3 "(= nil p)"] [29 11 "#(= nil %)"]],
+ :if-not-of-not [[24 3 "(if (not p) 1 2)"]],
+ :into-vec-filter-to-filterv [[26 3 "(into [] (filter odd? xs))"]],
+ :into-vec-map-to-mapv [[25 3 "(into [] (map inc xs))"]],
+ :not-nil-pred-to-some
+ [[20 56 "[not (nil? x)]"]
+  [28 3 "(not (nil? p))"]
+  [30 11 "#(not (nil? %))"]],
+ :ttrack-port-current-time-millis
+ [[5 4 "(System/currentTimeMillis)"]
+  [13 4 "#(System/currentTimeMillis)"]
+  [20 5 "[System/currentTimeMillis]"]],
+ :ttrack-port-fq-instant-now
+ [[7 18 "(java.time.Instant/now)"] [14 19 "#(java.time.Instant/now)"]],
+ :ttrack-port-fq-local-date-now
+ [[10 20 "(java.time.LocalDate/now)"]
+  [17 21 "#(java.time.LocalDate/now)"]],
+ :ttrack-port-fq-local-date-time-now
+ [[9 24 "(java.time.LocalDateTime/now)"]
+  [16 25 "#(java.time.LocalDateTime/now)"]],
+ :ttrack-port-fq-zoned-date-time-now
+ [[8 24 "(java.time.ZonedDateTime/now)"]
+  [15 25 "#(java.time.ZonedDateTime/now)"]],
+ :ttrack-port-fully-qualified-current-time-millis
+ [[6 4 "(java.lang.System/currentTimeMillis)"]
+  [13 32 "#(java.lang.System/currentTimeMillis)"]],
+ :ttrack-port-instant-now
+ [[7 4 "(Instant/now)"]
+  [14 4 "#(Instant/now)"]
+  [20 32 "[Instant/now]"]],
+ :ttrack-port-local-date-now
+ [[10 4 "(LocalDate/now)"] [17 4 "#(LocalDate/now)"]],
+ :ttrack-port-local-date-time-now
+ [[9 4 "(LocalDateTime/now)"] [16 4 "#(LocalDateTime/now)"]],
+ :ttrack-port-zoned-date-time-now
+ [[8 4 "(ZonedDateTime/now)"] [15 4 "#(ZonedDateTime/now)"]],
+ :when-not-of-not [[23 3 "(when (not p) (prn xs))"]]}

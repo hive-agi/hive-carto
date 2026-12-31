@@ -1,0 +1,21 @@
+{:complete
+ {:scope-source :explicit,
+  :index {:indexed? true, :degraded? false, :probe :edges}},
+ :missing-dependency
+ {:scope-source :explicit,
+  :index
+  {:indexed? true,
+   :degraded? true,
+   :degraded :classpath-unavailable,
+   :probe :edges},
+  :warnings ["dependency definitions missing"],
+  :hint
+  "scope \"demo\" was scanned with an UNAVAILABLE CLASSPATH: dependency definitions are missing. This 0 may be INCOMPLETE, not proof that the dependency callee has no callers. Restore the classpath and force a full scan before trusting this negative result."},
+ :project-hit
+ {:scope-source :explicit,
+  :index
+  {:indexed? true,
+   :degraded? true,
+   :degraded :classpath-unavailable,
+   :probe :edges},
+  :warnings ["dependency definitions missing"]}}

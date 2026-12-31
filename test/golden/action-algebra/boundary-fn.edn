@@ -1,0 +1,10 @@
+{:custom
+ {:action-name "send-payment",
+  :derived-name "send-payment",
+  :fixture-name "send-payment",
+  :created-qn "demo.boundary/send-payment"},
+ :default
+ {:action-name nil,
+  :derived-name "charge-io",
+  :fixture-name "charge-io",
+  :created-qn "demo.boundary/charge-io"}}

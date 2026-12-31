@@ -1,0 +1,14 @@
+;; Incident 20261125132658-7db58723: every datom a transaction writes into the
+;; temporal indexes is path-copied again by every later transaction, and
+;; nothing reads the past values of these attributes. Undo/redo read only the
+;; CURRENT :ref/commit-id, :commit/reverted? and :commit/reproject-scope
+;; (head-commit, load-log, commits-owing-reprojection); as-of/since/history
+;; keep working for every other attribute (:commit/id and the commit columns).
+;; :blob/content is no longer written on a file store (bodies are gzip files
+;; beside it); inline bodies of memory stores and legacy rows skip history too.
+{:tx-data
+ [{:db/ident :blob/content          :db/noHistory true}
+  {:db/ident :ref/commit-id         :db/noHistory true}
+  {:db/ident :commit/reverted?      :db/noHistory true}
+  {:db/ident :commit/reproject-scope :db/noHistory true}
+  {:db/ident :commit/index-outcome  :db/noHistory true}]}

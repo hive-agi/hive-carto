@@ -1,0 +1,6 @@
+{:absent true,
+ :bool-false true,
+ :bool-true false,
+ :junk false,
+ :text-false true,
+ :text-true false}

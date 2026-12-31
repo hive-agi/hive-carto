@@ -1,0 +1,12 @@
+{:comment "(inc 1)",
+ :data "(already ?parsed)",
+ :deref-var "[(?reader-deref state) (?reader-var v)]",
+ :discard "(inc 1)",
+ :fn "(map (?reader-fn str %) ?xs)",
+ :metadata "(?reader-meta :private (ns sample.core))",
+ :namespaced-map "{:a/b ?x, ?k 1}",
+ :quote "(?reader-quote up)",
+ :quoted-key "{(?reader-quote up) ?u}",
+ :regex "(?reader-regex \"a\\\\d+b\")",
+ :set "#{:b :a}",
+ :stacked-meta "(?reader-meta :a (?reader-meta :b ?x))"}

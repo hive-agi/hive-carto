@@ -1,0 +1,15 @@
+{:formula/id :repair-schema-arity
+ :formula/version 1
+ :name "repair-schema-arity"
+ :description "Grow a drifted malli function schema to its subject defn's real arity by appending :any placeholders to the [:cat ...] argument list. Only the GROW direction is expressible: :any means unconstrained, so appending is honest, while deciding which declared arg type to drop is ambiguous and destroys a written contract. Generates no namespace and addresses the satellite by POSITION, since an (m/=> subj ...) form has no qn. Refactor target: a signature drift reported by the schema-drift detector."
+ :mechanism :defn
+ :lens #{:carto/verify-rung :cppb/boundary}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/repair-schema-arity-params
+ :blueprint {:nses []}
+ :edges-fn :hive.formula.edges/repair-schema-arity
+ :rewrite-fn :hive.formula.rewrite/repair-schema-arity
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

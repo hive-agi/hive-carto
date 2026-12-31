@@ -1,0 +1,2 @@
+{:project-id "carto-dialect-conformance" 
+ :carto {:source-roots ["src"]}}

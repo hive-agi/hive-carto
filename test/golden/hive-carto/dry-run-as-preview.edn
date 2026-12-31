@@ -1,0 +1,7 @@
+{:absent {:file "/a.clj"},
+ :bool-false {:preview? false},
+ :bool-true {:preview? true},
+ :dry-run-alias {:dry-run "true", :preview? true},
+ :junk {:preview? true},
+ :text-false {:preview? false},
+ :text-true {:preview? true}}

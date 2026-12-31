@@ -1,0 +1,11 @@
+{:bare-id {:ids ["id-1"]},
+ :bare-keyword {:ids [:id-1]},
+ :empty-set {:ids []},
+ :empty-vec {:ids []},
+ :lazy-seq {:ids ["1" "2"]},
+ :nested-nils {:ids ["a" nil]},
+ :nil {:ids []},
+ :seq {:ids ["a" "b"]},
+ :set {:ids ["a"]},
+ :vector {:ids ["a" "b" "c"]},
+ :vector-dupes {:ids ["a" "b" "c"]}}

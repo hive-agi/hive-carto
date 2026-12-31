@@ -1,0 +1,15 @@
+{:formula/id :remove-dead-form
+ :formula/version 1
+ :name "remove-dead-form"
+ :description "Delete a PRIVATE def that no observed caller reaches. The only formula whose product is destructive, and the narrowest: a public def may have consumers outside the scanned scope, and a multimethod upstream means dynamic dispatch is hiding edges, so neither is expressible here. The strategy re-reads the target's head and visibility before emitting, because a stale index must never drive a deletion. Generates nothing. Refactor target: an unreachable def reported by the dead-code detector."
+ :mechanism :defn
+ :lens #{:cppb/boundary}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/remove-dead-form-params
+ :blueprint {:nses []}
+ :edges-fn :hive.formula.edges/remove-dead-form
+ :rewrite-fn :hive.formula.rewrite/remove-dead-form
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

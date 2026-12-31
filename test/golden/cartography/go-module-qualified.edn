@@ -1,0 +1,13 @@
+{"already-qualified" {:nodes [{:module "example.com.alpha.cmd"}]},
+ "no-module" {:nodes [{:module "cmd"}]},
+ "sibling-a"
+ {:nodes
+  [{:id "cmd/newHTTPServer",
+    :module "example.com.alpha.cmd",
+    :legacy-module "cmd"}],
+  :edges [{:from "cmd/newHTTPServer", :to "cmd/newHTTPServer"}]},
+ "sibling-b"
+ {:nodes
+  [{:id "cmd/newHTTPServer",
+    :module "example.com.beta.cmd",
+    :legacy-module "cmd"}]}}

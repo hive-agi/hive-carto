@@ -1,0 +1,8 @@
+{:case-0 {:out nil, :in ("#{1 2}" 2 1 :cycle-if)},
+ :case-1 {:out [], :in ("(defn f [x] x)" 1 1 :thread-last-all)},
+ :case-2 {:out nil, :in ("(f (g x) y)" 3 1 "bogus")},
+ :case-3 {:out nil, :in ("(cond c a :else b)" 2 1 "unwind-all")},
+ :case-4 {:out nil, :in ("(f (g x) y)" 3 4 "cycle-coll")},
+ :case-5 {:out nil, :in ("(-> x (f a) (g b))" 1 14 "bogus")},
+ :case-6 {:out nil, :in ("(if c a b)" 2 10 "unwind-all")},
+ :case-7 {:out nil, :in ("x" 2 1 :thread-last-all)}}

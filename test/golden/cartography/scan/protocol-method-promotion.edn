@@ -1,0 +1,35 @@
+{:cljc-both-langs
+ [{:ns c.proto,
+   :name o,
+   :defined-by clojure.core/defprotocol,
+   :arglists ["[this]"],
+   :file "file:///c/proto.cljc",
+   :row 3}],
+ :cljs
+ [{:ns a.proto,
+   :name m,
+   :defined-by cljs.core/defprotocol,
+   :arglists ["[this]"],
+   :file "file:///a/proto.cljs",
+   :row 3}],
+ :header-and-method
+ [{:ns a.proto,
+   :name m,
+   :defined-by clojure.core/defprotocol,
+   :arglists ["[this]"],
+   :file "file:///a/proto.clj",
+   :row 3}],
+ :implementation [],
+ :missing
+ [{:ns a.proto, :name P, :file "file:///a/proto.clj", :row 2}
+  {:ns a.proto,
+   :name m,
+   :defined-by clojure.core/defprotocol,
+   :arglists ["[this]"],
+   :file "file:///a/proto.clj",
+   :row 3}],
+ :no-arglists [],
+ :present
+ [{:ns a.proto, :name m, :file "file:///a/proto.clj", :row 3}],
+ :string-spelled-lsp
+ [{:ns "a.proto", :name "m", :file "file:///a/proto.clj", :row 3}]}

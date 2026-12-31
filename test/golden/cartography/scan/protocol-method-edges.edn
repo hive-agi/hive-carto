@@ -1,0 +1,28 @@
+{:cljs-protocol
+ [{:from "id-P",
+   :to "id-m",
+   :relation :contains,
+   :source-type :protocol-structural,
+   :confidence 1.0}],
+ :header-only [],
+ :header-owns-methods
+ [{:from "id-P",
+   :to "id-m",
+   :relation :contains,
+   :source-type :protocol-structural,
+   :confidence 1.0}
+  {:from "id-P",
+   :to "id-n",
+   :relation :contains,
+   :source-type :protocol-structural,
+   :confidence 1.0}],
+ :no-header [],
+ :other-file-header [],
+ :plain-defn [],
+ :unindexed-header [],
+ :unindexed-method
+ [{:from "id-P",
+   :to "id-m",
+   :relation :contains,
+   :source-type :protocol-structural,
+   :confidence 1.0}]}

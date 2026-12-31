@@ -1,0 +1,8 @@
+{:admin-present-no-dir :deferred,
+ :admin-unknown :deferred,
+ :git-unanswered :unknown,
+ :live :live,
+ :locked :deferred,
+ :prunable :deferred,
+ :pruned :retirable,
+ :renamed :renamed}

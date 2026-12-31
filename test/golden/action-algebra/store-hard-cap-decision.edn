@@ -1,0 +1,4 @@
+{:degraded-bare :skip,
+ :degraded-undo :persist,
+ :healthy-bare :persist,
+ :healthy-undo :persist}

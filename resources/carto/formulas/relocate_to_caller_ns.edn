@@ -1,0 +1,15 @@
+{:formula/id :relocate-to-caller-ns
+ :formula/version 1
+ :name "relocate-to-caller-ns"
+ :description "Move a form to the namespace every one of its non-test callers already lives in, and un-alias the call sites that reached it through the old namespace. Expressible only when the edit is CLOSED: no caller left in the source namespace, and no caller outside the single target — otherwise the move breaks sites the delta does not touch. Refuses when the target namespace already defines the name, which hydration answers by fetching the target qn. A caller that pulled the fn in by :refer is refused: its call site already reads bare, so the edit is to the ns form rather than the body. The source namespace's require is left in place — it may still be needed for other vars, and proving otherwise is tidy's job, so an unused require is a lint warning rather than a breakage. Generates nothing. Refactor target: a form living away from its users, reported by the move-cand detector."
+ :mechanism :defn
+ :lens #{:cppb/pipeline :solid/srp}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/relocate-to-caller-ns-params
+ :blueprint {:nses []}
+ :edges-fn :hive.formula.edges/relocate-to-caller-ns
+ :rewrite-fn :hive.formula.rewrite/relocate-to-caller-ns
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

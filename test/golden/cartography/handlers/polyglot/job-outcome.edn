@@ -1,0 +1,16 @@
+{"{:strategy :index, :indexed? false, :reason :analyzer-unavailable}"
+ :done,
+ "{:strategy :index, :indexed? true, :report {:forms 3}}" :done,
+ "{:strategy :index, :indexed? true, :report {:status :absent, :forms 0, :source-exts [\"py\"]}}"
+ :error,
+ "{:strategy :index, :indexed? true, :report {:status :absent, :forms 0}}"
+ :done,
+ "{:strategy :index, :indexed? true, :report {:status :crashed, :forms 0}}"
+ :error,
+ "{:strategy :index, :indexed? true, :report {:status :ok, :forms 38}}"
+ :done,
+ "{:strategy :index, :indexed? true, :report {:status :refused, :forms 0}}"
+ :done,
+ "{:strategy :none, :reason :lane-full, :message \"full\"}" :error,
+ "{:strategy :none, :reason :leg-failed}" :error,
+ "{:strategy :off}" :done}

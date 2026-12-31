@@ -1,0 +1,166 @@
+{:broken-path
+ {:certificate-refs
+  ["f1e53291cc1fe40019d73d9657494f689a12382b44f22bb4e066f58dca8a53b8"],
+  :target-world-hash
+  "b0893a5009dd423b0fff0b4c8adac33fdfa3a8eaa0ab1990368d46ebfb35573d",
+  :ids ["c2"],
+  :aggregate-verdict :unknown,
+  :edge-tiers [:structural],
+  :status :broken-path,
+  :parents ["missing"],
+  :source-world-hash
+  "e798f0ee4595e523631b821f7d5526a475d73a745a2eae2913fc99a6b9e88819",
+  :aggregate-tier :none,
+  :edge-verdicts [:proven],
+  :witness-hash
+  "59121d943d0f86514e6f4385ae7d5b9a1046c7665058e333f63b9b1beba68db6",
+  :binding-statuses [:bound],
+  :aggregate-evidence {:step "head"},
+  :edge-evidence [{:step "head"}]},
+ :complete
+ {:certificate-refs
+  ["dbe5387cbee9dc3a4d34cbb710add9a74195926fde2e55041e2e62efad96faaf"
+   "379dc96e8ff2d6cca0a53235cba15f74eeaa0b22032a3ff8c32af9db3b7cacc4"],
+  :target-world-hash
+  "b0893a5009dd423b0fff0b4c8adac33fdfa3a8eaa0ab1990368d46ebfb35573d",
+  :ids ["c1" "c2"],
+  :aggregate-verdict :needs-review,
+  :edge-tiers [:malli :structural],
+  :status :complete,
+  :parents [nil "c1"],
+  :source-world-hash
+  "19443141d587eba6a1e5d1bd90e78f535107d4f9f8e04aa1242e3fac7d9184c2",
+  :aggregate-tier :structural,
+  :edge-verdicts [:proven :needs-review],
+  :witness-hash
+  "431f7f2ade2d95fc1df8b9a0feefda97723437d2d3bd1c0071fc60cf248d43f0",
+  :binding-statuses [:bound :bound],
+  :aggregate-evidence {:step "head"},
+  :edge-evidence [{:step "root"} {:step "head"}]},
+ :digest-tamper
+ {:certificate-refs
+  ["dbe5387cbee9dc3a4d34cbb710add9a74195926fde2e55041e2e62efad96faaf"],
+  :target-world-hash
+  "e798f0ee4595e523631b821f7d5526a475d73a745a2eae2913fc99a6b9e88819",
+  :ids ["c1"],
+  :aggregate-verdict :unknown,
+  :edge-tiers [:malli],
+  :status :invalid-transition,
+  :parents [nil],
+  :source-world-hash
+  "19443141d587eba6a1e5d1bd90e78f535107d4f9f8e04aa1242e3fac7d9184c2",
+  :aggregate-tier :none,
+  :edge-verdicts [:proven],
+  :witness-hash
+  "7a1a536295314e0ca64d92747ed3ff7dabb8d1d72789b2091aa9a166fd2c3f13",
+  :binding-statuses [:digest-mismatch],
+  :aggregate-evidence {:step "root"},
+  :edge-evidence [{:step "root"}]},
+ :empty
+ {:certificate-refs [],
+  :target-world-hash nil,
+  :ids [],
+  :aggregate-verdict :proven,
+  :edge-tiers [],
+  :status :empty,
+  :parents [],
+  :source-world-hash nil,
+  :aggregate-tier :proof,
+  :edge-verdicts [],
+  :witness-hash
+  "5d810d4f059fd198a3cb5032187a06b832a7d996eee2ec5d6be917b849e80835",
+  :binding-statuses [],
+  :aggregate-evidence {},
+  :edge-evidence []},
+ :legacy-missing
+ {:certificate-refs
+  ["7215adb238a90504a99ab198447702b6681d9dafb0fc36c40b3abd790374a149"
+   "f1e53291cc1fe40019d73d9657494f689a12382b44f22bb4e066f58dca8a53b8"],
+  :target-world-hash
+  "b0893a5009dd423b0fff0b4c8adac33fdfa3a8eaa0ab1990368d46ebfb35573d",
+  :ids ["c1" "c2"],
+  :aggregate-verdict :unknown,
+  :edge-tiers [:none :structural],
+  :status :unbound-transition,
+  :parents [nil "c1"],
+  :source-world-hash nil,
+  :aggregate-tier :none,
+  :edge-verdicts [:unknown :proven],
+  :witness-hash
+  "0c2855c83175ee7ec4e019007e578b1627a384988f4e919ca52f13622aaecafa",
+  :binding-statuses [:legacy-unbound :bound],
+  :aggregate-evidence {:step "head"},
+  :edge-evidence [{} {:step "head"}]},
+ :mixed-lineage
+ {:certificate-refs
+  ["dbe5387cbee9dc3a4d34cbb710add9a74195926fde2e55041e2e62efad96faaf"],
+  :target-world-hash
+  "95960b7eebac1e3f58d4b7f5779287c520961682b75df6206930ee22c0d996ea",
+  :ids ["c1"],
+  :aggregate-verdict :unknown,
+  :edge-tiers [:malli],
+  :status :lineage-mismatch,
+  :parents [nil],
+  :source-world-hash
+  "2a0e758a39ce5123cc8a13d993a2110687ed511659874b6906ebb60485726088",
+  :aggregate-tier :none,
+  :edge-verdicts [:proven],
+  :witness-hash
+  "4c6ee64f344ffa7b7486861a3fa31ff140a45ec3901fa5473c495ed6d361e3c0",
+  :binding-statuses [:lineage-mismatch],
+  :aggregate-evidence {:step "root"},
+  :edge-evidence [{:step "root"}]},
+ :unknown-head
+ {:certificate-refs [],
+  :target-world-hash nil,
+  :ids [],
+  :aggregate-verdict :unknown,
+  :edge-tiers [],
+  :status :unknown-head,
+  :parents [],
+  :source-world-hash nil,
+  :aggregate-tier :none,
+  :edge-verdicts [],
+  :witness-hash
+  "2063775b8bed9d07b9f9831b56556d613cb0c27c92c7fdd1b5f4786e3e0af3af",
+  :binding-statuses [],
+  :aggregate-evidence {},
+  :edge-evidence []},
+ :world-gap
+ {:certificate-refs
+  ["dbe5387cbee9dc3a4d34cbb710add9a74195926fde2e55041e2e62efad96faaf"
+   "f1e53291cc1fe40019d73d9657494f689a12382b44f22bb4e066f58dca8a53b8"],
+  :target-world-hash
+  "a59d93ab28087ad26c5341cf89ab4598f080c7ed38c76edff96af1a3f7593980",
+  :ids ["c1" "c2"],
+  :aggregate-verdict :unknown,
+  :edge-tiers [:malli :structural],
+  :status :lineage-mismatch,
+  :parents [nil "c1"],
+  :source-world-hash
+  "19443141d587eba6a1e5d1bd90e78f535107d4f9f8e04aa1242e3fac7d9184c2",
+  :aggregate-tier :none,
+  :edge-verdicts [:proven :proven],
+  :witness-hash
+  "d34b383cb0b1517bc85e181c313fe62be808b3669c50a3b7eb85d4f7e4d18e01",
+  :binding-statuses [:bound :bound],
+  :aggregate-evidence {:step "head"},
+  :edge-evidence [{:step "root"} {:step "head"}]},
+ :world-tamper
+ {:certificate-refs
+  ["dbe5387cbee9dc3a4d34cbb710add9a74195926fde2e55041e2e62efad96faaf"],
+  :target-world-hash
+  "e798f0ee4595e523631b821f7d5526a475d73a745a2eae2913fc99a6b9e88819",
+  :ids ["c1"],
+  :aggregate-verdict :unknown,
+  :edge-tiers [:malli],
+  :status :invalid-transition,
+  :parents [nil],
+  :source-world-hash nil,
+  :aggregate-tier :none,
+  :edge-verdicts [:proven],
+  :witness-hash
+  "f621bd13c59f074baa4d84ea2f74c520fdc6c26c9b4bbfb2bd7ee997df6bf0c8",
+  :binding-statuses [:invalid-world],
+  :aggregate-evidence {:step "root"},
+  :edge-evidence [{:step "root"}]}}

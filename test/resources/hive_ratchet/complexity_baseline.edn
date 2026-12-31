@@ -1,0 +1,573 @@
+{:since "2026-12-07"
+ :thresholds {:arity 4, :body-loc 48, :cyclomatic 9, :nesting-depth 6, :rebinding 0}
+ :functions
+ {"src/hive_carto/artisan/action_algebra/commit.clj::append-action-commit!" {:arity 6, :body-loc 77, :cyclomatic 13}
+  "src/hive_carto/artisan/action_algebra/commit.clj::rollback-violation" {:arity 6}
+  "src/hive_carto/artisan/action_algebra/core.clj::compile-action" {:body-loc 106, :cyclomatic 20}
+  "src/hive_carto/artisan/action_algebra/core.clj::compile-move-form" {:body-loc 62, :cyclomatic 10}
+  "src/hive_carto/artisan/action_algebra/core.clj::plan" {:body-loc 65, :cyclomatic 14}
+  "src/hive_carto/artisan/action_algebra/defn_form.clj::arity" {:rebinding 1}
+  "src/hive_carto/artisan/action_algebra/derive.clj::extract-effect-bodies" {:cyclomatic 13}
+  "src/hive_carto/artisan/action_algebra/derive.clj::extract-stage-bodies" {:cyclomatic 13}
+  "src/hive_carto/artisan/action_algebra/derive.clj::member-refusal" {:cyclomatic 12}
+  "src/hive_carto/artisan/action_algebra/derive.clj::member-span" {:cyclomatic 10}
+  "src/hive_carto/artisan/action_algebra/derive.clj::stage-symbol" {:arity 6}
+  "src/hive_carto/artisan/action_algebra/diff_preview.clj::op-form-change" {:cyclomatic 10}
+  "src/hive_carto/artisan/action_algebra/free_syms.clj::walk" {:cyclomatic 10}
+  "src/hive_carto/artisan/action_algebra/free_syms.clj::walk-bindings" {:arity 5}
+  "src/hive_carto/artisan/action_algebra/free_syms.clj::walk-seq" {:cyclomatic 17, :rebinding 1}
+  "src/hive_carto/artisan/action_algebra/invert.clj::invert-op" {:body-loc 77, :cyclomatic 15}
+  "src/hive_carto/artisan/action_algebra/invert.clj::state-for" {:body-loc 65, :cyclomatic 11}
+  "src/hive_carto/artisan/action_algebra/law.clj::check-deps-flow-inward" {:body-loc 49, :cyclomatic 13}
+  "src/hive_carto/artisan/action_algebra/law.clj::check-effect-flows-inward" {:body-loc 73, :cyclomatic 19}
+  "src/hive_carto/artisan/action_algebra/log.clj::make-commit" {:body-loc 61}
+  "src/hive_carto/artisan/action_algebra/merge_apply.clj::merge!" {:body-loc 72, :cyclomatic 11, :nesting-depth 9}
+  "src/hive_carto/artisan/action_algebra/path_witness.clj::ordered-path-witness" {:rebinding 1}
+  "src/hive_carto/artisan/action_algebra/path_witness.clj::transition-binding-status" {:cyclomatic 10}
+  "src/hive_carto/artisan/action_algebra/purity.clj::source-callee-index" {:nesting-depth 9}
+  "src/hive_carto/artisan/action_algebra/resolve_ctx.clj::move-requirements" {:body-loc 50, :cyclomatic 17}
+  "src/hive_carto/artisan/action_algebra/resolve_ctx.clj::resolve-ctx" {:body-loc 138, :cyclomatic 28, :rebinding 1}
+  "src/hive_carto/artisan/action_algebra/resolve_ctx.clj::target-state" {:cyclomatic 11}
+  "src/hive_carto/artisan/action_algebra/stage_name.clj::base-name" {:cyclomatic 10}
+  "src/hive_carto/artisan/action_algebra/stage_name.clj::fallback-name" {:rebinding 1}
+  "src/hive_carto/artisan/action_algebra/store.clj::backoff-after" {:arity 5}
+  "src/hive_carto/artisan/action_algebra/store.clj::commit->entity*" {:cyclomatic 10}
+  "src/hive_carto/artisan/action_algebra/store.clj::entity->commit" {:body-loc 52, :cyclomatic 20}
+  "src/hive_carto/artisan/action_algebra/store.clj::run-gc-pass!" {:arity 5}
+  "src/hive_carto/artisan/action_algebra/undo.clj::revert" {:body-loc 56, :nesting-depth 8}
+  "src/hive_carto/artisan/action_algebra/undo.clj::undo-effect!" {:body-loc 51, :nesting-depth 7}
+  "src/hive_carto/artisan/action_algebra/verify.clj::classify-required" {:body-loc 84, :cyclomatic 13}
+  "src/hive_carto/artisan/carto/algebra/anchor.clj::op-anchor" {:body-loc 51}
+  "src/hive_carto/artisan/carto/algebra/cancellation.clj::require-pair-drop-indexes" {:nesting-depth 8}
+  "src/hive_carto/artisan/carto/algebra/invert.clj::invert-syntactic" {:body-loc 65}
+  "src/hive_carto/artisan/carto/apply/interceptors.clj::carto-enrich-interceptor" {:body-loc 57, :cyclomatic 13, :nesting-depth 8}
+  "src/hive_carto/artisan/carto/apply/interceptors.clj::carto-freshness-interceptor" {:body-loc 51, :cyclomatic 10, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/apply/interceptors.clj::carto-propagate-interceptor" {:body-loc 97, :cyclomatic 15, :nesting-depth 12}
+  "src/hive_carto/artisan/carto/apply/interceptors.clj::carto-resolve-interceptor" {:body-loc 65, :cyclomatic 14, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/apply/interceptors/chain.clj::read-form" {:body-loc 63, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/apply/interceptors/errors.clj::wrap-enrich-truncated" {:arity 5}
+  "src/hive_carto/artisan/carto/apply/interceptors/registry.clj::register!" {:arity 5}
+  "src/hive_carto/artisan/carto/apply/propagation.clj::refresh-implements-edges!" {:arity 5}
+  "src/hive_carto/artisan/carto/apply/propagation/edges.clj::refresh-fn-edges!" {:arity 6}
+  "src/hive_carto/artisan/carto/apply/propagation/edges.clj::refresh-implements-edges!" {:arity 6}
+  "src/hive_carto/artisan/carto/apply/propagation/foreign.clj::index-file!" {:body-loc 94, :cyclomatic 17}
+  "src/hive_carto/artisan/carto/apply/propagation/impact.clj::find-callers-via-kg" {:nesting-depth 7}
+  "src/hive_carto/artisan/carto/apply/propagation/impact.clj::warn!" {:cyclomatic 11}
+  "src/hive_carto/artisan/carto/apply/propagation/index_file.clj::index-clojure-file!" {:body-loc 68}
+  "src/hive_carto/artisan/carto/apply/propagation/lsp_cache.clj::read-cached-analysis" {:cyclomatic 13}
+  "src/hive_carto/artisan/carto/apply/propagation/store.clj::remove-all-edges-for-node!" {:body-loc 62, :cyclomatic 15, :nesting-depth 7, :rebinding 1}
+  "src/hive_carto/artisan/carto/kernel/patch.clj::render-preview" {:body-loc 80, :rebinding 1}
+  "src/hive_carto/artisan/carto/kernel/target.clj::coerce-target" {:cyclomatic 19}
+  "src/hive_carto/artisan/carto/plan/alias.clj::remaining-bare-refs" {:nesting-depth 7}
+  "src/hive_carto/artisan/carto/plan/kg_plan/move.clj::add-facts" {:arity 5}
+  "src/hive_carto/artisan/carto/plan/ns_refs.clj::bare-symbol-refs" {:nesting-depth 7}
+  "src/hive_carto/artisan/carto/plan/ns_refs.clj::extract-ns-requires" {:body-loc 97, :cyclomatic 20}
+  "src/hive_carto/artisan/carto/plan/ns_refs.clj::strip-private-meta" {:nesting-depth 7}
+  "src/hive_carto/artisan/carto/plan/resolve_qns.clj::resolve-qn-group" {:body-loc 72, :nesting-depth 8}
+  "src/hive_carto/artisan/carto/read/callees.clj::batch-call-edges-by-qn" {:body-loc 128, :cyclomatic 20, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/read/cut_edges.clj::compute-cut-edges" {:body-loc 95, :nesting-depth 9}
+  "src/hive_carto/artisan/carto/read/cut_edges.clj::partition-edges" {:arity 5, :cyclomatic 10}
+  "src/hive_carto/artisan/carto/read/definition.clj::carto-definition" {:body-loc 50}
+  "src/hive_carto/artisan/carto/read/edge_helpers.clj::prefetched-row" {:arity 5}
+  "src/hive_carto/artisan/carto/read/neighbors.clj::neighbor-rows" {:body-loc 53}
+  "src/hive_carto/artisan/carto/read/resolve.clj::resolve-qn-raw" {:body-loc 50, :cyclomatic 10, :nesting-depth 8}
+  "src/hive_carto/artisan/carto/read/resolve.clj::snippet->location" {:body-loc 60, :cyclomatic 24}
+  "src/hive_carto/artisan/carto/read/search.clj::carto-search" {:body-loc 62}
+  "src/hive_carto/artisan/carto/read/search.clj::catalog-candidates" {:arity 5, :cyclomatic 11}
+  "src/hive_carto/artisan/carto/read/search.clj::collect-search-plan" {:cyclomatic 10}
+  "src/hive_carto/artisan/carto/read/verify_iso.clj::classify-faults" {:arity 6}
+  "src/hive_carto/artisan/carto/read/verify_iso.clj::file-of-ns" {:cyclomatic 11}
+  "src/hive_carto/artisan/carto/read/verify_iso.clj::pre-graph-unavailable" {:arity 5}
+  "src/hive_carto/artisan/carto/read/verify_iso.clj::rescan-changed-files!" {:body-loc 80, :cyclomatic 13}
+  "src/hive_carto/artisan/carto/read/verify_iso.clj::verify-isomorphism" {:body-loc 195, :cyclomatic 21, :nesting-depth 8}
+  "src/hive_carto/artisan/carto/recipes/extract_ns.clj::extract-namespace" {:body-loc 188, :cyclomatic 23, :nesting-depth 9}
+  "src/hive_carto/artisan/carto/recipes/extract_ns.clj::schema-carry-patches" {:arity 5, :body-loc 61}
+  "src/hive_carto/artisan/carto/recipes/inline_form.clj::inline-form" {:body-loc 124, :cyclomatic 19, :nesting-depth 15}
+  "src/hive_carto/artisan/carto/recipes/inline_form.clj::rewrite-arities-cross-ns" {:arity 7}
+  "src/hive_carto/artisan/carto/recipes/inline_form.clj::rewrite-body-cross-ns" {:arity 8, :body-loc 134, :cyclomatic 24, :nesting-depth 9}
+  "src/hive_carto/artisan/carto/recipes/inline_form/classify.clj::meta-skipped-zloc" {:cyclomatic 10}
+  "src/hive_carto/artisan/carto/recipes/inline_form/classify.clj::parse-inlinable-defn" {:body-loc 89, :cyclomatic 21, :nesting-depth 10, :rebinding 1}
+  "src/hive_carto/artisan/carto/recipes/inline_form/rewrite.clj::inline-call-sites" {:body-loc 59, :cyclomatic 14, :nesting-depth 8}
+  "src/hive_carto/artisan/carto/recipes/prune_requires.clj::prune-requires" {:body-loc 72, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/recipes/rename.clj::rename-symbol" {:body-loc 118, :cyclomatic 13, :nesting-depth 11}
+  "src/hive_carto/artisan/carto/recipes/split_ns.clj::split-namespace" {:body-loc 102}
+  "src/hive_carto/artisan/carto/recipes/tidy.clj::tidy-require-clause" {:body-loc 54, :cyclomatic 17}
+  "src/hive_carto/artisan/carto/suggest/clusterers/label_prop.clj::run-pass" {:arity 5}
+  "src/hive_carto/artisan/carto/suggest/clusterers/label_prop.clj::split-oversized" {:arity 6}
+  "src/hive_carto/artisan/carto/suggest/core.clj::suggest-extraction" {:body-loc 91, :cyclomatic 18, :rebinding 3}
+  "src/hive_carto/artisan/carto/suggest/namers/prefix.clj::longest-common-prefix" {:nesting-depth 8}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality.clj::betweenness-scores" {:cyclomatic 11, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_backends.clj::pagerank-clojure" {:nesting-depth 11}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_blas.clj::build-csr" {:body-loc 50}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_blas.clj::csr-mv!" {:arity 8, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_blas.clj::pagerank-scores-csr" {:nesting-depth 7}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_blas.clj::power-iter!" {:arity 8}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_eigenvector.clj::eigenvector-blas" {:body-loc 49, :nesting-depth 7}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_eigenvector.clj::eigenvector-clojure" {:nesting-depth 7}
+  "src/hive_carto/artisan/carto/suggest/scorers/centrality_katz.clj::katz-blas" {:nesting-depth 7}
+  "src/hive_carto/artisan/carto/suggest/solver.clj::solve" {:body-loc 73, :cyclomatic 11, :nesting-depth 8}
+  "src/hive_carto/candidate/action_source.clj::bound-moves" {:body-loc 53}
+  "src/hive_carto/candidate/action_source.clj::certify-move" {:arity 7, :body-loc 71, :cyclomatic 10, :nesting-depth 12}
+  "src/hive_carto/candidate/action_source.clj::enumerate-applicable" {:body-loc 72}
+  "src/hive_carto/candidate/action_source.clj::enumerate-moves" {:body-loc 79}
+  "src/hive_carto/candidate/action_source.clj::finding-action-provider" {:arity 5}
+  "src/hive_carto/candidate/action_source.clj::finding-provider-batch" {:arity 6, :body-loc 60, :nesting-depth 9}
+  "src/hive_carto/candidate/action_source.clj::provider-registry" {:cyclomatic 10}
+  "src/hive_carto/candidate/action_source.clj::rejection" {:arity 5}
+  "src/hive_carto/candidate/certified_action.clj::admit" {:body-loc 120, :cyclomatic 24}
+  "src/hive_carto/candidate/composition.clj::preview-ports" {:body-loc 77}
+  "src/hive_carto/candidate/contract_density.clj::abstention-map" {:body-loc 54}
+  "src/hive_carto/candidate/contract_density.clj::bounded-scan" {:cyclomatic 10}
+  "src/hive_carto/candidate/contract_density.clj::remaining-paths" {:nesting-depth 8}
+  "src/hive_carto/candidate/contract_density.clj::source-rows" {:arity 5, :body-loc 59, :cyclomatic 10}
+  "src/hive_carto/candidate/hydration.clj::source->data" {:body-loc 56}
+  "src/hive_carto/candidate/image_safe.clj::classify-observations" {:rebinding 1}
+  "src/hive_carto/candidate/image_safe.clj::compare-outcome" {:arity 5, :cyclomatic 13}
+  "src/hive_carto/candidate/image_safe.clj::resolve-scoped-files" {:rebinding 1}
+  "src/hive_carto/candidate/image_safe.clj::run-worker!" {:body-loc 60}
+  "src/hive_carto/candidate/mallify/boundary.clj::mallify!" {:body-loc 115, :cyclomatic 27}
+  "src/hive_carto/candidate/mallify/core.clj::plan-one" {:arity 5}
+  "src/hive_carto/candidate/mallify/static/facts.clj::fn-arities" {:rebinding 2}
+  "src/hive_carto/candidate/mallify/static/facts.clj::literal-schema" {:cyclomatic 15}
+  "src/hive_carto/candidate/mallify/static/facts.clj::precondition-facts" {:cyclomatic 11}
+  "src/hive_carto/candidate/objective.clj::evaluate" {:arity 5, :body-loc 70}
+  "src/hive_carto/candidate/objective.clj::evidence-error" {:body-loc 51, :cyclomatic 16}
+  "src/hive_carto/candidate/objective.clj::raw-vector" {:arity 6, :body-loc 69}
+  "src/hive_carto/candidate/objective_delta.clj::label-out-delta" {:arity 5}
+  "src/hive_carto/candidate/objective_delta.clj::step" {:body-loc 57}
+  "src/hive_carto/candidate/objective_projection.clj::reconcile!" {:cyclomatic 11, :nesting-depth 12}
+  "src/hive_carto/candidate/pareto.clj::edge-chain-error" {:cyclomatic 10}
+  "src/hive_carto/candidate/pareto.clj::finish-report" {:arity 5}
+  "src/hive_carto/candidate/pareto.clj::make-candidate-path" {:cyclomatic 10, :rebinding 1}
+  "src/hive_carto/candidate/pareto.clj::search" {:body-loc 118, :cyclomatic 16, :nesting-depth 11}
+  "src/hive_carto/candidate/pareto.clj::search-candidate-paths" {:body-loc 172, :cyclomatic 20, :nesting-depth 8}
+  "src/hive_carto/candidate/pareto.clj::transposition-expander" {:nesting-depth 8}
+  "src/hive_carto/candidate/partition.clj::candidate" {:arity 5}
+  "src/hive_carto/candidate/partition.clj::feasible?" {:body-loc 53, :cyclomatic 13}
+  "src/hive_carto/candidate/partition.clj::generate" {:body-loc 86, :cyclomatic 11, :nesting-depth 8}
+  "src/hive_carto/candidate/partition.clj::select-feasible" {:arity 6, :nesting-depth 8}
+  "src/hive_carto/candidate/partition_carto.clj::generate-from-carto" {:arity 5}
+  "src/hive_carto/candidate/predict.clj::move-form-adjacency" {:cyclomatic 12}
+  "src/hive_carto/candidate/preview.clj::evaluate-layouts" {:arity 7}
+  "src/hive_carto/candidate/preview.clj::finish-preview" {:arity 9, :body-loc 100, :nesting-depth 7}
+  "src/hive_carto/candidate/preview.clj::independent-assurance" {:arity 5}
+  "src/hive_carto/candidate/preview.clj::ports-error" {:cyclomatic 12}
+  "src/hive_carto/candidate/preview.clj::preview" {:body-loc 175, :cyclomatic 34, :nesting-depth 8}
+  "src/hive_carto/candidate/preview.clj::projection-binding-error" {:cyclomatic 11}
+  "src/hive_carto/candidate/production.clj::snapshot-ref" {:arity 5}
+  "src/hive_carto/candidate/seal.clj::bind-verification" {:arity 6, :body-loc 92, :cyclomatic 20}
+  "src/hive_carto/candidate/seal.clj::candidate-seal?" {:cyclomatic 17}
+  "src/hive_carto/candidate/verification.clj::measured-objectives" {:arity 5}
+  "src/hive_carto/carto_editing/behavior_iso.clj::approx-eq?" {:cyclomatic 13}
+  "src/hive_carto/carto_editing/behavior_iso.clj::classify-behavior-faults" {:body-loc 57, :nesting-depth 8}
+  "src/hive_carto/carto_editing/behavior_iso.clj::compare-on-input" {:arity 5}
+  "src/hive_carto/carto_editing/behavior_iso.clj::verify-behavior" {:body-loc 84, :cyclomatic 10}
+  "src/hive_carto/carto_editing/behavior_iso.clj::verify-iso-and-behavior" {:body-loc 62, :cyclomatic 17}
+  "src/hive_carto/carto_editing/comment_delete.clj::plan" {:body-loc 82, :cyclomatic 18}
+  "src/hive_carto/carto_editing/coordinate_patch.clj::patch-inner!" {:body-loc 52}
+  "src/hive_carto/carto_editing/coordinate_patch.clj::positional-identity-error" {:cyclomatic 12, :nesting-depth 7}
+  "src/hive_carto/carto_editing/effect_oracle.clj::predict-edit-effect" {:body-loc 85, :cyclomatic 11}
+  "src/hive_carto/carto_editing/enrichment.clj::enrich-snippet" {:arity 6}
+  "src/hive_carto/carto_editing/events.clj::perform-write!" {:body-loc 56, :cyclomatic 12, :nesting-depth 8}
+  "src/hive_carto/carto_editing/file_diff.clj::lcs-script" {:cyclomatic 10}
+  "src/hive_carto/carto_editing/foreign_form.clj::plan" {:arity 7}
+  "src/hive_carto/carto_editing/foreign_form.clj::plan-insert-before" {:arity 6}
+  "src/hive_carto/carto_editing/foreign_observe.clj::observe-commit!" {:arity 6, :rebinding 1}
+  "src/hive_carto/carto_editing/foreign_tx.clj::plan-tx" {:nesting-depth 8}
+  "src/hive_carto/carto_editing/foreign_tx.clj::validate-ops" {:body-loc 52, :cyclomatic 16}
+  "src/hive_carto/carto_editing/kondo_cache.clj::analyze!" {:body-loc 49}
+  "src/hive_carto/carto_editing/leading_comments.clj::owned-heading-start" {:arity 5, :cyclomatic 18}
+  "src/hive_carto/carto_editing/leading_comments.clj::prune-attached" {:body-loc 62, :cyclomatic 23, :nesting-depth 7}
+  "src/hive_carto/carto_editing/load_verify.clj::qn-evidence" {:arity 5, :cyclomatic 14}
+  "src/hive_carto/carto_editing/load_verify.clj::reload-with-alias-repair" {:nesting-depth 7}
+  "src/hive_carto/carto_editing/lsp_transforms.clj::cycle-if" {:cyclomatic 10}
+  "src/hive_carto/carto_editing/lsp_transforms.clj::drag" {:cyclomatic 10, :nesting-depth 8}
+  "src/hive_carto/carto_editing/move_forms.clj::move-forms" {:body-loc 142, :cyclomatic 10, :nesting-depth 12}
+  "src/hive_carto/carto_editing/move_forms.clj::pipeline-steps" {:body-loc 107, :cyclomatic 14}
+  "src/hive_carto/carto_editing/move_namespace.clj::plan-move-namespace" {:body-loc 75, :cyclomatic 13, :nesting-depth 9}
+  "src/hive_carto/carto_editing/ns_docstring.clj::with-docstring" {:nesting-depth 7}
+  "src/hive_carto/carto_editing/ns_form.clj::edit-ns-form" {:rebinding 1}
+  "src/hive_carto/carto_editing/ns_form.clj::source-offset" {:cyclomatic 10}
+  "src/hive_carto/carto_editing/operation_events.clj::fact" {:arity 5}
+  "src/hive_carto/carto_editing/operation_events.clj::terminal-facts" {:body-loc 57}
+  "src/hive_carto/carto_editing/patch_apply.clj::apply-patch!" {:body-loc 68}
+  "src/hive_carto/carto_editing/patch_apply.clj::comment-aware-delete!" {:cyclomatic 10}
+  "src/hive_carto/carto_editing/patch_apply.clj::delete-form-plain!" {:arity 6, :cyclomatic 12}
+  "src/hive_carto/carto_editing/patch_apply.clj::execute-address-op!" {:body-loc 52}
+  "src/hive_carto/carto_editing/patch_apply.clj::execute-delete-form!" {:cyclomatic 10}
+  "src/hive_carto/carto_editing/patch_apply.clj::execute-semantic-op!" {:body-loc 54}
+  "src/hive_carto/carto_editing/patch_apply.clj::reindex-restored!" {:cyclomatic 13}
+  "src/hive_carto/carto_editing/patch_apply.clj::replacement-shifts-lines?" {:cyclomatic 12}
+  "src/hive_carto/carto_editing/patch_apply.clj::rollback-report!" {:body-loc 53}
+  "src/hive_carto/carto_editing/patch_scope.clj::normalize-atomic-op" {:cyclomatic 13}
+  "src/hive_carto/carto_editing/path_rewrite.clj::validate-args" {:cyclomatic 11}
+  "src/hive_carto/carto_editing/post_write.clj::flush-batch!" {:nesting-depth 7}
+  "src/hive_carto/carto_editing/property_inference.clj::infer-properties" {:body-loc 49}
+  "src/hive_carto/carto_editing/property_inference.clj::rule-map-builder" {:cyclomatic 13}
+  "src/hive_carto/carto_editing/property_inference.clj::rule-result-return" {:cyclomatic 14}
+  "src/hive_carto/carto_editing/read_back.clj::gate-splice" {:cyclomatic 11}
+  "src/hive_carto/carto_editing/read_file.clj::build-read-file" {:body-loc 60, :cyclomatic 10, :rebinding 1}
+  "src/hive_carto/carto_editing/read_file.clj::cold-read-payload" {:arity 5}
+  "src/hive_carto/carto_editing/read_file.clj::collect-inputs" {:cyclomatic 13}
+  "src/hive_carto/carto_editing/read_file.clj::raw-source" {:cyclomatic 15}
+  "src/hive_carto/carto_editing/read_file.clj::read-file" {:body-loc 70, :nesting-depth 8}
+  "src/hive_carto/carto_editing/read_file.clj::synthesize" {:body-loc 52, :cyclomatic 12}
+  "src/hive_carto/carto_editing/reader_lines.clj::line-starts" {:nesting-depth 7}
+  "src/hive_carto/carto_editing/reindex_pending.clj::under?" {:rebinding 1}
+  "src/hive_carto/carto_editing/require_merge.clj::fold-request" {:cyclomatic 16}
+  "src/hive_carto/carto_editing/reverse_compile.clj::reverse-compile" {:body-loc 50}
+  "src/hive_carto/carto_editing/reverse_compile.clj::validate-spec" {:cyclomatic 15}
+  "src/hive_carto/carto_editing/rewrite.clj::planned-form" {:arity 6}
+  "src/hive_carto/carto_editing/rewrite.clj::rewrite-file->patch" {:body-loc 83, :cyclomatic 10, :nesting-depth 8}
+  "src/hive_carto/carto_editing/rewrite.clj::rewrite-source" {:body-loc 52}
+  "src/hive_carto/carto_editing/rewrite.clj::site-outcome" {:nesting-depth 7}
+  "src/hive_carto/carto_editing/rewrite.clj::substitute-template" {:body-loc 50}
+  "src/hive_carto/carto_editing/speculate.clj::eval-branch-locked!" {:body-loc 71, :cyclomatic 12}
+  "src/hive_carto/carto_editing/update_callers.clj::apply-ops-with-rollback!" {:cyclomatic 10, :nesting-depth 10}
+  "src/hive_carto/carto_editing/update_callers.clj::plan-caller-updates" {:body-loc 53}
+  "src/hive_carto/carto_editing/update_callers.clj::update-callers-requires!" {:body-loc 78, :nesting-depth 7}
+  "src/hive_carto/carto_editing/write_diff.clj::build-propagation-events" {:arity 5, :body-loc 50}
+  "src/hive_carto/carto_editing/write_diff.clj::resolve-fn-name-to-location*" {:body-loc 178, :cyclomatic 38, :nesting-depth 10}
+  "src/hive_carto/carto_init.clj::make-addon" {:body-loc 79, :cyclomatic 11}
+  "src/hive_carto/cartography/admission.clj::admit!" {:body-loc 66, :cyclomatic 11, :nesting-depth 7, :rebinding 1}
+  "src/hive_carto/cartography/ask.clj::observe" {:body-loc 61, :cyclomatic 13}
+  "src/hive_carto/cartography/baseline.clj::classify" {:body-loc 49}
+  "src/hive_carto/cartography/baseline/polyglot.clj::walk-exts" {:body-loc 53, :cyclomatic 11, :nesting-depth 8}
+  "src/hive_carto/cartography/catchup_status.clj::derive-readiness" {:body-loc 83, :cyclomatic 21}
+  "src/hive_carto/cartography/catchup_status.clj::indexed-forms-count" {:body-loc 56, :cyclomatic 13, :nesting-depth 8}
+  "src/hive_carto/cartography/config.clj::rebase-into-scope-root" {:cyclomatic 11, :nesting-depth 7}
+  "src/hive_carto/cartography/config.clj::scope->project-dir" {:body-loc 56, :cyclomatic 13}
+  "src/hive_carto/cartography/detectors/api_bloat.clj::analyze-rows" {:arity 6, :cyclomatic 10}
+  "src/hive_carto/cartography/detectors/body_dup.clj::normalise" {:rebinding 1}
+  "src/hive_carto/cartography/detectors/cache.clj::compute-and-store!" {:arity 5}
+  "src/hive_carto/cartography/detectors/cache.clj::run-detector-cached" {:body-loc 89, :cyclomatic 10}
+  "src/hive_carto/cartography/detectors/case_ladder.clj::zloc->requires" {:cyclomatic 10, :nesting-depth 7}
+  "src/hive_carto/cartography/detectors/complexity.clj::file-defns" {:cyclomatic 11}
+  "src/hive_carto/cartography/detectors/core.clj::register!" {:body-loc 49}
+  "src/hive_carto/cartography/detectors/cross_ns_bare_keys.clj::reads-in-node" {:cyclomatic 17}
+  "src/hive_carto/cartography/detectors/cycle_detect.clj::build-ns-adjacency" {:nesting-depth 7}
+  "src/hive_carto/cartography/detectors/dead_code.clj::score-row" {:cyclomatic 11}
+  "src/hive_carto/cartography/detectors/defop.clj::schema->detector" {:arity 5}
+  "src/hive_carto/cartography/detectors/move_cand.clj::score" {:arity 6}
+  "src/hive_carto/cartography/detectors/orphaned_comments.clj::run-fn" {:nesting-depth 7}
+  "src/hive_carto/cartography/detectors/orphaned_comments.clj::source-findings" {:body-loc 60, :cyclomatic 13, :nesting-depth 7}
+  "src/hive_carto/cartography/detectors/orphaned_schema.clj::row->smell" {:cyclomatic 11}
+  "src/hive_carto/cartography/detectors/pedestal_routes.clj::expand" {:cyclomatic 12}
+  "src/hive_carto/cartography/detectors/pedestal_routes.clj::expand-expression" {:cyclomatic 14}
+  "src/hive_carto/cartography/detectors/pedestal_routes.clj::expand-table" {:nesting-depth 7}
+  "src/hive_carto/cartography/detectors/pedestal_routes.clj::expands-preflight?" {:cyclomatic 14}
+  "src/hive_carto/cartography/detectors/pedestal_routes.clj::method-filter" {:cyclomatic 15}
+  "src/hive_carto/cartography/detectors/pedestal_routes.clj::namespace-info" {:cyclomatic 12, :nesting-depth 8}
+  "src/hive_carto/cartography/detectors/pedestal_routes.clj::preserves-route-tuples?" {:cyclomatic 13}
+  "src/hive_carto/cartography/detectors/protocol_impl_gap.clj::extract-method-sigs" {:nesting-depth 7}
+  "src/hive_carto/cartography/detectors/protocol_impl_gap.clj::gap-reason" {:arity 5}
+  "src/hive_carto/cartography/detectors/rebinding.clj::rebinding-chain" {:cyclomatic 16}
+  "src/hive_carto/cartography/detectors/rebinding.clj::thread-step?" {:cyclomatic 11}
+  "src/hive_carto/cartography/detectors/schema_drift.clj::malli-arg-count" {:nesting-depth 7}
+  "src/hive_carto/cartography/detectors/schema_drift.clj::row->smell" {:cyclomatic 13}
+  "src/hive_carto/cartography/detectors/schema_drift.clj::subject-arity" {:arity 5}
+  "src/hive_carto/cartography/detectors/shape_index.clj::body-tail" {:body-loc 51, :cyclomatic 11, :nesting-depth 9}
+  "src/hive_carto/cartography/detectors/shape_index.clj::classify-tail" {:cyclomatic 13}
+  "src/hive_carto/cartography/detectors/shape_index.clj::defrecord-protocol-syms" {:rebinding 1}
+  "src/hive_carto/cartography/detectors/shape_index.clj::shape-sigs-of" {:body-loc 53}
+  "src/hive_carto/cartography/detectors/shape_index.clj::tail-sigs" {:cyclomatic 13}
+  "src/hive_carto/cartography/detectors/smell_digest.clj::proposal-for" {:cyclomatic 11}
+  "src/hive_carto/cartography/detectors/verify_rung.clj::qualified-head-subjects" {:nesting-depth 8}
+  "src/hive_carto/cartography/entry_query.clj::query-entries" {:body-loc 62}
+  "src/hive_carto/cartography/form_insert.clj::insert-request" {:body-loc 81, :cyclomatic 17}
+  "src/hive_carto/cartography/form_qn.clj::ambiguous" {:body-loc 50}
+  "src/hive_carto/cartography/form_qn.clj::not-top-level" {:cyclomatic 11}
+  "src/hive_carto/cartography/form_qn.clj::parse" {:body-loc 55, :cyclomatic 22, :nesting-depth 9}
+  "src/hive_carto/cartography/formulas/binds.clj::inline->caller-bindings" {:cyclomatic 10}
+  "src/hive_carto/cartography/formulas/binds.clj::move->relocate-bindings" {:body-loc 54, :cyclomatic 14}
+  "src/hive_carto/cartography/formulas/certify.clj::certify" {:body-loc 59, :rebinding 1}
+  "src/hive_carto/cartography/formulas/certify.clj::run-stage" {:cyclomatic 10}
+  "src/hive_carto/cartography/formulas/classpath.clj::classify-path" {:body-loc 51, :cyclomatic 19}
+  "src/hive_carto/cartography/formulas/classpath.clj::resolve-evidence" {:body-loc 50, :cyclomatic 11}
+  "src/hive_carto/cartography/formulas/classpath.clj::spath-command" {:cyclomatic 11}
+  "src/hive_carto/cartography/formulas/emit/hygiene.clj::hygiene-lint" {:cyclomatic 12}
+  "src/hive_carto/cartography/formulas/emit/hygiene.clj::map-required-entries" {:cyclomatic 11}
+  "src/hive_carto/cartography/formulas/emit/names.clj::derive-names" {:rebinding 1}
+  "src/hive_carto/cartography/formulas/emit/qa/ctx.clj::method-ctx" {:body-loc 51}
+  "src/hive_carto/cartography/formulas/emit/qa/ctx.clj::spy-form" {:arity 5}
+  "src/hive_carto/cartography/formulas/emit/qa/facets.clj::entry" {:arity 7}
+  "src/hive_carto/cartography/formulas/emit/registry_plan.clj::schema-analysis" {:body-loc 60, :cyclomatic 19, :nesting-depth 7}
+  "src/hive_carto/cartography/formulas/emit/safety.clj::binding-safety-error" {:body-loc 50, :cyclomatic 37}
+  "src/hive_carto/cartography/formulas/emit/safety.clj::method-semantic-error" {:body-loc 64}
+  "src/hive_carto/cartography/formulas/emit/safety.clj::multi-safety-error" {:body-loc 51, :cyclomatic 21}
+  "src/hive_carto/cartography/formulas/emit/safety.clj::value-object-safety-error" {:body-loc 57, :cyclomatic 18}
+  "src/hive_carto/cartography/formulas/invocation.clj::jvm-opt-verdict" {:cyclomatic 19}
+  "src/hive_carto/cartography/formulas/invocation.clj::project" {:body-loc 54}
+  "src/hive_carto/cartography/formulas/laws.clj::body-faithful?" {:cyclomatic 13}
+  "src/hive_carto/cartography/formulas/laws.clj::rename-subject" {:cyclomatic 14}
+  "src/hive_carto/cartography/formulas/laws.clj::scan-methods" {:cyclomatic 10, :nesting-depth 7}
+  "src/hive_carto/cartography/formulas/plan.clj::plan" {:body-loc 111, :cyclomatic 18, :nesting-depth 14}
+  "src/hive_carto/cartography/formulas/plan.clj::plan-rows" {:nesting-depth 7}
+  "src/hive_carto/cartography/formulas/registry.clj::parse-entry" {:cyclomatic 10}
+  "src/hive_carto/cartography/formulas/rewrites.clj::adt-case-source" {:arity 6, :body-loc 67, :cyclomatic 16}
+  "src/hive_carto/cartography/formulas/rewrites.clj::delegate-source" {:arity 5}
+  "src/hive_carto/cartography/formulas/rewrites.clj::delegating-defn-source" {:arity 7}
+  "src/hive_carto/cartography/formulas/rewrites.clj::grow-schema-arity" {:cyclomatic 11}
+  "src/hive_carto/cartography/formulas/rewrites.clj::harvest-body" {:rebinding 1}
+  "src/hive_carto/cartography/formulas/rewrites.clj::harvest-ladder" {:cyclomatic 12}
+  "src/hive_carto/cartography/formulas/rewrites.clj::inline-into-source" {:nesting-depth 7}
+  "src/hive_carto/cartography/formulas/rules.clj::select" {:body-loc 50, :cyclomatic 11, :nesting-depth 10}
+  "src/hive_carto/cartography/formulas/schema.cljc::safe-schema-form?" {:cyclomatic 10}
+  "src/hive_carto/cartography/formulas/test_profile.cljc::assess" {:body-loc 60, :cyclomatic 12}
+  "src/hive_carto/cartography/formulas/verification.clj::compile-worker-command" {:nesting-depth 7}
+  "src/hive_carto/cartography/formulas/verification.clj::materialize!" {:body-loc 51, :nesting-depth 8}
+  "src/hive_carto/cartography/formulas/verification.clj::materialize-applied!" {:body-loc 67, :nesting-depth 11}
+  "src/hive_carto/cartography/formulas/verification.clj::run-target-worker!" {:body-loc 49, :nesting-depth 7}
+  "src/hive_carto/cartography/formulas/verification.clj::run-worker!" {:body-loc 96, :cyclomatic 12, :nesting-depth 16}
+  "src/hive_carto/cartography/formulas/verification_process.clj::bounded-drain" {:nesting-depth 7}
+  "src/hive_carto/cartography/formulas/verification_process.clj::bubblewrap-command" {:body-loc 53}
+  "src/hive_carto/cartography/formulas/verification_process.clj::probe-bubblewrap" {:body-loc 101, :cyclomatic 16, :rebinding 1}
+  "src/hive_carto/cartography/formulas/verification_process.clj::run-host-process!" {:arity 7, :body-loc 78, :cyclomatic 12, :rebinding 1}
+  "src/hive_carto/cartography/formulas/verification_process.clj::validate-owned-paths!" {:body-loc 57, :cyclomatic 14}
+  "src/hive_carto/cartography/formulas/verification_process.clj::validate-read-only-path!" {:body-loc 51, :cyclomatic 15}
+  "src/hive_carto/cartography/formulas/verification_process.clj::validate-request" {:body-loc 64, :cyclomatic 10}
+  "src/hive_carto/cartography/handlers/action.clj::handle-action-commit" {:nesting-depth 8}
+  "src/hive_carto/cartography/handlers/action.clj::no-patch-result" {:arity 5}
+  "src/hive_carto/cartography/handlers/action.clj::resolved-plan-result" {:cyclomatic 10}
+  "src/hive_carto/cartography/handlers/admin.clj::handle-cancel" {:cyclomatic 14}
+  "src/hive_carto/cartography/handlers/answer_rows.clj::answer-checks" {:rebinding 1}
+  "src/hive_carto/cartography/handlers/answer_rows.clj::answer-summary" {:body-loc 56, :cyclomatic 19}
+  "src/hive_carto/cartography/handlers/auto.clj::handle-auto-scope" {:rebinding 1}
+  "src/hive_carto/cartography/handlers/backend_verify.clj::verify-carto-backend!" {:body-loc 84, :cyclomatic 22}
+  "src/hive_carto/cartography/handlers/coll_insert.clj::handle-coll-insert" {:cyclomatic 10, :nesting-depth 8}
+  "src/hive_carto/cartography/handlers/coll_insert.clj::plan" {:body-loc 78, :cyclomatic 21, :nesting-depth 12}
+  "src/hive_carto/cartography/handlers/coll_insert.clj::plan-check" {:arity 5}
+  "src/hive_carto/cartography/handlers/coll_insert.clj::resolve-target" {:cyclomatic 11}
+  "src/hive_carto/cartography/handlers/comment_ops.clj::handle-delete-comment" {:body-loc 79, :cyclomatic 17}
+  "src/hive_carto/cartography/handlers/comment_ops.clj::write-via" {:arity 5, :cyclomatic 11}
+  "src/hive_carto/cartography/handlers/composites.clj::handle-carto-update-callers" {:body-loc 57}
+  "src/hive_carto/cartography/handlers/composites.clj::handle-extract-namespace" {:body-loc 90, :cyclomatic 10, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/composites.clj::handle-prune-requires" {:nesting-depth 7}
+  "src/hive_carto/cartography/handlers/composites.clj::handle-rename-symbol" {:body-loc 122, :cyclomatic 15, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/datalog.clj::handle-multi-datalog" {:body-loc 62, :cyclomatic 12, :nesting-depth 8}
+  "src/hive_carto/cartography/handlers/datalog.clj::normalize-queries" {:body-loc 61, :cyclomatic 18, :nesting-depth 8}
+  "src/hive_carto/cartography/handlers/datalog.clj::run-one" {:body-loc 85, :cyclomatic 20, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/detectors.clj::handle-carto-detect" {:body-loc 112, :cyclomatic 30}
+  "src/hive_carto/cartography/handlers/edn_ops.clj::handle-edn-edit" {:body-loc 52, :cyclomatic 15, :nesting-depth 10}
+  "src/hive_carto/cartography/handlers/find_replace.clj::handle-find-replace" {:cyclomatic 11, :nesting-depth 9}
+  "src/hive_carto/cartography/handlers/foreign_ops.clj::edit" {:body-loc 67, :cyclomatic 15, :nesting-depth 8}
+  "src/hive_carto/cartography/handlers/foreign_ops.clj::header-edit" {:body-loc 57, :cyclomatic 17, :nesting-depth 11}
+  "src/hive_carto/cartography/handlers/foreign_ops.clj::insert-form" {:cyclomatic 13, :rebinding 1}
+  "src/hive_carto/cartography/handlers/foreign_ops.clj::landed" {:arity 6}
+  "src/hive_carto/cartography/handlers/foreign_ops.clj::reindex-answer" {:cyclomatic 10}
+  "src/hive_carto/cartography/handlers/foreign_ops.clj::target" {:cyclomatic 12}
+  "src/hive_carto/cartography/handlers/foreign_ops.clj::write-check" {:cyclomatic 13}
+  "src/hive_carto/cartography/handlers/foreign_rewrite.clj::rewrite" {:body-loc 60, :cyclomatic 16, :nesting-depth 13}
+  "src/hive_carto/cartography/handlers/foreign_rewrite.clj::under?" {:rebinding 1}
+  "src/hive_carto/cartography/handlers/foreign_tx.clj::commit!" {:cyclomatic 10, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/foreign_tx.clj::observed-commit!" {:arity 5}
+  "src/hive_carto/cartography/handlers/foreign_tx.clj::refactor-tx" {:cyclomatic 12}
+  "src/hive_carto/cartography/handlers/foreign_tx.clj::run-ops!" {:body-loc 51}
+  "src/hive_carto/cartography/handlers/form_ops.clj::indexed-target-location" {:arity 5}
+  "src/hive_carto/cartography/handlers/form_ops.clj::write-address-source!" {:arity 5}
+  "src/hive_carto/cartography/handlers/formulas.clj::authoring-add" {:nesting-depth 9}
+  "src/hive_carto/cartography/handlers/formulas.clj::finish" {:body-loc 52}
+  "src/hive_carto/cartography/handlers/formulas.clj::normalize-atomic-op" {:cyclomatic 12}
+  "src/hive_carto/cartography/handlers/formulas.clj::prepare-apply" {:nesting-depth 8}
+  "src/hive_carto/cartography/handlers/formulas.clj::run-authoring" {:body-loc 49, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/formulas.clj::run-formula" {:body-loc 61, :cyclomatic 13, :nesting-depth 12}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::attach-result-meta" {:body-loc 52}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::coerce-edge-list" {:cyclomatic 19}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::compact-rows" {:cyclomatic 13}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::handle-carto-callees" {:nesting-depth 8}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::handle-carto-callers" {:body-loc 66, :cyclomatic 10, :nesting-depth 8}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::handle-carto-definition" {:body-loc 60, :cyclomatic 13}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::handle-carto-search" {:body-loc 172, :cyclomatic 24, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::handle-carto-verify-isomorphism" {:body-loc 73}
+  "src/hive_carto/cartography/handlers/kg_queries.clj::paths-filter" {:nesting-depth 7, :rebinding 1}
+  "src/hive_carto/cartography/handlers/multi/step.clj::run-one" {:arity 5}
+  "src/hive_carto/cartography/handlers/multi_search.clj::handle-multi-search" {:body-loc 111, :cyclomatic 17}
+  "src/hive_carto/cartography/handlers/multi_search.clj::search-answer" {:body-loc 60, :cyclomatic 14}
+  "src/hive_carto/cartography/handlers/mutants.clj::array-end" {:cyclomatic 10}
+  "src/hive_carto/cartography/handlers/op_facts.clj::closing-facts" {:arity 6, :cyclomatic 10}
+  "src/hive_carto/cartography/handlers/polyglot.clj::handle-scan-polyglot*" {:body-loc 55, :nesting-depth 9}
+  "src/hive_carto/cartography/handlers/polyglot.clj::run-planned-scan!*" {:cyclomatic 10}
+  "src/hive_carto/cartography/handlers/queries.clj::handle-carto-editing-status" {:body-loc 70, :cyclomatic 15}
+  "src/hive_carto/cartography/handlers/queries.clj::handle-status" {:body-loc 55}
+  "src/hive_carto/cartography/handlers/raw_splice.clj::apply-repair!" {:arity 6}
+  "src/hive_carto/cartography/handlers/raw_splice.clj::apply-repair-locked!" {:arity 5}
+  "src/hive_carto/cartography/handlers/raw_splice.clj::handle-raw-splice" {:body-loc 118, :cyclomatic 18, :nesting-depth 10}
+  "src/hive_carto/cartography/handlers/raw_splice.clj::line-end-col" {:nesting-depth 7, :rebinding 1}
+  "src/hive_carto/cartography/handlers/read_file.clj::handle-read-file" {:rebinding 1}
+  "src/hive_carto/cartography/handlers/recipes.clj::handle-recipe" {:body-loc 136, :cyclomatic 25, :nesting-depth 8, :rebinding 1}
+  "src/hive_carto/cartography/handlers/refactor_tx.clj::failure-payload" {:arity 5}
+  "src/hive_carto/cartography/handlers/refactor_tx.clj::handle-refactor-tx" {:body-loc 92, :cyclomatic 12, :nesting-depth 8}
+  "src/hive_carto/cartography/handlers/refactor_tx.clj::positional-insert-spec" {:cyclomatic 15}
+  "src/hive_carto/cartography/handlers/refactor_tx.clj::success-payload" {:arity 5}
+  "src/hive_carto/cartography/handlers/refs.clj::both->result" {:body-loc 54}
+  "src/hive_carto/cartography/handlers/refs.clj::handle-carto-refs" {:body-loc 78, :cyclomatic 17, :nesting-depth 9}
+  "src/hive_carto/cartography/handlers/refs.clj::keyword->result" {:rebinding 1}
+  "src/hive_carto/cartography/handlers/relocate.clj::ignored-referenced" {:arity 5}
+  "src/hive_carto/cartography/handlers/relocate.clj::plan-relocation" {:body-loc 51, :cyclomatic 10}
+  "src/hive_carto/cartography/handlers/resolve_support.clj::miss-explanation" {:body-loc 85, :cyclomatic 20}
+  "src/hive_carto/cartography/handlers/rewrite.clj::handle-rewrite" {:body-loc 79, :cyclomatic 14, :nesting-depth 9}
+  "src/hive_carto/cartography/handlers/scan_run.clj::handle-scan*" {:body-loc 77, :cyclomatic 10}
+  "src/hive_carto/cartography/handlers/scan_run.clj::run-scan-async!*" {:body-loc 108, :cyclomatic 20, :nesting-depth 11}
+  "src/hive_carto/cartography/handlers/scan_run.clj::run-scope!*" {:body-loc 55}
+  "src/hive_carto/cartography/handlers/scan_run.clj::start-queue-heartbeat!" {:nesting-depth 7}
+  "src/hive_carto/cartography/handlers/scan_state.clj::claim-if-idle!**" {:arity 6, :nesting-depth 8}
+  "src/hive_carto/cartography/handlers/scan_state.clj::terminalize-failed!*" {:arity 5}
+  "src/hive_carto/cartography/handlers/scope_hint.clj::blind-scope-hint" {:body-loc 52}
+  "src/hive_carto/cartography/handlers/scope_hint.clj::scope-report" {:rebinding 1}
+  "src/hive_carto/cartography/handlers/semantic_grep.clj::handle-semantic-grep" {:body-loc 53}
+  "src/hive_carto/cartography/handlers/speculate.clj::coerce-branches" {:cyclomatic 10, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/speculate.clj::handle-speculate-branches" {:body-loc 50, :cyclomatic 14}
+  "src/hive_carto/cartography/handlers/speculate.clj::spec->patch" {:body-loc 117, :cyclomatic 31}
+  "src/hive_carto/cartography/handlers/structural.clj::coerce-arity" {:cyclomatic 10}
+  "src/hive_carto/cartography/handlers/structural.clj::handle-ensure-require" {:body-loc 53, :cyclomatic 10}
+  "src/hive_carto/cartography/handlers/structural.clj::handle-ns-edit" {:body-loc 53}
+  "src/hive_carto/cartography/handlers/structural.clj::handle-structural-grep" {:body-loc 51}
+  "src/hive_carto/cartography/handlers/structural.clj::name-route" {:rebinding 2}
+  "src/hive_carto/cartography/handlers/structural.clj::structural-search-answer" {:cyclomatic 10}
+  "src/hive_carto/cartography/handlers/structural.clj::validate-ns-edit-params" {:body-loc 56, :cyclomatic 14}
+  "src/hive_carto/cartography/handlers/sync.clj::sync-scope!*" {:body-loc 207, :cyclomatic 31}
+  "src/hive_carto/cartography/handlers/sync_reconcile.clj::reconcile-changed-files!*" {:cyclomatic 12}
+  "src/hive_carto/cartography/handlers/test_ops.clj::handle-run-tests" {:body-loc 119, :cyclomatic 24}
+  "src/hive_carto/cartography/handlers/test_ops.clj::inject-test-deps!" {:nesting-depth 7}
+  "src/hive_carto/cartography/handlers/test_ops.clj::ns->source-file" {:nesting-depth 7}
+  "src/hive_carto/cartography/handlers/test_ops.clj::refresh-source-deps!" {:body-loc 62, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/test_ops.clj::run-one-fresh" {:rebinding 1}
+  "src/hive_carto/cartography/handlers/test_ops.clj::run-tests-in-worker" {:nesting-depth 7}
+  "src/hive_carto/cartography/handlers/test_scaffold.clj::handle-scaffold-test" {:body-loc 67, :cyclomatic 10, :nesting-depth 7}
+  "src/hive_carto/cartography/handlers/text_tx.clj::plan-step" {:nesting-depth 7}
+  "src/hive_carto/cartography/handlers/text_tx.clj::run-text-tx!" {:nesting-depth 7}
+  "src/hive_carto/cartography/handlers/tidy.clj::handle-tidy" {:body-loc 53}
+  "src/hive_carto/cartography/handlers/transform.clj::handle-carto-transform" {:body-loc 64, :cyclomatic 15, :nesting-depth 11}
+  "src/hive_carto/cartography/handlers/types.clj::foreign-candidates" {:cyclomatic 11, :rebinding 1}
+  "src/hive_carto/cartography/handlers/types.clj::handle-types*" {:arity 5, :body-loc 73, :cyclomatic 12}
+  "src/hive_carto/cartography/handlers/worker_liveness.clj::reap-dead-worker!*" {:arity 7}
+  "src/hive_carto/cartography/identity.clj::canonical-edge-id" {:arity 5}
+  "src/hive_carto/cartography/identity.clj::canonical-edge-uuid" {:arity 5}
+  "src/hive_carto/cartography/identity.clj::canonical-occurrence-edge-id" {:arity 6}
+  "src/hive_carto/cartography/identity.clj::canonical-occurrence-edge-uuid" {:arity 6}
+  "src/hive_carto/cartography/identity.clj::uuid-v5" {:rebinding 1}
+  "src/hive_carto/cartography/macroexpand_overlay.clj::collect-callee-qns" {:cyclomatic 12}
+  "src/hive_carto/cartography/macroexpand_overlay.clj::edges-for-tier" {:arity 5}
+  "src/hive_carto/cartography/members.clj::member-roots" {:nesting-depth 8}
+  "src/hive_carto/cartography/multi_search.clj::multi-search" {:body-loc 92, :cyclomatic 12}
+  "src/hive_carto/cartography/mutants/syntax.clj::drop-def-header" {:rebinding 2}
+  "src/hive_carto/cartography/mutants/syntax.clj::list-code-children" {:cyclomatic 17}
+  "src/hive_carto/cartography/mutation_runner.clj::fail" {:arity 5}
+  "src/hive_carto/cartography/op_schemas.clj::formula-plain-data?" {:cyclomatic 12}
+  "src/hive_carto/cartography/param_coerce.clj::coerce-scalar" {:cyclomatic 14}
+  "src/hive_carto/cartography/param_guard.clj::canonical-key" {:rebinding 1}
+  "src/hive_carto/cartography/path_anchor.clj::decode-tags" {:nesting-depth 7}
+  "src/hive_carto/cartography/path_anchor.clj::locatable-response" {:arity 5}
+  "src/hive_carto/cartography/path_migrate.clj::migrate!" {:nesting-depth 8}
+  "src/hive_carto/cartography/pattern_source.clj::emit-source-pattern" {:body-loc 67, :cyclomatic 19}
+  "src/hive_carto/cartography/pattern_source.clj::emit-source-text" {:body-loc 61, :cyclomatic 10}
+  "src/hive_carto/cartography/pattern_source.clj::reader-node-pattern" {:cyclomatic 16}
+  "src/hive_carto/cartography/query.clj::get-stored-hashes" {:body-loc 59}
+  "src/hive_carto/cartography/query.clj::impact-levels" {:body-loc 55}
+  "src/hive_carto/cartography/query.clj::query-function" {:body-loc 60}
+  "src/hive_carto/cartography/query.clj::query-namespace" {:body-loc 75}
+  "src/hive_carto/cartography/query.clj::query-stale" {:body-loc 128, :cyclomatic 17}
+  "src/hive_carto/cartography/query/datalog.clj::query-carto-datalog" {:cyclomatic 11}
+  "src/hive_carto/cartography/read_heal.clj::maybe-heal!" {:nesting-depth 8}
+  "src/hive_carto/cartography/recipes/builtin.clj::register-builtins!" {:body-loc 194}
+  "src/hive_carto/cartography/recipes/data_scan.clj::scan-source" {:body-loc 57}
+  "src/hive_carto/cartography/recipes/param_object_scan.clj::classify" {:body-loc 62, :cyclomatic 18}
+  "src/hive_carto/cartography/recipes/vcs_refactor.clj::refactor!" {:body-loc 99, :cyclomatic 10}
+  "src/hive_carto/cartography/reconcile/edges.clj::sweep!" {:arity 5}
+  "src/hive_carto/cartography/reconcile/edges.clj::sweep-files!" {:arity 5}
+  "src/hive_carto/cartography/reconcile/entries.clj::retract-stale-by-ns!" {:body-loc 51, :cyclomatic 12, :nesting-depth 8}
+  "src/hive_carto/cartography/repository/granular.clj::normalize-semantic" {:cyclomatic 12}
+  "src/hive_carto/cartography/repository/registry.clj::bounded-bfs" {:rebinding 1}
+  "src/hive_carto/cartography/repository/registry.clj::definition-row" {:arity 5}
+  "src/hive_carto/cartography/runtime_trace.clj::infer-shape-tag" {:cyclomatic 14}
+  "src/hive_carto/cartography/scan.clj::enrich-call-graph-locations" {:arity 5}
+  "src/hive_carto/cartography/scan.clj::incremental-scan-response" {:arity 5}
+  "src/hive_carto/cartography/scan.clj::path-derived-ns" {:rebinding 1}
+  "src/hive_carto/cartography/scan.clj::scan-files!" {:body-loc 54}
+  "src/hive_carto/cartography/scan/adapters.clj::sidecar-degradation" {:nesting-depth 7}
+  "src/hive_carto/cartography/scan/collect.clj::var-defs->entries" {:body-loc 56, :cyclomatic 12}
+  "src/hive_carto/cartography/scan/dedupe.clj::batch-add-memory-entries-core*" {:body-loc 74}
+  "src/hive_carto/cartography/scan/dependency_semantics.clj::classpath->macro-entries" {:body-loc 50}
+  "src/hive_carto/cartography/scan/dependency_semantics.clj::classpath-units" {:cyclomatic 11, :rebinding 1}
+  "src/hive_carto/cartography/scan/dependency_semantics.clj::jar-tasks" {:nesting-depth 8}
+  "src/hive_carto/cartography/scan/dependency_semantics.clj::run-bounded" {:nesting-depth 7}
+  "src/hive_carto/cartography/scan/dependency_semantics.clj::spawn-classpath" {:body-loc 56, :rebinding 1}
+  "src/hive_carto/cartography/scan/diagnostics.clj::silent-edges-warning" {:body-loc 67, :cyclomatic 15}
+  "src/hive_carto/cartography/scan/diagnostics.clj::silent-failure-error" {:cyclomatic 13}
+  "src/hive_carto/cartography/scan/discovery.clj::cached-git-ignored" {:cyclomatic 12, :rebinding 1}
+  "src/hive_carto/cartography/scan/discovery.clj::git-layout" {:cyclomatic 11, :nesting-depth 10}
+  "src/hive_carto/cartography/scan/edge.clj::enrich-call-graph-locations" {:nesting-depth 7}
+  "src/hive_carto/cartography/scan/edge_writer.clj::write-edge-chunks!" {:arity 6, :body-loc 57}
+  "src/hive_carto/cartography/scan/entry.clj::prepare-entries" {:arity 5}
+  "src/hive_carto/cartography/scan/hashes.clj::store-hashes!*" {:body-loc 160, :cyclomatic 10}
+  "src/hive_carto/cartography/scan/kondo_data.clj::analysis->lsp-data" {:cyclomatic 12}
+  "src/hive_carto/cartography/scan/loop.clj::run-edge-write!" {:body-loc 84}
+  "src/hive_carto/cartography/scan/loop.clj::scan-project-core*" {:body-loc 104, :cyclomatic 11}
+  "src/hive_carto/cartography/scan/parallel.clj::bounded-pmap" {:nesting-depth 7}
+  "src/hive_carto/cartography/scan/polyglot/cbm.clj::engine-project-name" {:rebinding 1}
+  "src/hive_carto/cartography/scan/polyglot/cbm.clj::fetch-edges" {:body-loc 55}
+  "src/hive_carto/cartography/scan/polyglot/cbm.clj::run-cli" {:cyclomatic 10}
+  "src/hive_carto/cartography/scan/polyglot/cbm.clj::unwrap-payload" {:body-loc 50}
+  "src/hive_carto/cartography/scan/polyglot/cbm_pool.clj::make-pooled-analyzer" {:cyclomatic 14}
+  "src/hive_carto/cartography/scan/polyglot/cbm_session.clj::make-caller" {:body-loc 51, :cyclomatic 14, :nesting-depth 7, :rebinding 1}
+  "src/hive_carto/cartography/scan/polyglot/cbm_session.clj::session-call" {:arity 6}
+  "src/hive_carto/cartography/scan/polyglot/index.clj::default-deps" {:body-loc 51}
+  "src/hive_carto/cartography/scan/polyglot/index.clj::index-scan!" {:body-loc 87, :cyclomatic 20}
+  "src/hive_carto/cartography/scan/polyglot/index.clj::scan-polyglot!" {:body-loc 73, :cyclomatic 12}
+  "src/hive_carto/cartography/scan/polyglot/promote.cljc::row->form" {:body-loc 88, :cyclomatic 17}
+  "src/hive_carto/cartography/scan/polyglot/tier_analyzer.clj::go-module-prefix" {:nesting-depth 7}
+  "src/hive_carto/cartography/scan/progress_view.clj::derive-progress-view" {:body-loc 50, :cyclomatic 17}
+  "src/hive_carto/cartography/scan/progress_view.clj::phase-message" {:cyclomatic 36}
+  "src/hive_carto/cartography/scan/proto_source.clj::proto-graph" {:body-loc 64, :nesting-depth 9}
+  "src/hive_carto/cartography/scan/reap.clj::reap-member-files!" {:body-loc 66}
+  "src/hive_carto/cartography/scan/remap.clj::make-path-remapper" {:arity 5, :body-loc 70, :cyclomatic 20}
+  "src/hive_carto/cartography/scan/render/recognize.clj::add-ref" {:arity 5}
+  "src/hive_carto/cartography/scan/render/recognize.clj::walk" {:arity 6}
+  "src/hive_carto/cartography/scan/result.clj::assemble-diagnostics" {:body-loc 59}
+  "src/hive_carto/cartography/scan/result.clj::reconcile!" {:cyclomatic 11}
+  "src/hive_carto/cartography/scan/sentinel_pin.clj::pin-sentinel-if-needed!" {:nesting-depth 7}
+  "src/hive_carto/cartography/scan/universe.clj::declared-qns" {:cyclomatic 10}
+  "src/hive_carto/cartography/scan/universe.clj::reap-foreign-files!" {:body-loc 91, :cyclomatic 16}
+  "src/hive_carto/cartography/scan/universe.clj::reap-outside-root-files!" {:arity 5}
+  "src/hive_carto/cartography/scan/universe.clj::reap-plan" {:body-loc 49}
+  "src/hive_carto/cartography/scan/universe.clj::resident-rows" {:body-loc 66, :cyclomatic 24, :nesting-depth 8, :rebinding 1}
+  "src/hive_carto/cartography/scan/universe.clj::retract-files!" {:body-loc 57}
+  "src/hive_carto/cartography/scan/worktree.clj::scan-worktree-delta!" {:body-loc 54}
+  "src/hive_carto/cartography/scope.clj::path->pid" {:rebinding 1}
+  "src/hive_carto/cartography/search_paths.clj::resolve-search-paths" {:body-loc 51, :cyclomatic 16}
+  "src/hive_carto/cartography/snippet_gc.clj::archive-then-purge" {:cyclomatic 10}
+  "src/hive_carto/cartography/snippet_gc.clj::plan" {:rebinding 1}
+  "src/hive_carto/cartography/source_paths.clj::ensure-source-paths!" {:body-loc 49}
+  "src/hive_carto/cartography/staleness.clj::answer-marker" {:cyclomatic 10}
+  "src/hive_carto/cartography/staleness/stat_cache.clj::stat-hash" {:nesting-depth 7}
+  "src/hive_carto/cartography/staleness/watch.clj::observe!" {:cyclomatic 12}
+  "src/hive_carto/cartography/staleness/watch.clj::tracked-roots" {:nesting-depth 7}
+  "src/hive_carto/cartography/store_breaker.clj::settle" {:arity 5, :cyclomatic 10}
+  "src/hive_carto/cartography/structural_grep.clj::build-filters" {:cyclomatic 11}
+  "src/hive_carto/cartography/structural_grep.clj::extract-arities" {:rebinding 1}
+  "src/hive_carto/cartography/structural_grep.clj::match-top-form" {:cyclomatic 15, :nesting-depth 12}
+  "src/hive_carto/cartography/structural_search.clj::explain-pattern" {:body-loc 95, :cyclomatic 19}
+  "src/hive_carto/cartography/structural_search.clj::match-pattern" {:body-loc 95, :cyclomatic 16}
+  "src/hive_carto/cartography/structural_search.clj::match-seq" {:cyclomatic 11, :nesting-depth 7}
+  "src/hive_carto/cartography/tools.clj::coerce-command-qns" {:nesting-depth 9}
+  "src/hive_carto/cartography/types/query.clj::matches?" {:cyclomatic 12}
+  "src/hive_carto/cartography/vector_health.clj::dim-verdict" {:body-loc 54}
+  "src/hive_carto/cartography/vectordb_deadline.clj::unresponsive" {:arity 5}
+  "src/hive_carto/cartography/vectordb_deadline.clj::with-deadline" {:arity 5, :body-loc 78}
+  "src/hive_carto/cartography/vectordb_paging.clj::read-rows" {:arity 5}
+  "src/hive_carto/cartography/verify/ansatz_port.clj::digest" {:nesting-depth 7}
+  "src/hive_carto/cartography/verify/rungs.clj::verify-generative-in-worker" {:body-loc 54, :cyclomatic 11, :nesting-depth 9}
+  "src/hive_carto/cartography/worker_jvm.clj::eval-in!" {:body-loc 52}
+  "src/hive_carto/cartography/worktree.clj::gitdir-of" {:rebinding 1}
+  "src/hive_carto/cartography/worktree.clj::head-sha-of" {:cyclomatic 11, :nesting-depth 9}
+  "src/hive_carto/cartography/worktree/retired.clj::verdict" {:cyclomatic 11}
+  "src/hive_carto/cartography/worktree_enter.clj::leave*" {:nesting-depth 7}
+  "src/hive_carto/cartography/worktree_enter.clj::reap-retired*" {:nesting-depth 8}
+  "src/hive_carto/cartography/worktree_enter.clj::retire-candidates*" {:body-loc 71, :cyclomatic 16, :nesting-depth 8}
+  "src/hive_carto/git/area.clj::measure-change" {:cyclomatic 10}
+  "src/hive_carto/git/history/domain.clj::query-problem" {:cyclomatic 17}
+  "src/hive_carto/init.clj::make-addon" {:body-loc 54}
+  "src/hive_carto/mangle/support.cljc::demangle" {:cyclomatic 10}
+  "src/hive_carto/mangle/support.cljc::support-record" {:arity 5}
+  "src/hive_carto/relocate/core/closure.clj::build-manifest" {:body-loc 73}
+  "src/hive_carto/structural/graph.clj::find-sccs" {:nesting-depth 7}}}

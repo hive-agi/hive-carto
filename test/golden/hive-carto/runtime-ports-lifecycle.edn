@@ -1,0 +1,37 @@
+{:after-clear {},
+ :empty
+ {:ready? false,
+  :configured [],
+  :missing
+  [:embedding/configured?
+   :embedding/embed-batch
+   :embedding/provider
+   :extension/contribute-commands!
+   :extension/get
+   :extension/register!
+   :extension/retract-contributions!
+   :kg/infer-scope
+   :kg/query
+   :kg/register-schema!
+   :kg/resolve-project-id
+   :memory/store]},
+ :status
+ {:ready? false,
+  :configured [:kg/infer-scope :kg/query],
+  :missing
+  [:embedding/configured?
+   :embedding/embed-batch
+   :embedding/provider
+   :extension/contribute-commands!
+   :extension/get
+   :extension/register!
+   :extension/retract-contributions!
+   :kg/register-schema!
+   :kg/resolve-project-id
+   :memory/store]},
+ :bad [:carto/invalid-runtime-ports true],
+ :good? true,
+ :invoke [:carto [:find]],
+ :invoke-or ["p" :fb],
+ :available [true true false],
+ :missing :carto/runtime-port-unavailable}

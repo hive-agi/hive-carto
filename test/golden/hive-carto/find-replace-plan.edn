@@ -1,0 +1,31 @@
+{:absent {:error :find/no-match, :count 0, :lines []},
+ :all-two
+ {:count 2,
+  :lines [7 8],
+  :new-source
+  "package main\n\ntype Cfg struct {\n\tTimeout int // seconds\n}\n\nvar a = Cfg{Timeout: 30}\nvar b = Cfg{Timeout: 30}\n",
+  :splice-agrees? true},
+ :ambiguous {:error :find/count-mismatch, :count 2, :lines [7 8]},
+ :delete
+ {:count 1,
+  :lines [4],
+  :new-source
+  "package main\n\ntype Cfg struct {\n\tTimeout int\n}\n\nvar a = Cfg{Timeout: 5}\nvar b = Cfg{Timeout: 5}\n",
+  :splice-agrees? true},
+ :dollar-literal
+ {:count 1,
+  :lines [1],
+  :new-source "(str \"$1\\\\\")\n",
+  :splice-agrees? true},
+ :unique
+ {:count 1,
+  :lines [4],
+  :new-source
+  "package main\n\ntype Cfg struct {\n\tTimeout int64 // seconds\n}\n\nvar a = Cfg{Timeout: 5}\nvar b = Cfg{Timeout: 5}\n",
+  :splice-agrees? true},
+ :utf8
+ {:count 1,
+  :lines [2],
+  :new-source "s = \"héllo\" # é\nt = 2\n",
+  :splice-agrees? true},
+ :wrong-count {:error :find/count-mismatch, :count 2, :lines [7 8]}}

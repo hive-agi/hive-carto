@@ -1,0 +1,16 @@
+{:case-0
+ {:out
+  "831dbe14c2a6e9a6bf9d1d91e2964167df546dc39b6f8d7d85ddb73c4f980926",
+  :in ("(defn a [])")},
+ :case-1
+ {:out
+  "5da3a4c7f117944275b4c8629c4916403625d5a4a6573a01ecb03f0e9d2edbe6",
+  :in (nil)},
+ :case-2
+ {:out
+  "5da3a4c7f117944275b4c8629c4916403625d5a4a6573a01ecb03f0e9d2edbe6",
+  :in (nil)},
+ :case-3
+ {:out
+  "5da3a4c7f117944275b4c8629c4916403625d5a4a6573a01ecb03f0e9d2edbe6",
+  :in (nil)}}

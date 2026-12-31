@@ -1,0 +1,23 @@
+{:log
+ [#:commit{:id "g1",
+           :parent-id nil,
+           :reverted? true,
+           :reproject-scope nil,
+           :snapshot {"/a.clj" "(ns a)", "/b.clj" "(ns a)"}}
+  #:commit{:id "g2",
+           :parent-id "g1",
+           :reverted? false,
+           :reproject-scope nil,
+           :snapshot {}}],
+ :head "g2",
+ :refs {"HEAD" "g2"},
+ :owed [#:commit{:id "g1", :reproject-scope "s"}],
+ :owed-after [],
+ :ref-exists [true false],
+ :metrics
+ {:blobs/total 1,
+  :blobs/total-bytes 6,
+  :refs/total 2,
+  :refs/total-bytes 12,
+  :dedup-ratio 2.0,
+  :bytes-saved 6}}

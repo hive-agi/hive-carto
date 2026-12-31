@@ -1,0 +1,24 @@
+{:deleted
+ {:scope "foreign",
+  :forms [{:qn "foreign/lib"}],
+  :relations {:fan-in 1},
+  :file-missing? true},
+ :explicit
+ {:scope "chosen",
+  :forms [{:qn "foreign/lib"}],
+  :relations {:fan-in 1},
+  :file-missing? false,
+  :text "// important\nfn lib() {}",
+  :line-count 2},
+ :inferred
+ {:scope "foreign",
+  :forms [{:qn "foreign/lib"}],
+  :relations {:fan-in 1},
+  :file-missing? false,
+  :text "// important\nfn lib() {}",
+  :line-count 2},
+ :raw
+ {:scope "foreign",
+  :forms [{:qn "foreign/lib"}],
+  :relations {:fan-in 1},
+  :file-missing? false}}

@@ -1,0 +1,14 @@
+{:alias
+ {:ok? true,
+  :path "/tmp/scoped-new-file-alias.clj",
+  :expected "/tmp/scoped-new-file-alias.clj",
+  :indexed-file "/tmp/scoped-new-file-alias.clj",
+  :patch-file "/tmp/scoped-new-file-alias.clj",
+  :calls [:patch :index]},
+ :relative
+ {:ok? true,
+  :path "/tmp/scoped-new-file.clj",
+  :expected "/tmp/scoped-new-file.clj",
+  :indexed-file "/tmp/scoped-new-file.clj",
+  :patch-file "/tmp/scoped-new-file.clj",
+  :calls [:patch :index]}}

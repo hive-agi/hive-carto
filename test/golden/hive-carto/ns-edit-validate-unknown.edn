@@ -1,0 +1,24 @@
+{:alias
+ {:error
+  "ns-edit add-require does not read alias (did you mean `as`). Accepted parameters: as, directory, file, ns, op, preview?, refer, scope, scope-source, scopes, select, timeout, timeout-ms. Call: ns-edit :op add-require :file <path> :ns <namespace>. Nothing was written.",
+  :error-type :carto/ns-edit-unknown-params,
+  :op :add-require,
+  :unknown ["alias"]},
+ :dry-run
+ {:error
+  "ns-edit remove-require does not read dry-run (did you mean `preview?`). Accepted parameters: directory, file, ns, op, preview?, scope, scope-source, scopes, select, timeout, timeout-ms. Call: ns-edit :op remove-require :file <path> :ns <namespace>. Nothing was written.",
+  :error-type :carto/ns-edit-unknown-params,
+  :op :remove-require,
+  :unknown ["dry-run"]},
+ :missing
+ {:error-type :carto/ns-edit-invalid-params,
+  :supplied [],
+  :invalid [],
+  :op :add-require,
+  :optional [:as :refer],
+  :error
+  "add-require expects :ns (+ optional :as, :refer); missing :ns",
+  :unexpected [],
+  :missing [:ns],
+  :required [:ns]},
+ :valid nil}

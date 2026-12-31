@@ -1,0 +1,15 @@
+{:formula/id :narrow-visibility
+ :formula/version 1
+ :name "narrow-visibility"
+ :description "Flip a public def whose every observed caller lives in its own namespace to private: defn -> defn-, def -> def ^:private. Generates no namespace — the whole product is the in-place rewrite. Refactor target: an overstated API surface reported by the api-bloat detector."
+ :mechanism :defn
+ :lens #{:solid/isp :cppb/boundary}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/narrow-visibility-params
+ :blueprint {:nses []}
+ :edges-fn :hive.formula.edges/narrow-visibility
+ :rewrite-fn :hive.formula.rewrite/narrow-visibility
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

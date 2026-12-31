@@ -1,0 +1,12 @@
+{:clean
+ {:scope "polyglot-provenance-fixture",
+  :status "done",
+  :scan-id "scan-123",
+  :project-dir "/tmp/module-a",
+  :result {:snippets 2, :files 1, :edges 0, :errors []}},
+ :failed
+ {:scope "polyglot-provenance-fixture",
+  :status "error",
+  :scan-id "scan-123",
+  :project-dir "/tmp/module-a",
+  :result {:snippets 0, :files 0, :edges 0, :errors ["engine failed"]}}}

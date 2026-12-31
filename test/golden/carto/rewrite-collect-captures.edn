@@ -1,0 +1,6 @@
+{:case-0 {:out [?x], :in ((bar ?x))},
+ :case-1 {:out [], :in (42)},
+ :case-2 {:out [?x], :in ([?x ?x])},
+ :case-3 {:out [], :in (plain)},
+ :case-4 {:out [?a ?b], :in ((f ?a [?b ?a]))},
+ :case-5 {:out [], :in (42)}}

@@ -1,0 +1,32 @@
+{:both-unused
+ {:changed? true,
+  :removed-requires ["clojure.set" "clojure.string"],
+  :empty-require? false,
+  :loadable? true,
+  :new-content "(ns acme.b)\n\n(defn f [x] (str/join x))\n"},
+ :first-clause-emptied
+ {:changed? true,
+  :removed-requires ["clojure.walk"],
+  :empty-require? false,
+  :loadable? true,
+  :new-content "(ns acme.c\n  (:require [clojure.string :as str]))\n"},
+ :nothing-unused
+ {:changed? false,
+  :removed-requires [],
+  :empty-require? false,
+  :loadable? true,
+  :new-content
+  "(ns acme.tool-intents\n  \"doc\"\n  (:require [taoensso.timbre :as log]))\n\n(def x 1)\n"},
+ :one-of-two-unused
+ {:changed? true,
+  :removed-requires ["clojure.set"],
+  :empty-require? false,
+  :loadable? true,
+  :new-content
+  "(ns acme.b\n  (:require [clojure.string :as str]))\n\n(defn f [x] (str/join x))\n"},
+ :only-require-unused
+ {:changed? true,
+  :removed-requires ["taoensso.timbre"],
+  :empty-require? false,
+  :loadable? true,
+  :new-content "(ns acme.tool-intents\n  \"doc\")\n\n(def x 1)\n"}}

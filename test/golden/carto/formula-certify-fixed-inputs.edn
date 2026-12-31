@@ -1,0 +1,44 @@
+{:changed-qns #{"demo.core/f"},
+ :passing
+ {:tier :malli,
+  :verdict :proven,
+  :statuses {:malli :ok, :structural :ok, :typed :ok},
+  :facet-statuses {:malli :ok, :structural :ok, :typed :ok},
+  :role-cap
+  {:active #{:adapter},
+   :configured {:adapter :malli},
+   :applied {:adapter :malli},
+   :effective :malli},
+  :identity? false,
+  :pre {:pass? true, :required-tier :structural},
+  :post {:pass? true, :required-tier :malli}},
+ :one-fail
+ {:tier :structural,
+  :verdict :refuted,
+  :statuses {:structural :ok},
+  :facet-statuses {:kondo :fail, :structural :ok},
+  :role-cap
+  {:active #{:adapter},
+   :configured {:adapter :malli},
+   :applied {:adapter :malli},
+   :effective :malli},
+  :identity? false,
+  :pre
+  {:pass? false,
+   :required-tier :structural,
+   :reason :certificate/refuted},
+  :post
+  {:pass? false, :required-tier :malli, :reason :certificate/refuted}},
+ :identity
+ {:tier :proof,
+  :verdict :proven,
+  :statuses {},
+  :facet-statuses {},
+  :role-cap
+  {:active #{},
+   :configured {:adapter :malli},
+   :applied {},
+   :effective nil},
+  :identity? true,
+  :pre {:pass? true, :required-tier :structural},
+  :post {:pass? true, :required-tier :malli}}}

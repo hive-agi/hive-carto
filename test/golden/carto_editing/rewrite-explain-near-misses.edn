@@ -1,0 +1,7 @@
+{:card-arity [[:arity-mismatch 3 4]]
+ :alias [[:alias-mismatch "st/deftrifecta" "hive-test.trifecta/deftrifecta"]]
+ :literal [[:literal-symbol "a" "state"]]
+ :segment-ok []
+ :match []
+ :other-head []
+ :nested [[:arity-mismatch 2 3]]}

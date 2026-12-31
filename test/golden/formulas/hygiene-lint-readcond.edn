@@ -1,0 +1,6 @@
+{:class-like-allowed [],
+ :clean-readcond [],
+ :clj-branch ["nope"],
+ :cljs-branch ["foo.bar"],
+ :discarded-ignored [],
+ :splice-nested ["undeclared"]}

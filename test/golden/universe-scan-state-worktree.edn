@@ -1,0 +1,23 @@
+{:finished-delta
+ {:parent-id "p",
+  :scope-id "p@feat~gone",
+  :branch "feat/gone",
+  :main-dir "/nonexistent/m",
+  :worktree-dir "/nonexistent/m/.claude/worktrees/gone"},
+ :no-directory nil,
+ :not-a-worktree-id nil,
+ :plain-scope nil,
+ :start-not-a-wt-id nil,
+ :started-then-error
+ {:parent-id "p",
+  :scope-id "p@feat~live",
+  :branch "feat/live",
+  :main-dir "/nonexistent/m",
+  :worktree-dir "/nonexistent/m/.claude/worktrees/live"},
+ :started-unfinished
+ {:parent-id "p",
+  :scope-id "p@feat~live",
+  :branch "feat/live",
+  :main-dir "/nonexistent/m",
+  :worktree-dir "/nonexistent/m/.claude/worktrees/live"},
+ :unfinished nil}

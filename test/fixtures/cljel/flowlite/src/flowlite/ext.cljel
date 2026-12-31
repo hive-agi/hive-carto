@@ -1,0 +1,15 @@
+(ns flowlite-ext
+  "Fixture: a second cljel file of the same project calling into flowlite,
+   once through a require alias and once by the emitted elisp name."
+  (:require [flowlite :as fl]))
+
+(defn jump-forward []
+  "Jump two frames forward."
+  (interactive)
+  (fl/next-frame)
+  (fl/next-frame))
+
+(defn reopen []
+  "Call the sibling file's command by the name the compiler emits for it."
+  (interactive)
+  (flowlite-show))

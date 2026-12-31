@@ -1,0 +1,5 @@
+{:map-meta {:error? true, :unchanged? true},
+ :other-meta {:error? false, :unchanged? false},
+ :refer-meta {:error? true, :unchanged? true},
+ :rename-meta {:error? true, :unchanged? true},
+ :stacked-meta {:error? true, :unchanged? true}}

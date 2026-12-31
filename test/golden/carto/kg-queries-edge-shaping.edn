@@ -1,0 +1,32 @@
+{:compact
+ {:rows
+  [{:qn "a.b/f", :file "src/a/b.clj", :line 3}
+   {:qn "a.c/g", :file "src/a/c.clj", :line 9, :kind "quoted-symbol"}
+   {:qn "bare", :file "test/t.clj"}
+   {:qn "d/h",
+    :file "src/d.clj",
+    :line 1,
+    :source-type :requiring-resolve,
+    :confidence 0.5}
+   {:qn "zz/missing", :id "zz/missing", :missing-entry? true}],
+  :root "/carto-kgq-facets/proj/"},
+ :compact-anchored
+ {:rows
+  [{:qn "a.b/f", :file "src/a/b.clj", :line 3}
+   {:qn "a.c/g", :file "src/a/c.clj", :line 9, :kind "quoted-symbol"}
+   {:qn "bare", :file "test/t.clj"}
+   {:qn "d/h",
+    :file "src/d.clj",
+    :line 1,
+    :source-type :requiring-resolve,
+    :confidence 0.5}
+   {:qn "zz/missing", :id "zz/missing", :missing-entry? true}],
+  :root "/carto-kgq-facets/proj/"},
+ :namespaces ["a.b" "a.c" "d" "zz"],
+ :split {:namespaces ["a.b" "d" "zz"], :quoted-namespaces ["a.c"]},
+ :common-root "/carto-kgq-facets/proj/",
+ :edges
+ [{:from "a/f", :to "b/g"}
+  {:from "c/h", :to "d/i"}
+  {:from "e/j", :to "f/k"}
+  {:from "g/l", :to "h/m"}]}

@@ -1,0 +1,20 @@
+{:normalize
+ {:dry-run "x",
+  :dry-run? "x",
+  :dry_run? "x",
+  :dry_run_? "x",
+  :preview? true,
+  :preview_ true,
+  :required-tier "malli",
+  :required_tier "malli",
+  :scope "s"},
+ :caller ["ling-1" "coordinator" nil],
+ :coerce-qn [{:ok "a.b/f>"} :shape {:ok "short"}],
+ :iso-gate
+ {:allowed-new-edges [{:from "a/b", :to "c/d"}],
+  :skip-verify? true,
+  :verify? false},
+ :strip {:scope "s"},
+ :dry-run [{:dry_run "true", :preview? true} {:preview? false}],
+ :payload
+ [{:a 1} nil {:type "text", :text "{\"a\":1,\"b\":\"x\\/y\"}"}]}

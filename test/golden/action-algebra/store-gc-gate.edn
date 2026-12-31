@@ -1,0 +1,10 @@
+{:backing-off :backoff,
+ :backoff-but-due nil,
+ :backoff-over nil,
+ :disabled :disabled,
+ :due nil,
+ :in-flight-capped :in-flight,
+ :in-flight-due :in-flight,
+ :memory-store :not-a-file-store,
+ :not-due :not-due,
+ :over-cap nil}

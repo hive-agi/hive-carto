@@ -1,0 +1,50 @@
+{:case-0 {:out {}, :in (nil {:file "/deps/a.clj"})},
+ :case-1
+ {:out
+  {"d.m/m3"
+   {:type "snippet",
+    :content "(defmacro ^:private m3 [] 1)",
+    :tags
+    ["carto"
+     "analysis:dependency-source"
+     "source:semantic"
+     "source:dependency"
+     "dependency-macro"
+     "ns:d.m"
+     "form:defmacro"
+     "vis:private"
+     "qn:d.m/m3"
+     "name:m3"
+     "line:1"
+     "file:/deps/a.clj"
+     "archive:/m2/x.jar"],
+    :duration "long"}},
+  :in
+  ("(ns d.m) (core/defmacro m2 [x] x) (defmacro ^:private m3 [] 1)"
+   {:file "/deps/a.clj", :archive "/m2/x.jar"})},
+ :case-2 {:out {}, :in (nil {:file "/deps/a.clj", :entry "x/y.clj"})},
+ :case-3 {:out {}, :in (nil {:entry "x/y.clj"})},
+ :case-4
+ {:out
+  {"d.m/m3"
+   {:type "snippet",
+    :content "(defmacro ^:private m3 [] 1)",
+    :tags
+    ["carto"
+     "analysis:dependency-source"
+     "source:semantic"
+     "source:dependency"
+     "dependency-macro"
+     "ns:d.m"
+     "form:defmacro"
+     "vis:private"
+     "qn:d.m/m3"
+     "name:m3"
+     "line:1"
+     "file:/deps/a.clj"
+     "archive-entry:x/y.clj"],
+    :duration "long"}},
+  :in
+  ("(ns d.m) (core/defmacro m2 [x] x) (defmacro ^:private m3 [] 1)"
+   {:file "/deps/a.clj", :entry "x/y.clj"})},
+ :case-5 {:out {}, :in (nil {:file "/deps/a.clj", :entry "x/y.clj"})}}

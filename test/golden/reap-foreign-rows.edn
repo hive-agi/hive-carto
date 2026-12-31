@@ -1,0 +1,30 @@
+{:empty-index
+ {:foreign-files 0,
+  :retracted 0,
+  :edges-retracted 0,
+  :hash-rows 0,
+  :deferred 0},
+ :list-down
+ {:foreign-files 0,
+  :retracted 0,
+  :edges-retracted 0,
+  :hash-rows 0,
+  :deferred 0},
+ :no-dir
+ {:foreign-files 0,
+  :retracted 0,
+  :edges-retracted 0,
+  :hash-rows 0,
+  :deferred 0},
+ :reap-down
+ {:foreign-files 0,
+  :retracted 0,
+  :edges-retracted 0,
+  :hash-rows 0,
+  :deferred 0},
+ :two-files
+ {:foreign-files 2,
+  :retracted 4,
+  :edges-retracted 1,
+  :hash-rows 2,
+  :deferred 0}}

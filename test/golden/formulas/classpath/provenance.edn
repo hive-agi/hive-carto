@@ -1,0 +1,109 @@
+{:blank
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused [["" :blank-entry] ["   " :blank-entry]],
+  :shortfalls [:no-admissible-entries :refused-entries]},
+ :broad
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused
+  [["/home/u" :broad-mount]
+   ["/home" :broad-mount]
+   ["/" :broad-mount]
+   ["/work" :broad-mount]],
+  :shortfalls [:no-admissible-entries :refused-entries]},
+ :config
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused
+  [["/home/u/.config/hive" :config-mount]
+   ["/home/u/.ssh" :config-mount]
+   ["/etc/ssl" :config-mount]],
+  :shortfalls [:no-admissible-entries :refused-entries]},
+ :duplicates
+ {:status :resolved,
+  :project-root "/work/proj",
+  :admitted [["/work/proj/src" :scoped-target-source]],
+  :refused [],
+  :shortfalls []},
+ :empty
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused [],
+  :shortfalls [:no-admissible-entries]},
+ :escape
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused
+  [["../outside" :untrusted-path] ["src/../../../etc" :config-mount]],
+  :shortfalls [:no-admissible-entries :refused-entries]},
+ :gitlib
+ {:status :resolved,
+  :project-root "/work/proj",
+  :admitted
+  [["/home/u/.gitlibs/libs/io.github.x/y/abc123/src"
+    :gitlib-artifact]],
+  :refused [],
+  :shortfalls []},
+ :home-other
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused [["/home/u/Documents/src" :home-mount]],
+  :shortfalls [:no-admissible-entries :refused-entries]},
+ :local-root
+ {:status :resolved,
+  :project-root "/work/proj",
+  :admitted [["/work/libs/dsl/src" :workspace-local-root]],
+  :refused [],
+  :shortfalls []},
+ :materialized
+ {:status :resolved,
+  :project-root "/work/proj",
+  :admitted [["/tmp/hive-formula-verify-abc/out" :materialized-root]],
+  :refused [],
+  :shortfalls []},
+ :maven
+ {:status :resolved,
+  :project-root "/work/proj",
+  :admitted
+  [["/home/u/.m2/repository/org/clojure/clojure/1.12.6/clojure-1.12.6.jar"
+    :maven-artifact]],
+  :refused [],
+  :shortfalls []},
+ :mixed
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [["/work/proj/src" :scoped-target-source]],
+  :refused [["/home/u/.ssh" :config-mount] ["/opt/x" :untrusted-path]],
+  :shortfalls [:refused-entries]},
+ :project-sources
+ {:status :resolved,
+  :project-root "/work/proj",
+  :admitted
+  [["/work/proj/src" :scoped-target-source]
+   ["/work/proj/test" :scoped-target-source]
+   ["/work/proj/resources" :scoped-target-source]],
+  :refused [],
+  :shortfalls []},
+ :special
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused
+  [["/proc/self" :special-mount]
+   ["/dev/shm/x" :special-mount]
+   ["/sys/kernel" :special-mount]
+   ["/run/user/1000" :special-mount]],
+  :shortfalls [:no-admissible-entries :refused-entries]},
+ :untrusted
+ {:status :shortfall,
+  :project-root "/work/proj",
+  :admitted [],
+  :refused [["/opt/elsewhere/src" :untrusted-path]],
+  :shortfalls [:no-admissible-entries :refused-entries]}}

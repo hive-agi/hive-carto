@@ -1,0 +1,18 @@
+{:after {:direction :after, :anchor "a/x", :field :after},
+ :anchor-keyword {:direction :after, :anchor "a/x", :field :anchor},
+ :bad-position :carto/invalid-position,
+ :before {:direction :before, :anchor "a/x", :field :before},
+ :both-directions :carto/contradictory-direction,
+ :conflicting-anchors :carto/conflicting-anchors,
+ :contradictory :carto/contradictory-direction,
+ :eof {:direction nil, :anchor nil, :field nil},
+ :function-before
+ {:direction :before, :anchor "a/x", :field :function},
+ :numeric-position :carto/invalid-position,
+ :position-no-anchor :carto/anchor-required,
+ :qn-before {:direction :before, :anchor "a/x", :field :qn},
+ :qn-default-after {:direction :after, :anchor "a/x", :field :qn},
+ :replace :carto/invalid-position,
+ :same-anchor-twice {:direction :after, :anchor "a/x", :field :after},
+ :target-line-no-anchor :carto/anchor-required
+ :target-line-with-anchor :carto/target-line-with-anchor}

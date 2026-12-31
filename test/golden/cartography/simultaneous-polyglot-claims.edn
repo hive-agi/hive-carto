@@ -1,0 +1,12 @@
+{:done
+ {:started 1,
+  :refused 1,
+  :workers 1,
+  :project-dir-valid? true,
+  :scan-id? true},
+ :error
+ {:started 1,
+  :refused 1,
+  :workers 1,
+  :project-dir-valid? true,
+  :scan-id? true}}

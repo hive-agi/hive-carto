@@ -1,0 +1,15 @@
+{:ok
+ {:changed-qns #{"file:src/c.clj" "a/b"},
+  :statuses #:test{:clojure-test :ok},
+  :covered-by #:test{:clojure-test #{"a/b"}},
+  :generative-cases 0},
+ :failed
+ {:changed-qns #{"file:src/c.clj" "a/b"},
+  :statuses #:test{:clojure-test :fail},
+  :covered-by {},
+  :generative-cases 0},
+ :unobserved
+ {:changed-qns #{"file:src/c.clj" "a/b"},
+  :statuses {},
+  :covered-by {},
+  :generative-cases 0}}

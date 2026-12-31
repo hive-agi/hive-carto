@@ -1,0 +1,28 @@
+{:empty {:call-graph [], :var-defs [], :status :ok},
+ :error
+ {:call-graph [],
+  :var-defs [],
+  :status :error,
+  :error :analysis/kondo-unavailable,
+  :message "clj-kondo.core not on classpath"},
+ :method
+ {:call-graph
+  [{:caller-fn "f",
+    :source-type :automated,
+    :file "/r/a.clj",
+    :enriched? true,
+    :callee-ns "acme.dep",
+    :caller-ns "acme.core",
+    :callee-fn "g",
+    :line 10,
+    :col 3}],
+  :var-defs [{:ns a.proto, :name m, :row 3}],
+  :status :ok},
+ :no-clj {:call-graph [], :var-defs [], :status :ok},
+ :threw
+ {:call-graph [],
+  :var-defs [],
+  :status :error,
+  :error :analysis/kondo-union-threw,
+  :message "kondo blew up"},
+ :timeout {:call-graph [], :var-defs [], :status :timeout}}

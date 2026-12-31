@@ -1,0 +1,14 @@
+{:early-return
+ {:snippets 0,
+  :errors [:lsp-failed],
+  :warnings ["degraded scan: no .clj sources found on disk"],
+  :kondo-union {:status :ok}},
+ :error
+ {:errors ["elsewhere"],
+  :kondo-union {:status :error, :error :analysis/kondo-unavailable},
+  :warnings ["pass failed"]},
+ :ok {:snippets 2, :warnings ["prior"], :kondo-union {:status :ok}},
+ :timeout
+ {:snippets 0,
+  :warnings ["pass timed out"],
+  :kondo-union {:status :timeout}}}

@@ -1,0 +1,58 @@
+{:bare-segment
+ {:source "(do (a) (b))",
+  :replacements 0,
+  :refused
+  [{:reason :rewrite/several-forms,
+    :match-str "(do (a) (b))",
+    :line 1,
+    :col 1}]},
+ :contract {:source "(m/=> new.ns/f [:cat :any])", :replacements 1},
+ :escape-explicit
+ {:source "(map #(foo %) xs)",
+  :replacements 0,
+  :refused
+  [{:reason :rewrite/escaped-placeholder,
+    :match-str "#(foo %)",
+    :line 1,
+    :col 6}]},
+ :explicit-fn {:source "(def x #(= 2560 (count %)))", :replacements 1},
+ :fn {:source "(def x #(= 768 (count %)))", :replacements 0},
+ :nested-fn-capture
+ {:source "(map #(inc %) xs)",
+  :replacements 0,
+  :refused
+  [{:reason :rewrite/nested-reader-fn,
+    :match-str "(map #(inc %) xs)",
+    :line 1,
+    :col 1}]},
+ :nested-fn-control {:source "(map #(inc %) xs)", :replacements 1},
+ :nested-fn-site
+ {:source "(def f #(foo (bar %)))",
+  :replacements 0,
+  :refused
+  [{:reason :rewrite/nested-reader-fn,
+    :match-str "(bar %)",
+    :line 1,
+    :col 14}]},
+ :none {:source "(def x 1)", :replacements 0},
+ :ns-map-once {:source "(def p {:a/b (inc 1)})", :replacements 1},
+ :ns-map-swap {:source "(def p {:a/b 2, :a/c 1})", :replacements 1},
+ :own-fn {:source "(mapv #(inc %) xs)", :replacements 1},
+ :segment
+ {:source "(defn f [] (let [] (a) (b) (c)))", :replacements 1},
+ :sibling-refusal
+ {:source "(do (filter #(= (:a %) (:id %)) c1) (get-by c2 7))",
+  :replacements 1,
+  :refused
+  [{:reason :rewrite/escaped-placeholder,
+    :match-str "(filter #(= (:a %) (:id %)) c1)",
+    :line 1,
+    :col 5}]},
+ :string-to-refused
+ {:source "(g 1)",
+  :replacements 0,
+  :refused
+  [{:reason :rewrite/string-template,
+    :match-str "(g 1)",
+    :line 1,
+    :col 1}]}}

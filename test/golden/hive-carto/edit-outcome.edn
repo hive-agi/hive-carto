@@ -1,0 +1,50 @@
+{:applied-unjournaled
+ {:applied? true,
+  :reindexed? false,
+  :ok? false,
+  :write-outcome :applied-unjournaled,
+  :next
+  "the write landed with no journal and its rollback failed; check /src/a.clj before retrying"},
+ :error
+ {:applied? true,
+  :reindexed? false,
+  :ok? true,
+  :next
+  "write landed and journaled; do not retry; run carto sync scope=<scope> paths=[<file>] before qn-addressed edits",
+  :reindex-error "index lane busy"},
+ :indexed {:applied? true, :reindexed? true, :ok? true},
+ :non-string-reason
+ {:applied? true,
+  :reindexed? false,
+  :ok? true,
+  :next
+  "write landed and journaled; do not retry; run carto sync scope=<scope> paths=[<file>] before qn-addressed edits",
+  :reindex-error "{:cause :offline}"},
+ :not-applied
+ {:applied? false,
+  :reindexed? false,
+  :ok? false,
+  :reason :write-not-applied},
+ :pending
+ {:applied? true,
+  :reindexed? false,
+  :ok? true,
+  :next
+  "write landed and journaled; do not retry; the reindex of scope <scope> is still running and settles on its own, so do not run carto sync; read its settled outcome and :evidence with carto-editing-status under :post-write :recent",
+  :reindex-pending true,
+  :reindex-reason "reindex still running"},
+ :pending-hint
+ {:applied? true,
+  :reindexed? false,
+  :ok? true,
+  :next
+  "write landed and journaled; do not retry; the reindex of scope acme is still running and settles on its own, so do not run carto sync; read its settled outcome and :evidence with carto-editing-status under :post-write :recent (commit-id c1)",
+  :reindex-pending true,
+  :reindex-reason "reindex deadline 5 ms exceeded"},
+ :sync-hint
+ {:applied? true,
+  :reindexed? false,
+  :ok? true,
+  :next
+  "write landed and journaled; do not retry; run carto sync scope=acme paths=[/src/a.clj] before qn-addressed edits",
+  :reindex-error "reindex threw: boom"}}

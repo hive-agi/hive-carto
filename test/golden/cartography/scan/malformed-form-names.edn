@@ -1,0 +1,109 @@
+{:bounded
+ {:entries {},
+  :failure-names
+  ["bad name 1"
+   "bad name 2"
+   "bad name 3"
+   "bad name 4"
+   "bad name 5"
+   "bad name 6"
+   "bad name 7"],
+  :malformed-form-names
+  {:count 7,
+   :sample
+   [{:error :malformed-form-name,
+     :reason :whitespace-in-name,
+     :file "src/demo/core.clj",
+     :ns "demo.core",
+     :name "bad name 1",
+     :line 1}
+    {:error :malformed-form-name,
+     :reason :whitespace-in-name,
+     :file "src/demo/core.clj",
+     :ns "demo.core",
+     :name "bad name 2",
+     :line 2}
+    {:error :malformed-form-name,
+     :reason :whitespace-in-name,
+     :file "src/demo/core.clj",
+     :ns "demo.core",
+     :name "bad name 3",
+     :line 3}
+    {:error :malformed-form-name,
+     :reason :whitespace-in-name,
+     :file "src/demo/core.clj",
+     :ns "demo.core",
+     :name "bad name 4",
+     :line 4}
+    {:error :malformed-form-name,
+     :reason :whitespace-in-name,
+     :file "src/demo/core.clj",
+     :ns "demo.core",
+     :name "bad name 5",
+     :line 5}]},
+  :needs-rescan true,
+  :certified-files [],
+  :warnings
+  ["malformed-form-names: 7 form(s) rejected; sample: [{:error :malformed-form-name, :reason :whitespace-in-name, :file \"src/demo/core.clj\", :ns \"demo.core\", :name \"bad name 1\", :line 1} {:error :malformed-form-name, :reason :whitespace-in-name, :file \"src/demo/core.clj\", :ns \"demo.core\", :name \"bad name 2\", :line 2} {:error :malformed-form-name, :reason :whitespace-in-name, :file \"src/demo/core.clj\", :ns \"demo.core\", :name \"bad name 3\", :line 3} {:error :malformed-form-name, :reason :whitespace-in-name, :file \"src/demo/core.clj\", :ns \"demo.core\", :name \"bad name 4\", :line 4} {:error :malformed-form-name, :reason :whitespace-in-name, :file \"src/demo/core.clj\", :ns \"demo.core\", :name \"bad name 5\", :line 5}]"]},
+ :mixed
+ {:entries
+  {"demo.core/alpha"
+   {:type "snippet",
+    :content "(defn alpha)",
+    :tags
+    ["carto"
+     "ns:demo.core"
+     "form:defn"
+     "vis:public"
+     "qn:demo.core/alpha"
+     "name:alpha"
+     "file:src/demo/core.clj"
+     "line:3"],
+    :duration "long"},
+   "demo.core/beta-2"
+   {:type "snippet",
+    :content "(def beta-2)",
+    :tags
+    ["carto"
+     "ns:demo.core"
+     "form:def"
+     "vis:public"
+     "qn:demo.core/beta-2"
+     "name:beta-2"
+     "file:src/demo/core.clj"
+     "line:11"],
+    :duration "long"}},
+  :failure-names ["^:private leaked"],
+  :malformed-form-names
+  {:count 1,
+   :sample
+   [{:error :malformed-form-name,
+     :reason :metadata-in-name,
+     :file "src/demo/core.clj",
+     :ns "demo.core",
+     :name "^:private leaked",
+     :line 7}]},
+  :needs-rescan true,
+  :certified-files [],
+  :warnings
+  ["malformed-form-names: 1 form(s) rejected; sample: [{:error :malformed-form-name, :reason :metadata-in-name, :file \"src/demo/core.clj\", :ns \"demo.core\", :name \"^:private leaked\", :line 7}]"]},
+ :valid
+ {:entries
+  {"demo.core/alpha"
+   {:type "snippet",
+    :content "(defn alpha)",
+    :tags
+    ["carto"
+     "ns:demo.core"
+     "form:defn"
+     "vis:public"
+     "qn:demo.core/alpha"
+     "name:alpha"
+     "file:src/demo/core.clj"
+     "line:3"],
+    :duration "long"}},
+  :failure-names [],
+  :malformed-form-names nil,
+  :needs-rescan false,
+  :certified-files ["src/demo/core.clj"],
+  :warnings []}}

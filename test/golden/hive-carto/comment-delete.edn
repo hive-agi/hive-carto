@@ -1,0 +1,27 @@
+{:blank-inside {:refused :comment/not-a-comment},
+ :by-hash
+ {:removed 3,
+  :new-content
+  "(ns demo)\n\n\n(defn alive\n  \"doc\n;;; not a comment\"\n  []\n  1) ; trailing\n  ;; indented\n"},
+ :by-text
+ {:removed 3,
+  :new-content
+  "(ns demo)\n\n\n(defn alive\n  \"doc\n;;; not a comment\"\n  []\n  1) ; trailing\n  ;; indented\n"},
+ :code {:refused :comment/not-a-comment},
+ :drifted {:refused :comment/guard-mismatch},
+ :indented
+ {:removed 1,
+  :new-content
+  "(ns demo)\n\n;;; ====\n;;; Stale\n;;; ====\n\n(defn alive\n  \"doc\n;;; not a comment\"\n  []\n  1) ; trailing\n"},
+ :no-guard {:refused :comment/guard-required},
+ :one-guard-wrong {:refused :comment/guard-mismatch},
+ :out-of-range {:refused :comment/out-of-range},
+ :reversed {:refused :comment/bad-range},
+ :single-line
+ {:removed 1,
+  :new-content
+  "(ns demo)\n\n;;; ====\n;;; ====\n\n(defn alive\n  \"doc\n;;; not a comment\"\n  []\n  1) ; trailing\n  ;; indented\n"},
+ :string-line {:refused :comment/not-a-comment},
+ :too-large {:refused :comment/range-too-large},
+ :trailing {:refused :comment/not-a-comment},
+ :unparseable {:refused :comment/unparseable}}

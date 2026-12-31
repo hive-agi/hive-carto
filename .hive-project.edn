@@ -1,0 +1,6 @@
+{:project-id "hive-carto"
+ :parent "hive"
+ :description "Cartography+Artisan IAddon — AST mappings to high-level Clojure ops, attaches to hive-knowledge"
+ :language :clojure
+ :tags ["addon" "carto"] 
+ :carto {:source-roots ["dev" "dev-typed" "proofs" "resources" "src" "test" "test-cljs" "test-recife"]}}

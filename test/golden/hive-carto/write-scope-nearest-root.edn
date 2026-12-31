@@ -1,0 +1,8 @@
+{:blank nil,
+ :git-root "/ws/repo",
+ :lone "/lone",
+ :nested-deps "/ws/repo/sub",
+ :no-marker nil,
+ :non-string nil,
+ :relative nil,
+ :workspace "/ws"}

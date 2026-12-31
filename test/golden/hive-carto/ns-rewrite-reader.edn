@@ -1,0 +1,6 @@
+{:discard {:source "#_(ns ignored) (ns app.new)", :changed? true},
+ :metadata {:source "^:private (ns app.new)", :changed? true},
+ :wrong
+ {:source "(ns other)",
+  :changed? false,
+  :error "Expected ns app.old, found other"}}

@@ -1,0 +1,6 @@
+{:attached "(ns demo)\n(defn kept [] 2)\n"
+ :blank-separator ";; section\n\n"
+ :section-heading ";;; section\n"
+ :indented "  ;; uncertain\n"
+ :modified-prefix ";; changed\n"
+ :nested "(defn outer []\n;; uncertain\n"}

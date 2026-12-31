@@ -1,0 +1,28 @@
+{:imports
+ {:adt/type :Action,
+  :adt/variant :action/foreign-refactor-tx,
+  :qn nil,
+  :command "refactor-tx",
+  :language :toy,
+  :foreign? true,
+  :ops [{:op :edit-imports, :file "/r/f.toy"}],
+  :files ["/r/f.toy"]},
+ :refactor
+ {:adt/type :Action,
+  :adt/variant :action/foreign-refactor-tx,
+  :qn "f/two",
+  :command "refactor-tx",
+  :language :toy,
+  :foreign? true,
+  :ops
+  [{:op :write-form, :qn "f/two", :file "/r/f.toy"}
+   {:op :delete-form, :qn "g/gee", :file "/r/g.toy"}],
+  :files ["/r/f.toy" "/r/g.toy"]},
+ :rename
+ {:adt/type :Action,
+  :adt/variant :action/rename-symbol,
+  :qn "f/one",
+  :new-name "uno",
+  :language :toy,
+  :foreign? true,
+  :files ["/r/f.toy"]}}

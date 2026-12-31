@@ -1,0 +1,1 @@
+{:fn "#(= 2560 %)", :list "(partial + 1)", :symbol "identity"}

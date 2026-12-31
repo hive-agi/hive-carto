@@ -1,0 +1,8 @@
+{:comment "(ns app.old)",
+ :discard "(ns app.old)",
+ :discard-in-meta "(ns app.old)",
+ :empty nil,
+ :legacy-meta "(ns app.old)",
+ :metadata "(ns app.old)",
+ :missing nil,
+ :stacked "(ns app.old)"}

@@ -1,0 +1,11 @@
+{:case-0 {:out :delegating, :in ((defn f [a b] (r/ok a)))},
+ :case-1 {:out :set-builder, :in (#{1})},
+ :case-2
+ {:out :delegating, :in ((defrecord R [a] P (p1 [_] 1) Q (q [_] 2)))},
+ :case-3 {:out :delegating, :in ((def solo))},
+ :case-4
+ {:out :delegating, :in ((defn m "doc" {:k 1} [x] (let [y x] y)))},
+ :case-5 {:out :nil, :in (nil)},
+ :case-6 {:out :delegating, :in ((defadt X))},
+ :case-7
+ {:out :delegating, :in ((defn m "doc" {:k 1} [x] (let [y x] y)))}}

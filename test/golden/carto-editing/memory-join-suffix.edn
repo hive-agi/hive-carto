@@ -1,0 +1,8 @@
+{:absolute true,
+ :bare-name false,
+ :blank false,
+ :longer-tail true,
+ :other-absolute false,
+ :partial-segment false,
+ :relative-tail true,
+ :sibling-dir false}

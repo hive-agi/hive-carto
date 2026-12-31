@@ -1,0 +1,9 @@
+{:aliased-call {:complete? false},
+ :as-keyword {:complete? true},
+ :fully-renamed {:complete? true},
+ :half-renamed {:complete? false},
+ :in-comment {:complete? true},
+ :in-string {:complete? true},
+ :never-mentions {:complete? true},
+ :qualified-call {:complete? false},
+ :untouched {:complete? false}}

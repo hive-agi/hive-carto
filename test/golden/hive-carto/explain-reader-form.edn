@@ -1,0 +1,10 @@
+{:contains
+ "Pattern is a descendant element `(?contains ...)` — matches a form when it, or any form nested inside it, matches: Pattern is reader syntax `#(inc %)` — matches only that reader node, never an ordinary list or vector.",
+ :list
+ "Expected a `(inc ...)` form with exactly 1 args after head (pattern is positional, 2 elements total). Widen with `_` placeholders, or with a `?&rest` / `_&` segment wildcard to absorb any number of forms — a segment may sit anywhere, so `(inc ?&body <last>)` anchors on the final element whatever the body length.",
+ :meta
+ "Pattern is reader syntax `^:k [?x]` — matches only that reader node, never an ordinary list or vector.",
+ :quote
+ "Pattern is reader syntax `'up` — matches only that reader node, never an ordinary list or vector.",
+ :reader-fn
+ "Pattern is reader syntax `#(inc %)` — matches only that reader node, never an ordinary list or vector."}

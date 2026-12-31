@@ -1,0 +1,701 @@
+{:acme-go
+ {:nodes
+  {"cmd.acmed/main"
+   {:file "cmd/acmed/main.go", :line 14},
+   "internal.domain/KindDigital"
+   {:file "internal/domain/order.go",
+    :line 11},
+   "internal.domain/KindGiftCard"
+   {:file "internal/domain/order.go",
+    :line 13},
+   "internal.domain/KindPhysical"
+   {:file "internal/domain/order.go",
+    :line 12},
+   "internal.domain/Line"
+   {:file "internal/domain/order.go",
+    :line 17},
+   "internal.domain/Order"
+   {:file "internal/domain/order.go",
+    :line 24},
+   "internal.domain/Order.Describe"
+   {:file "internal/domain/order.go",
+    :line 43},
+   "internal.domain/Order.Total"
+   {:file "internal/domain/order.go",
+    :line 34},
+   "internal.domain/OrderKind"
+   {:file "internal/domain/order.go",
+    :line 7},
+   "internal.notify/Emailer"
+   {:file "internal/notify/notify.go",
+    :line 7},
+   "internal.notify/Emailer.Send"
+   {:file "internal/notify/notify.go",
+    :line 17},
+   "internal.notify/NewEmailer"
+   {:file "internal/notify/notify.go",
+    :line 12},
+   "internal.order/NewService"
+   {:file "internal/order/service.go",
+    :line 22},
+   "internal.order/Service"
+   {:file "internal/order/service.go",
+    :line 15},
+   "internal.order/Service.Process"
+   {:file "internal/order/service.go",
+    :line 27},
+   "internal.order/Service.Refund"
+   {:file "internal/order/service.go",
+    :line 104},
+   "internal.order/Service.Ship"
+   {:file "internal/order/service.go",
+    :line 86},
+   "internal.order/TestProcessRejectsUnknownKind"
+   {:file "internal/order/service_test.go",
+    :line 39},
+   "internal.order/TestProcessRoutesByKind"
+   {:file "internal/order/service_test.go",
+    :line 15},
+   "internal.order/TestTotalSumsLines"
+   {:file "internal/order/service_test.go",
+    :line 52},
+   "internal.order/newTestService"
+   {:file "internal/order/service_test.go",
+    :line 11},
+   "internal.store/ErrNotFound"
+   {:file "internal/store/store.go",
+    :line 12},
+   "internal.store/ExportLegacy"
+   {:file "internal/store/store.go",
+    :line 68},
+   "internal.store/Memory"
+   {:file "internal/store/store.go",
+    :line 35},
+   "internal.store/Memory.Get"
+   {:file "internal/store/store.go",
+    :line 57},
+   "internal.store/Memory.Save"
+   {:file "internal/store/store.go",
+    :line 46},
+   "internal.store/NewMemory"
+   {:file "internal/store/store.go",
+    :line 41},
+   "internal.store/NewPostgres"
+   {:file "internal/store/postgres.go",
+    :line 14},
+   "internal.store/Postgres"
+   {:file "internal/store/postgres.go",
+    :line 8},
+   "internal.store/Postgres.Get"
+   {:file "internal/store/postgres.go",
+    :line 28},
+   "internal.store/Postgres.Save"
+   {:file "internal/store/postgres.go",
+    :line 19},
+   "internal.store/Store"
+   {:file "internal/store/store.go",
+    :line 15},
+   "internal.store/Store.Get"
+   {:file "internal/store/store.go",
+    :line 17},
+   "internal.store/Store.Save"
+   {:file "internal/store/store.go",
+    :line 16},
+   "internal.store/validate"
+   {:file "internal/store/store.go",
+    :line 21},
+   "pkg.api/Handler"
+   {:file "pkg/api/handler.go", :line 13},
+   "pkg.api/Handler.ServeHTTP"
+   {:file "pkg/api/handler.go", :line 23},
+   "pkg.api/NewHandler"
+   {:file "pkg/api/handler.go", :line 18}},
+  :edges
+  [["cmd.acmed/main"
+    "internal.notify/NewEmailer"
+    :depends-on
+    "cmd/acmed/main.go"
+    16]
+   ["cmd.acmed/main"
+    "internal.order/NewService"
+    :depends-on
+    "cmd/acmed/main.go"
+    17]
+   ["cmd.acmed/main"
+    "internal.store/NewMemory"
+    :depends-on
+    "cmd/acmed/main.go"
+    15]
+   ["cmd.acmed/main"
+    "pkg.api/NewHandler"
+    :depends-on
+    "cmd/acmed/main.go"
+    18]
+   ["internal.domain/KindDigital"
+    "internal.domain/OrderKind"
+    :depends-on
+    "internal/domain/order.go"
+    11]
+   ["internal.domain/KindGiftCard"
+    "internal.domain/OrderKind"
+    :depends-on
+    "internal/domain/order.go"
+    13]
+   ["internal.domain/KindPhysical"
+    "internal.domain/OrderKind"
+    :depends-on
+    "internal/domain/order.go"
+    12]
+   ["internal.domain/Order"
+    "internal.domain/Line"
+    :depends-on
+    "internal/domain/order.go"
+    30]
+   ["internal.domain/Order"
+    "internal.domain/Order.Describe"
+    :contains
+    "internal/domain/order.go"
+    43]
+   ["internal.domain/Order"
+    "internal.domain/Order.Total"
+    :contains
+    "internal/domain/order.go"
+    34]
+   ["internal.domain/Order"
+    "internal.domain/OrderKind"
+    :depends-on
+    "internal/domain/order.go"
+    26]
+   ["internal.domain/Order.Describe"
+    "internal.domain/Order"
+    :depends-on
+    "internal/domain/order.go"
+    43]
+   ["internal.domain/Order.Total"
+    "internal.domain/Order"
+    :depends-on
+    "internal/domain/order.go"
+    34]
+   ["internal.notify/Emailer"
+    "internal.notify/Emailer.Send"
+    :contains
+    "internal/notify/notify.go"
+    17]
+   ["internal.notify/Emailer.Send"
+    "internal.notify/Emailer"
+    :depends-on
+    "internal/notify/notify.go"
+    17]
+   ["internal.notify/NewEmailer"
+    "internal.notify/Emailer"
+    :depends-on
+    "internal/notify/notify.go"
+    12]
+   ["internal.order/NewService"
+    "internal.notify/Emailer"
+    :depends-on
+    "internal/order/service.go"
+    22]
+   ["internal.order/NewService"
+    "internal.order/Service"
+    :depends-on
+    "internal/order/service.go"
+    22]
+   ["internal.order/NewService"
+    "internal.store/Store"
+    :depends-on
+    "internal/order/service.go"
+    22]
+   ["internal.order/Service"
+    "internal.notify/Emailer"
+    :depends-on
+    "internal/order/service.go"
+    17]
+   ["internal.order/Service"
+    "internal.order/Service.Process"
+    :contains
+    "internal/order/service.go"
+    27]
+   ["internal.order/Service"
+    "internal.order/Service.Refund"
+    :contains
+    "internal/order/service.go"
+    104]
+   ["internal.order/Service"
+    "internal.order/Service.Ship"
+    :contains
+    "internal/order/service.go"
+    86]
+   ["internal.order/Service"
+    "internal.store/Store"
+    :depends-on
+    "internal/order/service.go"
+    16]
+   ["internal.order/Service.Process"
+    "internal.domain/KindDigital"
+    :depends-on
+    "internal/order/service.go"
+    53]
+   ["internal.order/Service.Process"
+    "internal.domain/KindGiftCard"
+    :depends-on
+    "internal/order/service.go"
+    59]
+   ["internal.order/Service.Process"
+    "internal.domain/KindPhysical"
+    :depends-on
+    "internal/order/service.go"
+    56]
+   ["internal.order/Service.Process"
+    "internal.domain/Order"
+    :depends-on
+    "internal/order/service.go"
+    27]
+   ["internal.order/Service.Process"
+    "internal.domain/Order.Describe"
+    :depends-on
+    "internal/order/service.go"
+    73]
+   ["internal.order/Service.Process"
+    "internal.notify/Emailer.Send"
+    :depends-on
+    "internal/order/service.go"
+    77]
+   ["internal.order/Service.Process"
+    "internal.order/Service"
+    :depends-on
+    "internal/order/service.go"
+    27]
+   ["internal.order/Service.Process"
+    "internal.store/Store.Save"
+    :depends-on
+    "internal/order/service.go"
+    67]
+   ["internal.order/Service.Refund"
+    "internal.domain/KindDigital"
+    :depends-on
+    "internal/order/service.go"
+    110]
+   ["internal.order/Service.Refund"
+    "internal.domain/KindGiftCard"
+    :depends-on
+    "internal/order/service.go"
+    114]
+   ["internal.order/Service.Refund"
+    "internal.domain/KindPhysical"
+    :depends-on
+    "internal/order/service.go"
+    112]
+   ["internal.order/Service.Refund"
+    "internal.order/Service"
+    :depends-on
+    "internal/order/service.go"
+    104]
+   ["internal.order/Service.Refund"
+    "internal.store/Store.Get"
+    :depends-on
+    "internal/order/service.go"
+    105]
+   ["internal.order/Service.Ship"
+    "internal.domain/KindDigital"
+    :depends-on
+    "internal/order/service.go"
+    92]
+   ["internal.order/Service.Ship"
+    "internal.domain/KindGiftCard"
+    :depends-on
+    "internal/order/service.go"
+    96]
+   ["internal.order/Service.Ship"
+    "internal.domain/KindPhysical"
+    :depends-on
+    "internal/order/service.go"
+    94]
+   ["internal.order/Service.Ship"
+    "internal.order/Service"
+    :depends-on
+    "internal/order/service.go"
+    86]
+   ["internal.order/Service.Ship"
+    "internal.store/Store.Get"
+    :depends-on
+    "internal/order/service.go"
+    87]
+   ["internal.order/TestProcessRejectsUnknownKind"
+    "internal.domain/Line"
+    :depends-on
+    "internal/order/service_test.go"
+    45]
+   ["internal.order/TestProcessRejectsUnknownKind"
+    "internal.domain/Order"
+    :depends-on
+    "internal/order/service_test.go"
+    41]
+   ["internal.order/TestProcessRejectsUnknownKind"
+    "internal.domain/OrderKind"
+    :depends-on
+    "internal/order/service_test.go"
+    43]
+   ["internal.order/TestProcessRejectsUnknownKind"
+    "internal.order/Service.Process"
+    :depends-on
+    "internal/order/service_test.go"
+    47]
+   ["internal.order/TestProcessRejectsUnknownKind"
+    "internal.order/newTestService"
+    :depends-on
+    "internal/order/service_test.go"
+    40]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.domain/KindDigital"
+    :depends-on
+    "internal/order/service_test.go"
+    18]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.domain/KindGiftCard"
+    :depends-on
+    "internal/order/service_test.go"
+    20]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.domain/KindPhysical"
+    :depends-on
+    "internal/order/service_test.go"
+    19]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.domain/Line"
+    :depends-on
+    "internal/order/service_test.go"
+    27]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.domain/Order"
+    :depends-on
+    "internal/order/service_test.go"
+    23]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.domain/OrderKind"
+    :depends-on
+    "internal/order/service_test.go"
+    17]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.order/Service.Process"
+    :depends-on
+    "internal/order/service_test.go"
+    29]
+   ["internal.order/TestProcessRoutesByKind"
+    "internal.order/newTestService"
+    :depends-on
+    "internal/order/service_test.go"
+    16]
+   ["internal.order/TestTotalSumsLines"
+    "internal.domain/Line"
+    :depends-on
+    "internal/order/service_test.go"
+    53]
+   ["internal.order/TestTotalSumsLines"
+    "internal.domain/Order"
+    :depends-on
+    "internal/order/service_test.go"
+    53]
+   ["internal.order/TestTotalSumsLines"
+    "internal.domain/Order.Total"
+    :depends-on
+    "internal/order/service_test.go"
+    54]
+   ["internal.order/newTestService"
+    "internal.notify/NewEmailer"
+    :depends-on
+    "internal/order/service_test.go"
+    12]
+   ["internal.order/newTestService"
+    "internal.order/NewService"
+    :depends-on
+    "internal/order/service_test.go"
+    12]
+   ["internal.order/newTestService"
+    "internal.order/Service"
+    :depends-on
+    "internal/order/service_test.go"
+    11]
+   ["internal.order/newTestService"
+    "internal.store/NewMemory"
+    :depends-on
+    "internal/order/service_test.go"
+    12]
+   ["internal.store/ExportLegacy"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    68]
+   ["internal.store/ExportLegacy"
+    "internal.store/Memory"
+    :depends-on
+    "internal/store/store.go"
+    68]
+   ["internal.store/Memory"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    37]
+   ["internal.store/Memory"
+    "internal.store/Memory.Get"
+    :contains
+    "internal/store/store.go"
+    57]
+   ["internal.store/Memory"
+    "internal.store/Memory.Save"
+    :contains
+    "internal/store/store.go"
+    46]
+   ["internal.store/Memory"
+    "internal.store/Store"
+    :implements
+    "internal/store/store.go"
+    35]
+   ["internal.store/Memory.Get"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    57]
+   ["internal.store/Memory.Get"
+    "internal.store/ErrNotFound"
+    :depends-on
+    "internal/store/store.go"
+    62]
+   ["internal.store/Memory.Get"
+    "internal.store/Memory"
+    :depends-on
+    "internal/store/store.go"
+    57]
+   ["internal.store/Memory.Get"
+    "internal.store/Store.Get"
+    :implements
+    "internal/store/store.go"
+    57]
+   ["internal.store/Memory.Save"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    46]
+   ["internal.store/Memory.Save"
+    "internal.store/Memory"
+    :depends-on
+    "internal/store/store.go"
+    46]
+   ["internal.store/Memory.Save"
+    "internal.store/Store.Save"
+    :implements
+    "internal/store/store.go"
+    46]
+   ["internal.store/Memory.Save"
+    "internal.store/validate"
+    :depends-on
+    "internal/store/store.go"
+    47]
+   ["internal.store/NewMemory"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    42]
+   ["internal.store/NewMemory"
+    "internal.store/Memory"
+    :depends-on
+    "internal/store/store.go"
+    41]
+   ["internal.store/NewPostgres"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/postgres.go"
+    15]
+   ["internal.store/NewPostgres"
+    "internal.store/Postgres"
+    :depends-on
+    "internal/store/postgres.go"
+    14]
+   ["internal.store/Postgres"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/postgres.go"
+    10]
+   ["internal.store/Postgres"
+    "internal.store/Postgres.Get"
+    :contains
+    "internal/store/postgres.go"
+    28]
+   ["internal.store/Postgres"
+    "internal.store/Postgres.Save"
+    :contains
+    "internal/store/postgres.go"
+    19]
+   ["internal.store/Postgres"
+    "internal.store/Store"
+    :implements
+    "internal/store/postgres.go"
+    8]
+   ["internal.store/Postgres.Get"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/postgres.go"
+    28]
+   ["internal.store/Postgres.Get"
+    "internal.store/ErrNotFound"
+    :depends-on
+    "internal/store/postgres.go"
+    31]
+   ["internal.store/Postgres.Get"
+    "internal.store/Postgres"
+    :depends-on
+    "internal/store/postgres.go"
+    28]
+   ["internal.store/Postgres.Get"
+    "internal.store/Store.Get"
+    :implements
+    "internal/store/postgres.go"
+    28]
+   ["internal.store/Postgres.Save"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/postgres.go"
+    19]
+   ["internal.store/Postgres.Save"
+    "internal.store/Postgres"
+    :depends-on
+    "internal/store/postgres.go"
+    19]
+   ["internal.store/Postgres.Save"
+    "internal.store/Store.Save"
+    :implements
+    "internal/store/postgres.go"
+    19]
+   ["internal.store/Postgres.Save"
+    "internal.store/validate"
+    :depends-on
+    "internal/store/postgres.go"
+    20]
+   ["internal.store/Store"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    16]
+   ["internal.store/Store"
+    "internal.store/Store.Get"
+    :contains
+    "internal/store/store.go"
+    17]
+   ["internal.store/Store"
+    "internal.store/Store.Save"
+    :contains
+    "internal/store/store.go"
+    16]
+   ["internal.store/Store.Get"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    17]
+   ["internal.store/Store.Save"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    16]
+   ["internal.store/validate"
+    "internal.domain/Order"
+    :depends-on
+    "internal/store/store.go"
+    21]
+   ["pkg.api/Handler"
+    "internal.order/Service"
+    :depends-on
+    "pkg/api/handler.go"
+    14]
+   ["pkg.api/Handler"
+    "pkg.api/Handler.ServeHTTP"
+    :contains
+    "pkg/api/handler.go"
+    23]
+   ["pkg.api/Handler.ServeHTTP"
+    "internal.domain/Order"
+    :depends-on
+    "pkg/api/handler.go"
+    24]
+   ["pkg.api/Handler.ServeHTTP"
+    "internal.order/Service.Process"
+    :depends-on
+    "pkg/api/handler.go"
+    29]
+   ["pkg.api/Handler.ServeHTTP"
+    "pkg.api/Handler"
+    :depends-on
+    "pkg/api/handler.go"
+    23]
+   ["pkg.api/NewHandler"
+    "internal.order/Service"
+    :depends-on
+    "pkg/api/handler.go"
+    18]
+   ["pkg.api/NewHandler"
+    "pkg.api/Handler"
+    :depends-on
+    "pkg/api/handler.go"
+    18]],
+  :graph
+  [{:from "internal.order/Service.Process",
+    :to "internal.store/Store.Save",
+    :relation :depends-on,
+    :line 67,
+    :callee-rows
+    [{:qn "internal.store/Store.Save",
+      :file "internal/order/service.go",
+      :line 67}],
+    :caller-rows
+    [{:qn "internal.order/Service.Process",
+      :file "internal/order/service.go",
+      :line 67}]}
+   {:from "internal.order/Service.Process",
+    :to "internal.notify/Emailer.Send",
+    :relation :depends-on,
+    :line 77,
+    :callee-rows
+    [{:qn "internal.notify/Emailer.Send",
+      :file "internal/order/service.go",
+      :line 77}],
+    :caller-rows
+    [{:qn "internal.order/Service.Process",
+      :file "internal/order/service.go",
+      :line 77}]}
+   {:from "internal.store/Memory.Save",
+    :to "internal.store/validate",
+    :relation :depends-on,
+    :line 47,
+    :callee-rows
+    [{:qn "internal.store/validate",
+      :file "internal/store/store.go",
+      :line 47}],
+    :caller-rows
+    [{:qn "internal.store/Memory.Save",
+      :file "internal/store/store.go",
+      :line 47}]}
+   {:from "internal.store/Postgres.Save",
+    :to "internal.store/validate",
+    :relation :depends-on,
+    :line 20,
+    :callee-rows
+    [{:qn "internal.store/validate",
+      :file "internal/store/postgres.go",
+      :line 20}],
+    :caller-rows
+    [{:qn "internal.store/Postgres.Save",
+      :file "internal/store/postgres.go",
+      :line 20}]}
+   {:from "cmd.acmed/main",
+    :to "internal.store/NewMemory",
+    :relation :depends-on,
+    :line 15,
+    :callee-rows
+    [{:qn "internal.store/NewMemory",
+      :file "cmd/acmed/main.go",
+      :line 15}],
+    :caller-rows
+    [{:qn "cmd.acmed/main",
+      :file "cmd/acmed/main.go",
+      :line 15}]}],
+  :forms 38,
+  :proof? true}}

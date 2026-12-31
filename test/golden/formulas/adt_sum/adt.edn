@@ -1,0 +1,1 @@
+"(ns acme.events.describe.adt\n  (:require [hive-dsl.adt :refer [defadt]]))\n\n(defadt DescribeKind\n  \"Closed sum over the :type discriminator: one variant per value the source ladder answered, dispatched exhaustively with adt-case.\"\n  [:created {:id string?}]\n  :deleted)\n"

@@ -1,0 +1,3 @@
+{:free {:edit-calls 1, :error? false},
+ :held {:edit-calls 0, :error? true},
+ :self-require {:edit-calls 0, :error? true}}

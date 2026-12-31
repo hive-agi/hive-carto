@@ -1,0 +1,15 @@
+{:formula/id :inline-into-caller
+ :formula/version 1
+ :name "inline-into-caller"
+ :description "Fold a private fn with exactly one caller into that caller and delete it: each call site becomes the callee's body with its arglist bound to the call's arguments under a let, so evaluation order and arity are preserved. The first formula whose repair spans TWO forms — the rewrite target is the CALLER, the callee rides in the rewrite entry — and the first whose smell declares :related-qns so hydration fetches both sources. Refuses a recursive callee, a callee used anywhere as a value rather than called, a multi-arity or destructured arglist, and a call whose argument count disagrees with the arglist. Generates nothing. Refactor target: an indirection that no longer earns its keep, reported by the inline-cand detector."
+ :mechanism :defn
+ :lens #{:cppb/pipeline}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/inline-into-caller-params
+ :blueprint {:nses []}
+ :edges-fn :hive.formula.edges/inline-into-caller
+ :rewrite-fn :hive.formula.rewrite/inline-into-caller
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

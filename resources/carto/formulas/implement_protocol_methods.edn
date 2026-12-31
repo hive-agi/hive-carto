@@ -1,0 +1,15 @@
+{:formula/id :implement-protocol-methods
+ :formula/version 1
+ :name "implement-protocol-methods"
+ :description "Splice a throwing not-implemented stub into an existing deftype/defrecord/extend-type for every method of a declared protocol it does not implement. The declared arglist is reproduced verbatim from the protocol; the body throws, because an implementation cannot be invented — the patch is a scaffold that fails loud, replacing a runtime 'No implementation of method' with a named, located gap. Stubs are spliced into the section following that protocol's own marker symbol, so an impl listing several protocols keeps each method with its owner. extend-protocol is not expressible: it names several types in one form. Generates no namespace. Refactor target: a gap reported by the protocol-impl-gap detector."
+ :mechanism :defrecord
+ :lens #{:solid/lsp :solid/isp}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/implement-protocol-methods-params
+ :blueprint {:nses []}
+ :edges-fn :hive.formula.edges/implement-protocol-methods
+ :rewrite-fn :hive.formula.rewrite/implement-protocol-methods
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

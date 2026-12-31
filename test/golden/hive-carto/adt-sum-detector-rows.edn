@@ -1,0 +1,7 @@
+{:closed-only
+ [[:adt-sum "acme.events/describe" [:created :deleted] false]],
+ :mixed
+ [[:adt-sum "acme.events/describe" [:created :deleted] false]
+  [:adt-sum "acme.events/route" [:a :b :c] false]],
+ :none [],
+ :open-only []}

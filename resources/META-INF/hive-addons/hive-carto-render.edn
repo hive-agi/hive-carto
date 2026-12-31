@@ -1,0 +1,10 @@
+{:addon/id           "hive.knowledge.render"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-carto.cartography.scan.render.addon"
+ :addon/init-fn      "addon-ctor"
+ :addon/capabilities #{:cartography :health-reporting}
+ :addon/dependencies #{}
+ :addon/description  "Hiccup render parser: emits :renders edges during carto scans; lifecycle and health for the active parser."
+ :addon/maturity     :stable
+ :addon/trust-class  :foss}

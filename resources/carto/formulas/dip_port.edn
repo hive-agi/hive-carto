@@ -1,0 +1,49 @@
+{:formula/id :dip-port
+ :formula/version 3
+ :name "dip-port"
+ :description "DIP port subsystem with a closed formula-local Malli registry, value-object contracts, explicit port->schema load order, and a truthful 200-case target QA plan: conformance, relation, reify-spy property, mutation, fixed golden, and boundary integration. Throwing generated adapters remain explicit LSP skips pending real alternatives."
+ :mechanism :defprotocol
+ :lens #{:solid/dip :solid/isp :solid/lsp :cppb/full :ddd/value-object}
+ :modes #{:greenfield}
+ :params-schema :hive.formula/dip-port-params
+ :blueprint
+ {:nses
+  [{:role :port :slot :port
+    :ns "?base-ns.port" :file "?src-dir/?base-path/port.clj"
+    :forms [{:gen :poly/defprotocol}]}
+   {:role :value-objects :slot :schema
+    :ns "?base-ns.schema" :file "?src-dir/?base-path/schema.cljc"
+    :forms [{:gen :schema/register-all}]}
+   {:role :adapter :slot :in-memory
+    :ns "?base-ns.adapters.in-memory" :file "?src-dir/?base-path/adapters/in_memory.clj"
+    :forms [{:gen :poly/in-memory-adapter}]}
+   {:role :adapter :slot :adapter
+    :ns "?base-ns.adapters.?adapter-key" :file "?src-dir/?base-path/adapters/?adapter_key.clj"
+    :for-each :adapters
+    :forms [{:gen :poly/defrecord-stub} {:gen :poly/factory-fn}]}
+   {:role :pipeline :slot :core
+    :ns "?base-ns.core" :file "?src-dir/?base-path/core.clj"
+    :forms [{:gen :cppb/pipeline-fns}]}
+   {:role :boundary :slot :boundary
+    :ns "?base-ns.boundary" :file "?src-dir/?base-path/boundary.clj"
+    :forms [{:gen :cppb/boundary-fn}]}
+   {:role :test :slot :core-test
+    :ns "?base-ns.core-test" :file "?test-dir/?base-path/core_test.clj"
+    :forms [{:gen :test/trifecta} {:gen :test/lsp-doseq}]}]}
+ :edges-fn :hive.formula.edges/dip-port
+ :obligations #{:hive.formula.law/additive-fresh-ns}
+ :certify {:required-tier :structural
+           :post-tier :generative
+           :test-profile
+           {:required-facets #{:test/conformance
+                               :test/relation
+                               :test/contract
+                               :test/property
+                               :test/mutation
+                               :test/golden
+                               :test/lsp
+                               :test/integration}
+            :min-generative-cases 200}
+           :on-shortfall :needs-review}
+ :greenfield {:required-params [:base-ns :base-path :port-name :methods :adapters :value-objects]
+              :skip #{}}}

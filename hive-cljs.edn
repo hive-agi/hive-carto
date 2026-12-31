@@ -1,0 +1,2 @@
+{:hive.cljs/shadow {:nrepl-port 7894}
+ :hive.cljs/builds {:mangle-test {:shadow/id :mangle-test}}}

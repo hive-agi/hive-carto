@@ -1,0 +1,3 @@
+{:abs [:ok "carto_coverage" 4],
+ :boom [:error],
+ :scope [:ok "carto_coverage" 4]}

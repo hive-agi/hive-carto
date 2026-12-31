@@ -1,0 +1,9 @@
+{:deleted [true nil true],
+ :noop {:old "two+", :new "two+", :written? false},
+ :planned nil,
+ :restore [:conflict :restored "orig"],
+ :journal1 true,
+ :update {:old "two", :new "two+", :written? true},
+ :locked :ran,
+ :absent nil,
+ :conflict :carto/write-conflict}

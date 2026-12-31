@@ -1,0 +1,8 @@
+{:case-0 {:out :roots-unknown, :in ("/q/src/c.clj" nil)},
+ :case-1 {:out :outside-source-roots, :in ("/q/src/c.clj" ["/p"])},
+ :case-2 {:out :roots-unknown, :in ("/p/src" nil)},
+ :case-3 {:out :roots-unknown, :in ("/p/test/b.clj" [])},
+ :case-4 {:out :roots-unknown, :in ("/p/src" nil)},
+ :case-5 {:out :roots-unknown, :in ("/p/src" nil)},
+ :case-6 {:out :roots-unknown, :in ("/p/src/a.clj" nil)},
+ :case-7 {:out :roots-unknown, :in ("/p" nil)}}

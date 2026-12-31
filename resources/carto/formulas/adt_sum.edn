@@ -1,0 +1,24 @@
+{:formula/id :adt-sum
+ :formula/version 1
+ :name "adt-sum"
+ :description "Closed sum over a :type-discriminated bag of maps: emit a hive-dsl defadt with one variant per discriminator value, a contract test pinning the variant set, and (brownfield) rewrite the keyword case ladder that switches on the discriminator into an exhaustive adt-case. Only a ladder with NO default branch is closed; one that falls through is an open dispatch and belongs to multi-dispatch. Refactor target: case ladders over a :type/:kind field with no default."
+ :mechanism :defadt
+ :lens #{:clojure/closed-sum :clojure/totality :ddd/value-object}
+ :modes #{:greenfield :brownfield}
+ :params-schema :hive.formula/adt-sum-params
+ :blueprint
+ {:nses
+  [{:role :value-objects :slot :adt
+    :ns "?base-ns.adt" :file "?src-dir/?base-path/adt.clj"
+    :forms [{:gen :adt/defadt}]}
+   {:role :test :slot :adt-test
+    :ns "?base-ns.adt-test" :file "?test-dir/?base-path/adt_test.clj"
+    :forms [{:gen :test/adt-contract}]}]}
+ :edges-fn :hive.formula.edges/adt-sum
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}
+ :greenfield {:required-params [:base-ns :base-path :adt-name :discriminator :variants]
+              :skip #{}}
+ :rewrite-fn :hive.formula.rewrite/adt-sum}

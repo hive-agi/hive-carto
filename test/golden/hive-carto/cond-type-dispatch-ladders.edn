@@ -1,0 +1,24 @@
+{:case-type
+ {:pattern :case-type,
+  :subject x,
+  :dispatch-fn type,
+  :types [:a :b :c],
+  :has-default? false,
+  :branch-count 3},
+ :cond-instance
+ {:pattern :cond-instance,
+  :subject x,
+  :dispatch-fn class,
+  :types [String Long clojure.lang.Keyword],
+  :has-default? true,
+  :branch-count 4},
+ :condp-instance
+ {:pattern :condp-instance,
+  :subject x,
+  :dispatch-fn class,
+  :types [String Long],
+  :has-default? false,
+  :branch-count 2},
+ :keyword-case nil,
+ :mixed-subjects nil,
+ :single-instance nil}

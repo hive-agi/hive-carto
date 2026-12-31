@@ -1,0 +1,2 @@
+{:success {:failed? false :rolled-back? nil :load-ok? true :calls 1 :targeted? true :restored? false}
+ :compile-failure {:failed? true :rolled-back? true :load-ok? false :calls 2 :targeted? true :restored? true}}

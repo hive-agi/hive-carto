@@ -1,0 +1,63 @@
+{:case-0
+ {:out
+  ["carto"
+   "ns:a.b"
+   "form:def"
+   "vis:public"
+   "qn:a.b/f"
+   "name:f"
+   "line:1"],
+  :in ("a.b" {:name "f", :type :def, :private? false, :line 1} nil)},
+ :case-1
+ {:out
+  ["carto"
+   "ns:a.b"
+   "form:defn"
+   "vis:private"
+   "qn:a.b/g"
+   "name:g"
+   "file:src/a/b.clj"
+   "line:1"],
+  :in
+  ("a.b"
+   {:name "g", :type :defn, :private? true, :line 1}
+   "src/a/b.clj")},
+ :case-2
+ {:out
+  ["carto"
+   "ns:a.b"
+   "form:def"
+   "vis:private"
+   "qn:a.b/g"
+   "name:g"
+   "file:src/a/b.clj"],
+  :in ("a.b" {:name "g", :type :def, :private? true} "src/a/b.clj")},
+ :case-3
+ {:out
+  ["carto"
+   "ns:a.b"
+   "form:defn"
+   "vis:private"
+   "qn:a.b/g"
+   "name:g"
+   "file:src/a/b.clj"],
+  :in ("a.b" {:name "g", :type :defn, :private? true} "src/a/b.clj")},
+ :case-4
+ {:out ["carto" "ns:a.b" "form:defn" "vis:public" "qn:a.b/g" "name:g"],
+  :in ("a.b" {:name "g", :type :defn, :private? false} nil)},
+ :case-5
+ {:out ["carto" "ns:a.b" "form:defn" "vis:public" "qn:a.b/g" "name:g"],
+  :in ("a.b" {:name "g", :type :defn, :private? false} nil)},
+ :case-6
+ {:out ["carto" "ns:a.b" "form:defn" "vis:public" "qn:a.b/g" "name:g"],
+  :in ("a.b" {:name "g", :type :defn, :private? false} nil)},
+ :case-7
+ {:out
+  ["carto"
+   "ns:a.b"
+   "form:def"
+   "vis:public"
+   "qn:a.b/f"
+   "name:f"
+   "line:6"],
+  :in ("a.b" {:name "f", :type :def, :private? false, :line 6} nil)}}

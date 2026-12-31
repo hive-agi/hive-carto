@@ -1,0 +1,8 @@
+{:absent {:dry-run? true, :method :fs-delete},
+ :bool-false {:dry-run? true, :method :fs-delete},
+ :bool-true {:dry-run? false, :method :fs-delete, :disk {:ok true}},
+ :junk {:dry-run? true, :method :fs-delete},
+ :number {:dry-run? true, :method :fs-delete},
+ :text-false {:dry-run? true, :method :fs-delete},
+ :text-true {:dry-run? false, :method :fs-delete, :disk {:ok true}},
+ :text-upper {:dry-run? false, :method :fs-delete, :disk {:ok true}}}

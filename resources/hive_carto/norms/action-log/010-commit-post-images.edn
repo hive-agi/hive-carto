@@ -1,0 +1,5 @@
+{:tx-data
+ [{:db/ident       :commit/post-images-edn
+   :db/valueType   :db.type/string
+   :db/cardinality :db.cardinality/one
+   :db/doc         "EDN map of canonical file path -> SHA-256 of the content the commit's apply left on disk (nil for a file it left absent). A snapshot undo restores a file only while it still hashes to this value. The empty string, or a missing attribute on commits written before this norm, means unknown."}]}

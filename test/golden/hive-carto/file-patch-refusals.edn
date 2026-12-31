@@ -1,0 +1,36 @@
+{:refused-only
+ {:hits [],
+  :ns "fixture.refused-only",
+  :refused
+  [{:reason :rewrite/escaped-placeholder,
+    :match-str "(filter #(= (:a %) (:id %)) c)",
+    :line 3,
+    :col 15,
+    :qn "fixture.refused-only/bad"}]},
+ :self-ref
+ {:hits [],
+  :ns "fixture.mixed",
+  :refused
+  [{:qn "fixture.mixed/*eval-fn*", :reason :rewrite/self-reference}
+   {:reason :rewrite/escaped-placeholder,
+    :match-str "(old-eval %)",
+    :line 5,
+    :col 16,
+    :qn "fixture.mixed/template"}]},
+ :skip-exempts
+ {:hits [{:qn "fixture.skip/good", :replacements 1}],
+  :ns "fixture.skip"},
+ :skip-refused
+ {:hits [],
+  :ns "fixture.skip",
+  :skipped [{:qn "fixture.skip/good", :would-have-replaced 1}],
+  :refused
+  [{:reason :rewrite/escaped-placeholder,
+    :match-str "(filter #(= (:a %) (:id %)) c1)",
+    :line 3,
+    :col 14,
+    :qn "fixture.skip/bad"}]},
+ :unreadable
+ {:hits [],
+  :ns "fixture.dup",
+  :refused [{:qn "fixture.dup/m", :reason :rewrite/unreadable}]}}

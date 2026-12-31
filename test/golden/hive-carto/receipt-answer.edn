@@ -1,0 +1,59 @@
+{:applied-unjournaled
+ {:command "raw-splice",
+  :write-outcome :applied-unjournaled,
+  :next
+  "the write landed without a journal; check /src/a.clj before retrying",
+  :ok? false,
+  :applied? true,
+  :journaled? false,
+  :file "/src/a.clj",
+  :error
+  "Raw splice could not be journaled and rollback failed; check the file before retrying"},
+ :journaled-pending
+ {:ok? true,
+  :reindex-reason "reindex still running",
+  :reindexed? false,
+  :file "/src/a.clj",
+  :command "raw-splice",
+  :journaled? true,
+  :scope "acme",
+  :next
+  "write landed and journaled; do not retry; the reindex of scope acme is still running and settles on its own, so do not run carto sync; read its settled outcome and :evidence with carto-editing-status under :post-write :recent (commit-id c1)",
+  :commit-id "c1",
+  :reindex-pending true,
+  :applied? true},
+ :journaled-settled
+ {:command "raw-splice",
+  :applied? true,
+  :journaled? true,
+  :commit-id "c1",
+  :file "/src/a.clj",
+  :scope "acme",
+  :reindexed? true,
+  :ok? true},
+ :no-receipt
+ {:command "raw-splice",
+  :ok? false,
+  :applied? nil,
+  :write-outcome :unknown,
+  :reason :write-outcome-unknown,
+  :error
+  "raw-splice timed out; no write receipt yet; check the file before retrying"},
+ :receipt-says-applied
+ {:command "raw-splice",
+  :write-outcome :applied-unjournaled,
+  :next
+  "the write landed without a journal; check /src/a.clj before retrying",
+  :applied? true,
+  :file "/src/a.clj",
+  :ok? false,
+  :error "raw-splice failed: boom"},
+ :refused
+ {:command "raw-splice",
+  :write-outcome :not-applied,
+  :next "check the file before retrying",
+  :ok? false,
+  :applied? false,
+  :file "/src/a.clj",
+  :error
+  "carto write refused: /src/a.clj changed since the splice was planned. Re-read it and plan again."}}

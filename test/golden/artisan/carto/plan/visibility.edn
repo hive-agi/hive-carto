@@ -1,0 +1,8 @@
+{:case-0 {:out :public, :in nil},
+ :case-1 {:out :private, :in "(defmacro- m [])"},
+ :case-2 {:out :private, :in "(defn- f [])"},
+ :case-3 {:out :private, :in "(def ^{:private true :doc \"d\"} x 1)"},
+ :case-4 {:out :public, :in nil},
+ :case-5 {:out :public, :in nil},
+ :case-6 {:out :public, :in nil},
+ :case-7 {:out :public, :in nil}}

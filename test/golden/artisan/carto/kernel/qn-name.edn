@@ -1,0 +1,8 @@
+{:case-0 {:out nil, :in nil},
+ :case-1 {:out "bare", :in "bare"},
+ :case-2 {:out "f", :in "a.b/f"},
+ :case-3 {:out "f::cmd/create", :in "a.b/f::cmd/create"},
+ :case-4 {:out nil, :in nil},
+ :case-5 {:out nil, :in nil},
+ :case-6 {:out nil, :in nil},
+ :case-7 {:out nil, :in nil}}

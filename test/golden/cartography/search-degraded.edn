@@ -1,0 +1,6 @@
+{"[[:semantic] {:semantic 0} [:semantic]]" {:semantic :errored},
+ "[[:semantic] {:semantic 0} []]" {:semantic :empty},
+ "[[:semantic] {:semantic 4} []]" {},
+ "[[:tag :semantic] {:tag 2, :semantic 0} []]" {:semantic :empty},
+ "[[:tag :structural] {:tag 0, :structural 1} [:tag]]" {:tag :errored},
+ "[[:tag] {:tag 3} []]" {}}

@@ -1,0 +1,33 @@
+;; Namespaces that MUST load on ClojureWasm. Measured 2026-08-20 against
+;; ClojureWasm v1.10.13 (ReleaseSafe, wasm) by process EXIT CODE — a printed
+;; marker lies, since cljw echoes the failing source line back.
+;;
+;; Build mode is recorded because --version does NOT distinguish builds: two
+;; binaries of the same source version, one ReleaseSafe and one ReleaseFast,
+;; both self-report the same string. run.sh prints the full version line, so
+;; compare it against this one before reading a disagreement as a regression.
+;;
+;; This is hive-carto's PORTABLE PURE CORE, not the library: the tag codec, the
+;; edge-tier vocabulary, and the polyglot value objects, port and promoters.
+;; They are `.cljc` and carry no host interop, so the whole provider-rows ->
+;; carto-entries + KG-edges promotion runs here with no JVM.
+;;
+;; Absent, and why:
+;;   ...polyglot.cbm       by design — process exec + clojure.data.json
+;;   ...polyglot.pipeline  by design — hive-cppb macros, hive-dsl.result
+;;   ...polyglot.index     by design — the carto store boundary
+;;   ...handlers.polyglot  by design — carto's command surface
+;;   ...mangle.kernel             .cljc, but does not load — a real gap, not
+;;   ...formulas.schema           a design boundary. Widen when they do.
+;;   every other cartography ns   datahike / neanderthal / rewrite-clj —
+;;                                JVM libraries, not a portability gap.
+{:must-load
+ [hive-carto.cartography.scan.tags
+  hive-carto.cartography.scan.tier
+  hive-carto.cartography.scan.polyglot.schema
+  hive-carto.cartography.scan.polyglot.ports
+  hive-carto.cartography.scan.polyglot.promote
+
+  ;; Pre-existing portable .cljc, confirmed by this matrix rather than assumed.
+  hive-carto.cartography.formulas.test-profile
+  ]}

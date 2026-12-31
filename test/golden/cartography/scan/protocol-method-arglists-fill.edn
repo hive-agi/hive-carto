@@ -1,0 +1,8 @@
+{:already-set [{:ns a.proto, :name m, :arglists ["[self]"], :row 3}],
+ :cljs-method [{:ns a.proto, :name m, :arglists ["[this]"], :row 3}],
+ :empty-filled
+ [{:ns "a.proto", :name "m", :arglists ["[this]"], :row 3}],
+ :header-ignored [{:ns a.proto, :name P, :arglists [], :row 2}],
+ :no-kondo [{:ns a.proto, :name m, :arglists [], :row 3}],
+ :non-protocol [{:ns a.proto, :name m, :arglists [], :row 3}],
+ :symbol-keys [{:ns a.proto, :name m, :arglists ["[this]"], :row 3}]}

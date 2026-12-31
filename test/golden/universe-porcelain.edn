@@ -1,0 +1,14 @@
+{:empty [],
+ :garbage [],
+ :locked-detached
+ [{:path "/m", :head nil, :branch nil, :locked? false, :prunable? false}
+  {:path "/w", :head "11", :branch nil, :locked? true, :prunable? false}],
+ :locked-reason
+ [{:path "/w", :head nil, :branch "x", :locked? true, :prunable? false}],
+ :main-and-prunable
+ [{:path "/m", :head "00", :branch "master", :locked? false, :prunable? false}
+  {:path "/m/.claude/worktrees/live",
+   :head "00",
+   :branch "feat/live",
+   :locked? false,
+   :prunable? true}]}

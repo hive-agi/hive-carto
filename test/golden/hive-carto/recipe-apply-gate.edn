@@ -1,0 +1,8 @@
+{:duplicate
+ {:applied 0,
+  :approved 1,
+  :refused [{:line 2, :col 15, :reason "rewrite/unreadable"}]},
+ :preview
+ {:applied 0,
+  :approved 1,
+  :refused [{:line 2, :col 15, :reason "rewrite/unreadable"}]}}

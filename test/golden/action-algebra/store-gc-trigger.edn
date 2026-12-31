@@ -1,0 +1,1 @@
+{:backing-off :interval, :expired :cap, :over :cap, :under :interval}

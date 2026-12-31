@@ -1,0 +1,10 @@
+{:direct
+ {:degraded :classpath-unavailable,
+  :log-path "/tmp/dump.classpath.log",
+  :warnings ["dependency definitions missing"]},
+ :failed nil,
+ :healthy nil,
+ :partial
+ {:degraded :classpath-unavailable,
+  :log-path "/tmp/dump.classpath.log",
+  :warnings ["dependency definitions missing"]}}

@@ -1,0 +1,32 @@
+{:agree
+ {:in
+  ["ws/member/src/a.clj" "scope-golden-member" "scope-golden-member"],
+  :out "scope-golden-member"},
+ :inferred-is-nearer
+ {:in ["ws/member/src/a.clj" "scope-golden-member" "scope-golden-ws"],
+  :out "scope-golden-member"},
+ :inferred-undeclared
+ {:in
+  ["ws/member/src/a.clj"
+   "scope-golden-elsewhere"
+   "scope-golden-member"],
+  :out "scope-golden-elsewhere"},
+ :member-declared-nearer
+ {:in ["ws/member/src/a.clj" "scope-golden-ws" "scope-golden-member"],
+  :out "scope-golden-member"},
+ :neither {:in ["ws/member/src/a.clj" nil nil], :out nil},
+ :no-path
+ {:in [nil "scope-golden-ws" "scope-golden-member"],
+  :out "scope-golden-ws"},
+ :only-declared
+ {:in ["ws/member/src/a.clj" nil "scope-golden-member"],
+  :out "scope-golden-member"},
+ :only-inferred
+ {:in ["ws/member/src/a.clj" "scope-golden-ws" nil],
+  :out "scope-golden-ws"},
+ :outside-any-manifest
+ {:in ["loose/c.clj" "scope-golden-ws" "scope-golden-member"],
+  :out "scope-golden-ws"},
+ :workspace-file
+ {:in ["ws/src/b.clj" "scope-golden-ws" "scope-golden-member"],
+  :out "scope-golden-ws"}}

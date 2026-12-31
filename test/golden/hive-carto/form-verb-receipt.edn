@@ -1,0 +1,24 @@
+{:delete-form
+ {:receipt-landed? true,
+  :receipt-file? true,
+  :ok true,
+  :applied? true,
+  :reindexed? false,
+  :pending? true,
+  :owed? false},
+ :insert-form
+ {:receipt-landed? true,
+  :receipt-file? true,
+  :ok true,
+  :applied? true,
+  :reindexed? false,
+  :pending? true,
+  :owed? false},
+ :write-form
+ {:receipt-landed? true,
+  :receipt-file? true,
+  :ok true,
+  :applied? true,
+  :reindexed? false,
+  :pending? true,
+  :owed? false}}

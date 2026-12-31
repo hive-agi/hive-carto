@@ -1,0 +1,36 @@
+{:after
+ {:insert-line 3,
+  :new-content
+  "(ns scene)\n(defn alpha [] 1)\n\n(def added 1)\n(defn beta [] 2)\n"},
+ :before
+ {:insert-line 3,
+  :new-content
+  "(ns scene)\n(defn alpha [] 1)\n(def added 1)\n\n(defn beta [] 2)\n"},
+ :eof
+ {:insert-line 4,
+  :new-content
+  "(ns scene)\n(defn alpha [] 1)\n(defn beta [] 2)\n\n(def added 1)\n"},
+ :form-text
+ {:type :carto/invalid-qn,
+  :reason :whitespace,
+  :field :before,
+  :message
+  "Invalid before: before/after take a qualified name like ns/name or ns/name::dispatch, not form text. Invalid qn: whitespace is allowed only around, not inside, an ns/name"},
+ :missing
+ {:type :carto/anchor-not-found,
+  :field :qn,
+  :message "insert-form anchor not found: \"scene/missing\""},
+ :unbalanced-body
+ {:type :carto/insert-refused,
+  :reason :unbalanced-body,
+  :message
+  "new-body is unbalanced: missing 1 closing ')' — first unclosed '(' opened at line 1, col 1"},
+ :unparseable-anchored
+ {:type :carto/source-unparseable,
+  :reason :unparseable-source,
+  :message "Source does not parse; refusing to insert: /x/scene.clj"},
+ :unparseable-eof
+ {:type :carto/source-unparseable,
+  :reason :unparseable-source,
+  :message "Source does not parse; refusing to insert: /x/scene.clj"}
+ :nested {:type :carto/anchor-not-top-level, :field :qn, :message "insert-form anchor \"rc.core/bar\" names the form at line 3, which is not a top-level form: it is nested inside the unnamed top-level form at lines 3-3 (a reader conditional, a (comment ...) block or another wrapper). insert-form places only top-level forms; re-address it: :after \"rc.core/ns\" or :before \"rc.core/baz\".", :enclosing {:line 3, :end-line 3, :anchor nil}, :suggestions [{:after "rc.core/ns"} {:before "rc.core/baz"}]}}

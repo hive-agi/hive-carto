@@ -1,0 +1,28 @@
+{:another-clone {:retirable [], :deferred [], :renamed []},
+ :another-project {:retirable [], :deferred [], :renamed []},
+ :checked-out-live {:retirable [], :deferred [], :renamed []},
+ :git-unknown {:retirable [], :deferred [], :renamed []},
+ :removed-checkout
+ {:retirable
+  [{:key "/nonexistent/m/.claude/worktrees/gone",
+    :scope-id "p@feat~gone",
+    :worktree-dir "/nonexistent/m/.claude/worktrees/gone"}
+   {:key "p@feat~gone",
+    :scope-id "p@feat~gone",
+    :worktree-dir "/nonexistent/m/.claude/worktrees/gone"}],
+  :deferred [],
+  :renamed []},
+ :renamed
+ {:retirable [],
+  :deferred [],
+  :renamed
+  [{:key "k",
+    :scope-id "p@feat~gone",
+    :worktree-dir "/nonexistent/m/.claude/worktrees/gone"}]},
+ :still-registered
+ {:retirable [],
+  :deferred
+  [{:key "k",
+    :scope-id "p@feat~gone",
+    :worktree-dir "/nonexistent/m/.claude/worktrees/gone"}],
+  :renamed []}}

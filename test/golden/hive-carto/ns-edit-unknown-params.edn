@@ -1,0 +1,5 @@
+{:alias [:alias],
+ :clean [],
+ :dispatcher [],
+ :dry-run [:dry-run],
+ :several [:alpha :zeta]}

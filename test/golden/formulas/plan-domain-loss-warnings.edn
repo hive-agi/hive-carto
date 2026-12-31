@@ -1,0 +1,15 @@
+{:all-declared [],
+ :gift-dropped
+ [{:warning :formula/ladder-branches-dropped,
+   :dropped [:gift],
+   :declared [:digital :physical :service],
+   :message
+   "The harvested case ladder answers [:gift] but :variants does not declare it: the rewrite emits no method for that dispatch value, so the ladder's behaviour on it is lost. Declare every ladder branch as a variant."}],
+ :no-harvest [],
+ :over-declared [],
+ :two-dropped
+ [{:warning :formula/ladder-branches-dropped,
+   :dropped [:gift :physical],
+   :declared [:digital :service],
+   :message
+   "The harvested case ladder answers [:gift :physical] but :variants does not declare them: the rewrite emits no method for those dispatch values, so the ladder's behaviour on them is lost. Declare every ladder branch as a variant."}]}

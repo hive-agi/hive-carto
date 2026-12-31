@@ -1,0 +1,5 @@
+{:forced-fixed nil,
+ :forced-miss {:ms 7200000, :until 7201000},
+ :interval-over {:ms 7200000, :until 5},
+ :second-miss {:ms 14400000, :until 14401000},
+ :under-resets nil}

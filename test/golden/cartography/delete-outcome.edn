@@ -1,0 +1,9 @@
+{"false" true,
+ "nil" true,
+ "true" false,
+ "{:error \"boom\"}" true,
+ "{:id \"x\"}" false,
+ "{:success? false}" true,
+ "{:success? true, :error \"partial\"}" true,
+ "{:success? true}" false,
+ "{}" false}

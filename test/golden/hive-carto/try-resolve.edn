@@ -1,0 +1,4 @@
+{:present "#'clojure.core/inc",
+ :absent-ns nil,
+ :absent-var nil,
+ :unqualified nil}

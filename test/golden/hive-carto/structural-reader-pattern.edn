@@ -1,0 +1,1 @@
+{:fn (?reader-fn str %), :list (str %), :scalar foo}

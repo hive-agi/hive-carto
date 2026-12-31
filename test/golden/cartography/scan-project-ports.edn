@@ -1,0 +1,6 @@
+{:one {:files 1 :snippets 1 :hashes 1
+       :calls [:pool [:submit :test-pool [["/proj/src/demo/core.clj" "demo.core"]]]
+               [:embed 1] [:hashes 1]]}
+ :many {:files 1 :snippets 3 :hashes 1
+        :calls [:pool [:submit :test-pool [["/proj/src/demo/core.clj" "demo.core"]]]
+                [:embed 3] [:hashes 1]]}}

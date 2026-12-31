@@ -1,0 +1,47 @@
+{:eq-nil-to-nil-pred-reader-fn [[29 11 "#(= nil %)" "#(nil? %)"]],
+ :not-nil-pred-to-some-reader-fn
+ [[30 11 "#(not (nil? %))" "#(some? %)"]],
+ :ttrack-port-current-time-millis-reader-fn
+ [[13
+   4
+   "#(System/currentTimeMillis)"
+   "#(hive-ttracking.clock/now-millis)"]],
+ :ttrack-port-fq-instant-now-reader-fn
+ [[14
+   19
+   "#(java.time.Instant/now)"
+   "#(hive-ttracking.clock/now-instant)"]],
+ :ttrack-port-fq-local-date-now-reader-fn
+ [[17
+   21
+   "#(java.time.LocalDate/now)"
+   "#(hive-ttracking.clock/now-local-date)"]],
+ :ttrack-port-fq-local-date-time-now-reader-fn
+ [[16
+   25
+   "#(java.time.LocalDateTime/now)"
+   "#(hive-ttracking.clock/now-local-date-time)"]],
+ :ttrack-port-fq-zoned-date-time-now-reader-fn
+ [[15
+   25
+   "#(java.time.ZonedDateTime/now)"
+   "#(hive-ttracking.clock/now-zoned-date-time)"]],
+ :ttrack-port-fully-qualified-current-time-millis-reader-fn
+ [[13
+   32
+   "#(java.lang.System/currentTimeMillis)"
+   "#(hive-ttracking.clock/now-millis)"]],
+ :ttrack-port-instant-now-reader-fn
+ [[14 4 "#(Instant/now)" "#(hive-ttracking.clock/now-instant)"]],
+ :ttrack-port-local-date-now-reader-fn
+ [[17 4 "#(LocalDate/now)" "#(hive-ttracking.clock/now-local-date)"]],
+ :ttrack-port-local-date-time-now-reader-fn
+ [[16
+   4
+   "#(LocalDateTime/now)"
+   "#(hive-ttracking.clock/now-local-date-time)"]],
+ :ttrack-port-zoned-date-time-now-reader-fn
+ [[15
+   4
+   "#(ZonedDateTime/now)"
+   "#(hive-ttracking.clock/now-zoned-date-time)"]]}

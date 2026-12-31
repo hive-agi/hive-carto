@@ -1,0 +1,8 @@
+{:crlf-meta
+ "^:m\r\n(ns crlf4\r\n  (:require [a.b]\r\n            [c.d :as cd]))\r\n(def s \"a\nb\")\r\n",
+ :crlf-plain
+ "(ns crlf2\r\n  (:require [a.b]\r\n            [c.d :as cd]))\r\n(def x \"line1\r\nline2\")\r\n",
+ :lf-plain
+ "(ns lf1\n  (:require [a.b]\n            [c.d :as cd]))\n\n(def x \"q\r\")\n",
+ :mixed-meta
+ "^:meta\n(ns crlf3\r\n  (:require [a.b]\r\n            [c.d :as cd]))\n(def s \"a\nb\")\r\n"}

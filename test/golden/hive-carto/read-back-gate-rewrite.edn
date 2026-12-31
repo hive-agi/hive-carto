@@ -1,0 +1,6 @@
+{:breaks {:error :rewrite/unreadable, :message "Duplicate key: :a"},
+ :nested-fn
+ {:error :rewrite/unreadable, :message "Nested #()s are not allowed"},
+ :record {:ok "[#rec1.R{:a 1} (new x)]"},
+ :still-reads {:ok "(g {:a 1})"},
+ :was-broken {:ok "[#=(+ 1 2) (new x)]"}}

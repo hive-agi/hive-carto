@@ -1,0 +1,34 @@
+{:config
+ {:status :shortfall,
+  :admitted [["/work/proj/src" :scoped-target-source]],
+  :refused [["/home/u/.ssh" :config-mount]],
+  :shortfalls [:refused-entries]},
+ :empty
+ {:status :shortfall,
+  :admitted [],
+  :refused [],
+  :shortfalls [:no-admissible-entries]},
+ :local
+ {:status :resolved,
+  :admitted [["/work/libs/dsl/src" :workspace-local-root]],
+  :refused [],
+  :shortfalls []},
+ :materialized
+ {:status :resolved,
+  :admitted [["/tmp/hive-formula-verify-abc/src" :materialized-root]],
+  :refused [],
+  :shortfalls []},
+ :maven
+ {:status :resolved,
+  :admitted
+  [["/home/u/.m2/repository/org/clojure/clojure/1.12.6/clojure-1.12.6.jar"
+    :maven-artifact]],
+  :refused [],
+  :shortfalls []},
+ :project
+ {:status :resolved,
+  :admitted
+  [["/work/proj/src" :scoped-target-source]
+   ["/work/proj/test" :scoped-target-source]],
+  :refused [],
+  :shortfalls []}}

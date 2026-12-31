@@ -1,0 +1,9 @@
+{:all-dims [:nesting-depth :cyclomatic :rebinding :arity :body-loc],
+ :arity-only [:arity],
+ :at-the-limit [],
+ :clean [],
+ :nesting-only [:nesting-depth],
+ :one-over [:cyclomatic],
+ :rebinding-only [:rebinding],
+ :two-dims [:nesting-depth :cyclomatic],
+ :unknown-dim []}

@@ -1,0 +1,3 @@
+{:scan-error {:readiness :error :carto-scan? true :legacy-hint? false :legacy-dispatch? true}
+ :empty {:readiness :empty :carto-scan? true :legacy-hint? false :legacy-dispatch? true}
+ :ready {:readiness :ready :carto-scan? false :legacy-hint? false :legacy-dispatch? true}}

@@ -1,0 +1,14 @@
+{:after-first
+ {:reason "changed-after-read",
+  :rolled-back? true,
+  :raced-intact? true,
+  :other-intact? true,
+  :writes ["/repo/f.toy" "/repo/f.toy"],
+  :reindexes []},
+ :first
+ {:reason "changed-after-read",
+  :rolled-back? false,
+  :raced-intact? true,
+  :other-intact? true,
+  :writes [],
+  :reindexes []}}

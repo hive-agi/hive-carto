@@ -1,0 +1,42 @@
+{:both-done {:outcome {:reindex :indexed}, :clear-owed? true},
+ :both-failed
+ {:outcome
+  {:reindex :error,
+   :reason
+   "reindex failed; KG re-projection did not complete; its commit stays owed for reconcile"},
+  :clear-owed? false},
+ :index-failed
+ {:outcome {:reindex :error, :reason "offline"}, :clear-owed? true},
+ :index-threw
+ {:outcome {:reindex :error, :reason "reindex threw: boom"},
+  :clear-owed? true},
+ :reprojection-incomplete
+ {:outcome
+  {:reindex :error,
+   :reason
+   "KG re-projection did not complete; its commit stays owed for reconcile"},
+  :clear-owed? false},
+ :reprojection-needs-rescan
+ {:outcome
+  {:reindex :error,
+   :reason
+   "KG re-projection needs a rescan; its commit stays owed for reconcile"},
+  :clear-owed? false},
+ :reprojection-reported-errors
+ {:outcome
+  {:reindex :error,
+   :reason
+   "KG re-projection reported errors: lsp down; its commit stays owed for reconcile"},
+  :clear-owed? false},
+ :reprojection-superseded
+ {:outcome
+  {:reindex :error,
+   :reason
+   "KG re-projection projected superseded bytes of /src/a.clj; the newer write's own pass or reconcile converges; its commit stays owed for reconcile"},
+  :clear-owed? false},
+ :reprojection-threw
+ {:outcome
+  {:reindex :error,
+   :reason
+   "KG re-projection threw: scan exploded; its commit stays owed for reconcile"},
+  :clear-owed? false}}

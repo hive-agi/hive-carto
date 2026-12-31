@@ -1,0 +1,51 @@
+{:case-0
+ {:out {:source "(ns", :replacements 0},
+  :in ("(ns" {:where {:pattern (foo ?x)}, :to 42})},
+ :case-1
+ {:out {:source "(ns", :replacements 0},
+  :in ("(ns" {:where {:pattern (bar _)}, :to plain})},
+ :case-2
+ {:out
+  {:source "(ns a.b) (foo 1) (foo 2)",
+   :replacements 0,
+   :refused
+   [{:reason :rewrite/missing-capture,
+     :message "Missing binding for capture in template",
+     :match-str "(foo 1)",
+     :line 1,
+     :col 10}
+    {:reason :rewrite/missing-capture,
+     :message "Missing binding for capture in template",
+     :match-str "(foo 2)",
+     :line 1,
+     :col 18}]},
+  :in
+  ("(ns a.b) (foo 1) (foo 2)"
+   {:where {:pattern (foo ?x)},
+    :to (f ?a [?b ?a]),
+    :skip-qns [a.b/g nil]})},
+ :case-3
+ {:out {:source "(foo 1)", :replacements 0},
+  :in
+  ("(foo 1)" {:where {:pattern (nope)}, :to plain, :skip-qns nil})},
+ :case-4
+ {:out {:source "(ns a.b) [1 1] [2 2]", :replacements 2},
+  :in
+  ("(ns a.b) (foo 1) (foo 2)"
+   {:where {:pattern (foo ?x)},
+    :to [?x ?x],
+    :skip-qns ["a.b/f" "a.b/f"]})},
+ :case-5
+ {:out {:source "(ns a.b) nil nil", :replacements 2},
+  :in
+  ("(ns a.b) (foo 1) (foo 2)"
+   {:where {:pattern (foo ?x)},
+    :to nil,
+    :skip-qns [a.b/g a.b/g nil a.b/g]})},
+ :case-6
+ {:out {:source "(foo 1)", :replacements 0},
+  :in
+  ("(foo 1)" {:where {:pattern (nope)}, :to plain, :skip-qns nil})},
+ :case-7
+ {:out {:source "(ns c.d) (bar 1)", :replacements 0},
+  :in ("(ns c.d) (bar 1)" {:where {:pattern (foo ?x)}, :to [?x ?x]})}}

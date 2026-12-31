@@ -1,0 +1,17 @@
+{:case-0
+ {:out {:name nil, :type :defn, :arities []}, :in ({:type :defn})},
+ :case-1
+ {:out {:name nil, :type :defmacro, :arities []},
+  :in ({:name nil, :type :defmacro, :arities []})},
+ :case-2
+ {:out {:name nil, :type :ns, :arities []},
+  :in ({:type :ns, :body-str "(def b 1)"})},
+ :case-3
+ {:out {:name nil, :type nil, :arities []},
+  :in ({:body-str "(defn a [x] x)"})},
+ :case-4
+ {:out {:name "c", :type :defmacro, :arities []},
+  :in ({:name "c", :type :defmacro, :body-str "(defn a [])"})},
+ :case-5
+ {:out {:name nil, :type :defmacro, :arities []},
+  :in ({:type :defmacro, :body-str "(def b 1)"})}}

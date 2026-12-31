@@ -1,0 +1,18 @@
+{:anchored-tail {:body "(a) (b) (c)", :e "e"},
+ :blank-segment {:e "e"},
+ :empty-segment {:body "(a)", :e "e"},
+ :lazy-first-catch
+ {:after "(catch Bar e nil)", :body "(a)", :e "e", :klass "Foo"},
+ :mid-segment {:after "(finally (close!))", :body "(a)", :e "e"},
+ :nested-segment
+ {:a "st", :args "[x]", :f "assoc", :kvs ":a 1 :b 2", :name "f"},
+ :positional-arity-miss nil,
+ :positional-blank {},
+ :positional-exact {:body "(a)", :e "e"},
+ :scalar-literal {:second "2"},
+ :segment-absorbs-all
+ {:everything "(a) (b) (c) (catch Exception e nil)"},
+ :segment-only-head {:name "f", :rest "[x] (inc x) (dec x)"},
+ :segment-wrong-anchor nil,
+ :segment-wrong-head nil,
+ :vector-segment {:tail "2 3 4"}}

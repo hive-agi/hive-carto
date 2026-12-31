@@ -1,0 +1,11 @@
+{:bang-ident {:modes [:semantic :tag], :exact-name "scan-files!"},
+ :blank {:modes [:tag], :exact-name nil},
+ :camel
+ {:modes [:semantic :tag], :exact-name "StructuralOutlineProvider"},
+ :kebab
+ {:modes [:semantic :tag], :exact-name "derive-ns-from-file-path"},
+ :plain-word {:modes [:semantic], :exact-name nil},
+ :prose {:modes [:semantic], :exact-name nil},
+ :qualified {:modes [:semantic :tag], :exact-name "scan-files!"},
+ :question {:modes [:semantic], :exact-name nil},
+ :regex-slashes {:modes [:semantic], :exact-name nil}}

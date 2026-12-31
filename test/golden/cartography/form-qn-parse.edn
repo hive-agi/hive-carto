@@ -1,0 +1,10 @@
+{:bad-base :whitespace,
+ :bad-vector :dispatch,
+ :keyword "scene/draw::::square",
+ :map "scene/draw::{:k ::v}",
+ :missing :blank-dispatch,
+ :no-short :shape,
+ :short "defmulti:draw",
+ :slashed-symbol "scene/draw::a/0",
+ :trailing :dispatch,
+ :vector "scene/draw::[::a]"}

@@ -1,0 +1,4 @@
+[{:fn "f", :kind :leading-group-forwarded, :suggests? true}
+ {:fn "k", :kind :leading-group-forwarded, :suggests? true}
+ {:fn "m", :kind :param-map-needs-review, :suggests? false}
+ {:fn "p", :kind :param-map-needs-review, :suggests? false}]

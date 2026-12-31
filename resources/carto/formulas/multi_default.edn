@@ -1,0 +1,19 @@
+{:formula/id :multi-default
+ :formula/version 1
+ :name "multi-default"
+ :description "Totality guard for an EXISTING defmulti that ships no :default method: insert one closed err-returning default into the multi's own namespace, so an unrecognized dispatch value returns r/err instead of throwing IllegalArgumentException. Brownfield-only and purely additive — the row is generated INTO the existing ns via :on-exists :insert, never as a fresh file. Refactor target: the :dyn-dispatch detector's candidates."
+ :mechanism :defmulti
+ :lens #{:solid/ocp :solid/lsp :clojure/open-dispatch :clojure/totality}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/multi-default-params
+ :blueprint
+ {:nses
+  [{:role :adapter :slot :default-method
+    :ns "?base-ns" :file "?src-dir/?base-path.clj"
+    :on-exists :insert
+    :forms [{:gen :poly/defmethod-default}]}]}
+ :edges-fn :hive.formula.edges/multi-default
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

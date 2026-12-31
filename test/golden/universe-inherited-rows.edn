@@ -1,0 +1,4 @@
+{:facade-down nil,
+ :plain-scope ({:id "p", :content? true}),
+ :worktree-scope
+ ({:id "p@feat~x", :content? true} {:id "p", :content? true})}

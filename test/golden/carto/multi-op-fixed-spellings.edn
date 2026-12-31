@@ -1,0 +1,25 @@
+{:normalize
+ {:blank {:error "op is a blank command"},
+  :map {:command "read-form", :id "x", :params {:qn "a/b"}},
+  :map-alias
+  {:command "read-form",
+   :id nil,
+   :params {:dry_run true, :dry-run true}},
+  :map-no-cmd {:error "op map is missing :command"},
+  :token {:command "patterns-list", :params {}},
+  :vector {:command "read-form", :id 1, :params {:qn "a/b"}},
+  :vector-bad
+  {:error "op vector's second element must be a param map"},
+  :vector-bare {:command "patterns-list", :params {}}},
+ :parse
+ {:edn-token {:ops [patterns-list]},
+  :edn-vec {:ops [{:command "ns"}]},
+  :empty {:error "ops is empty"},
+  :garbage
+  {:error
+   "ops is not readable as edn or json. Send a vector of op-specs."},
+  :json-vec {:ops [{:command "ns", :qn "a/b"}]},
+  :lone-map {:ops [{:command "ns"}]},
+  :nil {:error "ops is empty"},
+  :number
+  {:error "ops must be a vector of op-specs, got java.lang.Long"}}}

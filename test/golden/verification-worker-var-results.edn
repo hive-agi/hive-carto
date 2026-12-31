@@ -1,0 +1,7 @@
+{:errored {"a.t/err-var" {:status :error, :assertions 3, :cases 0}},
+ :failed {"a.t/bad-var" {:status :fail, :assertions 2, :cases 0}},
+ :green {"a.t/ok-var" {:status :ok, :assertions 2, :cases 0}},
+ :green-skip
+ {"a.t/empty-var" {:status :empty, :assertions 0, :cases 0}},
+ :none {},
+ :property {"a.t/spec" {:status :ok, :assertions 1, :cases 199}}}

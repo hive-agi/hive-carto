@@ -1,0 +1,9 @@
+{:collections-still {:qns ["a/b"], :limit 5},
+ :delete-file-i-mean-it {:i-mean-it true},
+ :insert-form-preview {:preview? false},
+ :raw-splice-line-range
+ {:line-range {:start {:line 4, :col 8}, :end {:line 4, :col 9}}},
+ :select-stays-text {:select "count", :query "12"},
+ :unreadable-left
+ {:target-line "x", :preview? "maybe", :line-range "[1]"},
+ :write-form-target-line {:target-line 18, :target-col 3}}

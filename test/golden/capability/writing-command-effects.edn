@@ -1,0 +1,8 @@
+{:raw-splice
+ {:status "capability/declared",
+  :schema "carto/raw-splice-args",
+  :effects #{"effect/write" "effect/read" "effect/index"}},
+ :write-form
+ {:status "capability/declared",
+  :schema "carto/write-form-args",
+  :effects #{"effect/write"}}}

@@ -1,0 +1,10 @@
+;; Classpath for the cljw load matrix. cljw resolves :git/url + :local/root
+;; only, so hive-carto's own src arrives as a PATH rather than as a dependency
+;; — its deps.edn pins everything by :mvn/version, which cljw cannot fetch.
+;; Only the portable pure core is required to load here, and it needs malli
+;; and nothing else; malli is pinned by the sha the matrix was measured at.
+{:paths ["../../../src"]
+ :deps {metosin/malli     {:git/url "https://github.com/metosin/malli.git"
+                           :git/sha "a74e3b45efa30b3bcdb2e997f337c71614eba3c5"}
+        borkdude/dynaload {:git/url "https://github.com/borkdude/dynaload.git"
+                           :git/sha "3c1242125307b983db0f6abb289d52a684a7f710"}}}

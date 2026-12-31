@@ -1,0 +1,5 @@
+{:absent nil,
+ :error nil,
+ :no-forms #{},
+ :no-ns nil,
+ :outline #{"demo.a/ns" "demo.a/f"}}

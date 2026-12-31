@@ -1,0 +1,7 @@
+{"cp-0" {:stamp "abc", :entries ["a.jar" "b.jar"]},
+ "cp-1" nil,
+ "cp-2" nil,
+ "cp-3" nil,
+ "cp-4" nil,
+ "cp-5" {:stamp "abc", :entries ["a.jar"]},
+ "cp-6" nil}

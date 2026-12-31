@@ -1,0 +1,4 @@
+{:malli "(ns foo.contracts)\n\n(m/=> a.c/f [:=> [:cat :int] :int])\n\n(defn g [x] (a.c/f x))\n"
+ :spec "(ns foo.contracts)\n\n(s/fdef a.c/f :args (s/cat :x int?) :ret int?)\n\n(defn g [x] (a.c/f x))\n"
+ :typed "(ns foo.contracts)\n\n(t/ann a.c/f [Int :-> Int])\n\n(defn g [x] (a.c/f x))\n"
+ :defalias "(ns foo.contracts)\n\n(t/defalias a.c/f (t/U Int))\n\n(defn g [x] (a.c/f x))\n"}

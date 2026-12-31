@@ -1,0 +1,6 @@
+{"inside" :no-rows-in-root,
+ "nil-roots" :roots-unknown,
+ "no-roots" :roots-unknown,
+ "outside" :outside-source-roots,
+ "prefix-sibling" :outside-source-roots,
+ "root-itself" :no-rows-in-root}

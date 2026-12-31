@@ -1,0 +1,11 @@
+{:duplicates
+ {:files 1, :retracted 2, :edges-retracted 2, :hash-rows 2},
+ :keep-nothing
+ {:files 1, :retracted 2, :edges-retracted 2, :hash-rows 2},
+ :keeps-owned
+ {:files 1, :retracted 1, :edges-retracted 1, :hash-rows 2},
+ :no-files {:files 0, :retracted 0, :edges-retracted 0, :hash-rows 0},
+ :no-store {:files 1, :retracted 2, :edges-retracted 2, :hash-rows 0},
+ :sweep-down
+ {:files 1, :retracted 0, :edges-retracted 0, :hash-rows 2},
+ :two-files {:files 2, :retracted 4, :edges-retracted 4, :hash-rows 2}}

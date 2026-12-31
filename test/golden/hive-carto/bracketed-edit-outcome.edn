@@ -1,0 +1,31 @@
+{:landed-indexed
+ {:answer {:ok? true, :applied? true},
+  :facts
+  [[:carto/operation-started nil nil]
+   [:carto/operation-completed
+    "raw-splice applied and indexed"
+    :passed]]},
+ :landed-not-indexed
+ {:answer {:ok? true, :applied? true},
+  :facts
+  [[:carto/operation-started nil nil]
+   [:carto/operation-completed
+    "raw-splice applied, not indexed"
+    :not-run]]},
+ :landed-unjournaled
+ {:answer {:ok? false, :applied? true},
+  :facts
+  [[:carto/operation-started nil nil]
+   [:carto/operation-failed
+    "raw-splice failed: applied, not journaled; rollback failed"
+    :failed]]},
+ :preview
+ {:answer {:ok? true, :applied? false},
+  :facts [[:carto/operation-planned "raw-splice planned" nil]]},
+ :refused
+ {:answer {:ok? false, :applied? false},
+  :facts
+  [[:carto/operation-started nil nil]
+   [:carto/operation-failed
+    "raw-splice failed: carto write refused: f changed since the splice was planned. Re-read it and plan again."
+    :failed]]}}

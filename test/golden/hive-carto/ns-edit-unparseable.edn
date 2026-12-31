@@ -1,0 +1,3 @@
+{:meta-unclosed {:error-prefix "ns-edit failed: ", :unchanged? true},
+ :unclosed-later {:error-prefix "ns-edit failed: ", :unchanged? true},
+ :unclosed-ns {:error-prefix "ns-edit failed: ", :unchanged? true}}

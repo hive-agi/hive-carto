@@ -1,0 +1,6 @@
+{:amp "app.core/f::&",
+ :decoded "app.core/f::[<]",
+ :invalid :dispatch,
+ :no-short :shape,
+ :numeric "app.core/f::[<]",
+ :short "defn:alpha"}

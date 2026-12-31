@@ -1,0 +1,163 @@
+{:case-0
+ {:out
+  {"e.f/o"
+   {:type "snippet",
+    :content
+    "(dependency-call e.f/o\n  {:source :clj-kondo/lint-as\n   :semantics []})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:lint-as"
+     "ns:e.f"
+     "form:dependency-call"
+     "vis:public"
+     "qn:e.f/o"
+     "name:o"
+     "file:"
+     "line:1"],
+    :duration "long"}},
+  :in (nil {:lint-as {"e.f/o" [], bare :T, "plain" #{}}})},
+ :case-1
+ {:out
+  {"c.d/n"
+   {:type "snippet",
+    :content
+    "(dependency-call c.d/n\n  {:source :clj-kondo/lint-as\n   :semantics ()})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:lint-as"
+     "ns:c.d"
+     "form:dependency-call"
+     "vis:public"
+     "qn:c.d/n"
+     "name:n"
+     "file:95023669-3741-4166-ac7e-b92c13a809c2"
+     "line:1"],
+    :duration "long"},
+   "a.b/m"
+   {:type "snippet",
+    :content
+    "(dependency-call a.b/m\n  {:source :clj-kondo/lint-as\n   :semantics nil})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:lint-as"
+     "ns:a.b"
+     "form:dependency-call"
+     "vis:public"
+     "qn:a.b/m"
+     "name:m"
+     "file:95023669-3741-4166-ac7e-b92c13a809c2"
+     "line:1"],
+    :duration "long"},
+   "j.k/r"
+   {:type "snippet",
+    :content
+    "(dependency-call j.k/r\n  {:source :clj-kondo/macroexpand\n   :semantics nil})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:macroexpand"
+     "ns:j.k"
+     "form:dependency-call"
+     "vis:public"
+     "qn:j.k/r"
+     "name:r"
+     "file:95023669-3741-4166-ac7e-b92c13a809c2"
+     "line:1"],
+    :duration "long"}},
+  :in
+  (#uuid "95023669-3741-4166-ac7e-b92c13a809c2"
+   {:lint-as {c.d/n (), a.b/m nil},
+    :hooks {:macroexpand #:j.k{r nil}}})},
+ :case-2
+ {:out
+  {"l.m/s"
+   {:type "snippet",
+    :content
+    "(dependency-call l.m/s\n  {:source :clj-kondo/config-in-call\n   :semantics nil})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:config-in-call"
+     "ns:l.m"
+     "form:dependency-call"
+     "vis:public"
+     "qn:l.m/s"
+     "name:s"
+     "file:"
+     "line:1"],
+    :duration "long"}},
+  :in (nil {:lint-as {}, :config-in-call #:l.m{s nil}})},
+ :case-3 {:out {}, :in (nil {:config-in-call {}})},
+ :case-4
+ {:out
+  {"l.m/s"
+   {:type "snippet",
+    :content
+    "(dependency-call l.m/s\n  {:source :clj-kondo/config-in-call\n   :semantics nil})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:config-in-call"
+     "ns:l.m"
+     "form:dependency-call"
+     "vis:public"
+     "qn:l.m/s"
+     "name:s"
+     "file:10"
+     "line:1"],
+    :duration "long"}},
+  :in (10N {:lint-as {}, :config-in-call #:l.m{s nil}})},
+ :case-5
+ {:out
+  {"a.b/m"
+   {:type "snippet",
+    :content
+    "(dependency-call a.b/m\n  {:source :clj-kondo/lint-as\n   :semantics nil})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:lint-as"
+     "ns:a.b"
+     "form:dependency-call"
+     "vis:public"
+     "qn:a.b/m"
+     "name:m"
+     "file:"
+     "line:1"],
+    :duration "long"},
+   "l.m/s"
+   {:type "snippet",
+    :content
+    "(dependency-call l.m/s\n  {:source :clj-kondo/config-in-call\n   :semantics nil})",
+    :tags
+    ["carto"
+     "analysis:clj-kondo"
+     "source:semantic"
+     "dependency-semantics"
+     "semantics:config-in-call"
+     "ns:l.m"
+     "form:dependency-call"
+     "vis:public"
+     "qn:l.m/s"
+     "name:s"
+     "file:"
+     "line:1"],
+    :duration "long"}},
+  :in (nil {:lint-as #:a.b{m nil}, :config-in-call #:l.m{s nil}})}}

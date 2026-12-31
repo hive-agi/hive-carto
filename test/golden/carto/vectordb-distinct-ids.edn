@@ -1,0 +1,6 @@
+{:case-0 {:out [], :in (nil)},
+ :case-1 {:out [nil "c" "a"], :in ([nil "c" nil "a"])},
+ :case-2 {:out ["b"], :in (["b"])},
+ :case-3 {:out ["b" nil], :in (["b" nil])},
+ :case-4 {:out [], :in (nil)},
+ :case-5 {:out [], :in (nil)}}

@@ -1,0 +1,77 @@
+{:case-0
+ {:out
+  {:required? true,
+   :verdict :abstain,
+   :behavior :not-run,
+   :detail "behaviour oracle did not run — UNVERIFIED"},
+  :in (nil)},
+ :case-1
+ {:out
+  {:required? true,
+   :verdict :abstain,
+   :behavior :partial,
+   :unsamplable [{:qn "a/g"}],
+   :detail
+   "equivalent on sampled qns but some anchors unsamplable — UNVERIFIED in part"},
+  :in
+  ({:ok
+    {:behavior-equivalent? true,
+     :samples-run 2,
+     :unsamplable [{:qn "a/g"}]}})},
+ :case-2
+ {:out
+  {:required? true,
+   :verdict :divergent,
+   :behavior :iso-broken,
+   :error :iso/pre-graph-unavailable,
+   :faults {:error :iso/pre-graph-unavailable},
+   :detail
+   "pre-refactor baseline absent; baseline-free checks confirmed broken edges or missing requires"},
+  :in ({:error :iso/pre-graph-unavailable})},
+ :case-3
+ {:out
+  {:required? true,
+   :verdict :divergent,
+   :behavior :iso-broken,
+   :error :iso/not-isomorphic,
+   :faults {:error :iso/not-isomorphic},
+   :detail "call-graph isomorphism broke"},
+  :in ({:error :iso/not-isomorphic})},
+ :case-4
+ {:out
+  {:required? true,
+   :verdict :divergent,
+   :behavior :iso-broken,
+   :error :iso/not-isomorphic,
+   :faults [["a/f" "a/g"]],
+   :detail "call-graph isomorphism broke"},
+  :in ({:error :iso/not-isomorphic, :missing-edges [["a/f" "a/g"]]})},
+ :case-5
+ {:out
+  {:required? true,
+   :verdict :abstain,
+   :behavior :skipped,
+   :detail "structural ok but behaviour not sampled — UNVERIFIED"},
+  :in ({:ok {:behavior-equivalent? :skipped}})},
+ :case-6
+ {:out
+  {:required? true,
+   :verdict :abstain,
+   :behavior :incomplete,
+   :error :iso/no-graph,
+   :detail
+   "behaviour sampled, but the structural leg could not decide (:iso/no-graph) — UNVERIFIED"},
+  :in
+  ({:ok
+    {:behavior-equivalent? true,
+     :verify-inconclusive? true,
+     :iso-abstention :iso/no-graph}})},
+ :case-7
+ {:out
+  {:required? true,
+   :verdict :divergent,
+   :behavior :iso-broken,
+   :error :iso/not-isomorphic,
+   :faults [["a/f" "a/g"]],
+   :detail "call-graph isomorphism broke"},
+  :in ({:error :iso/not-isomorphic, :missing-edges [["a/f" "a/g"]]})}}

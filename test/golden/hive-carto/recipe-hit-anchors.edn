@@ -1,0 +1,8 @@
+{:between-forms [],
+ :form-boundaries ["demo.a/bar" "demo.a/foo"],
+ :inside-a-form ["demo.a/foo"],
+ :missing-line-or-file [],
+ :no-hits [],
+ :two-files ["demo.a/bar" "demo.b/baz"],
+ :two-hits-one-form ["demo.a/foo"],
+ :unknown-file []}

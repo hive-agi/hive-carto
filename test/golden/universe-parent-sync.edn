@@ -1,0 +1,12 @@
+{:next-parent-sync
+ {:route :incremental,
+  :universe
+  {:retire-deferred 0,
+   :deferred 0,
+   :retracted 2,
+   :foreign-files 2,
+   :rescan ["src/demo/core.clj"],
+   :retire-candidates 1,
+   :hash-rows 2,
+   :retire-renamed [],
+   :edges-retracted 1}}}

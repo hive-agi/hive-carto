@@ -1,0 +1,17 @@
+{:landed-at-deadline
+ {:ok? true,
+  :applied? true,
+  :reindexed? false,
+  :reindex-pending true,
+  :commit-id "c1"},
+ :no-receipt
+ {:ok? false,
+  :applied? nil,
+  :write-outcome "unknown",
+  :reason "write-outcome-unknown"},
+ :throws-after-journal
+ {:ok? true,
+  :applied? true,
+  :reindexed? false,
+  :reindex-pending true,
+  :commit-id "c1"}}

@@ -1,0 +1,6 @@
+{"cljel-map"
+ "carto cljel-source: active clojure.lang.PersistentArrayMap no longer satisfies ICljelAnalysisSource (protocol reloaded after it was built); reverted to the default. Reinstall the custom instance to restore it.",
+ "nil-instance"
+ "carto render-parser: active nil no longer satisfies ICartoParser (protocol reloaded after it was built); reverted to the default. Reinstall the custom instance to restore it.",
+ "parser-string"
+ "carto render-parser: active java.lang.String no longer satisfies ICartoParser (protocol reloaded after it was built); reverted to the default. Reinstall the custom instance to restore it."}

@@ -1,0 +1,8 @@
+{:empty {:rejected? true, :atom {}, :kg nil, :agree? true},
+ :previous
+ {:rejected? true,
+  :atom
+  {"failure-fixture"
+   {:status :done, :scan-id "older", :finished-at 1}},
+  :kg {:status :done, :scan-id "older", :finished-at 1},
+  :agree? true}}

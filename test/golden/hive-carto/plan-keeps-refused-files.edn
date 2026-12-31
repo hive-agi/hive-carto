@@ -1,0 +1,22 @@
+{:mixed-dir
+ {:file-results
+  [{:file "<fixtures>/plan/hit.clj",
+    :hits [{:qn "fixture.hit/good", :replacements 1}],
+    :ns "fixture.hit"}
+   {:file "<fixtures>/plan/refused_only.clj",
+    :hits [],
+    :ns "fixture.refused-only",
+    :refused
+    [{:reason :rewrite/escaped-placeholder,
+      :match-str "(filter #(= (:a %) (:id %)) c)",
+      :line 3,
+      :col 15,
+      :qn "fixture.refused-only/bad"}]}],
+  :total-replacements 1,
+  :files-with-hits 1,
+  :files-scanned 3},
+ :quiet
+ {:file-results [],
+  :total-replacements 0,
+  :files-with-hits 0,
+  :files-scanned 1}}

@@ -1,0 +1,6 @@
+{:inner-comment "(f ?a ; why\n   ?b)",
+ :let-body "(let [x ?v]\n  (f x)\n  (g x))",
+ :literals "(f 0x1F #:a{:b 1} \"a\nb\")",
+ :multi-line "(new ?a\n     ?b)",
+ :one-line "(swap! ?a (fn [_] ?expr))",
+ :reader-fn "(map #(str\n        %)\n     ?xs)"}

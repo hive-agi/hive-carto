@@ -1,0 +1,42 @@
+{:case-0
+ {:out
+  {:qn "a",
+   :id "a",
+   :file nil,
+   :line nil,
+   :confidence nil,
+   :missing-entry? true},
+  :in (nil "a" nil nil)},
+ :case-1
+ {:out {:qn "b", :id "b", :file nil, :line nil, :confidence 1.0},
+  :in ({} "b" 1.0 nil)},
+ :case-2
+ {:out
+  {:qn "b",
+   :id "b",
+   :file nil,
+   :line nil,
+   :confidence nil,
+   :missing-entry? true},
+  :in (nil "b" nil "/tmp/carto-scope")},
+ :case-3
+ {:out
+  {:qn "d",
+   :id "d",
+   :file nil,
+   :line nil,
+   :confidence nil,
+   :missing-entry? true},
+  :in (nil "d" nil "hive-carto")},
+ :case-4
+ {:out {:qn "a", :id "a", :file nil, :line nil, :confidence nil},
+  :in ({:tags nil} "a" nil "hive-carto")},
+ :case-5
+ {:out
+  {:qn "b",
+   :id "b",
+   :file nil,
+   :line nil,
+   :confidence nil,
+   :missing-entry? true},
+  :in (nil "b" nil "/tmp/carto-scope")}}

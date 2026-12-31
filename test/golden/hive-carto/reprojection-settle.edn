@@ -1,0 +1,4 @@
+{:deleted {:snippets 1, :errors [], :superseded ["/a"]},
+ :moved {:snippets 1, :errors [], :superseded ["/a"]},
+ :non-map nil,
+ :unchanged {:snippets 1, :errors []}}

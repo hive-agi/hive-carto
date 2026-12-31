@@ -1,0 +1,4 @@
+{:all-owned [{:qn "a/f", :file "/p/src/a.clj", :line 3}],
+ :blank-file [],
+ :core-dropped [{:qn "a/f", :file "/p/src/a.clj", :line 3}],
+ :empty []}

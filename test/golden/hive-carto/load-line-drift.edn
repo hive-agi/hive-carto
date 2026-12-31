@@ -1,0 +1,9 @@
+{:loaded {:load-ok? true :status :ok :verdict :confirmed :reason nil}
+ :silent-no-op {:load-ok? true :status :ok :verdict :unverifiable :reason :cannot-distinguish-reload}
+ :absent {:load-ok? true :status :ok :verdict :unverifiable :reason :absent-var}
+ :renamed {:load-ok? true :status :ok :verdict :unverifiable :reason :absent-definition}
+ :deleted {:load-ok? true :status :ok :verdict :unverifiable :reason :absent-definition}
+ :duplicates {:load-ok? true :status :ok :verdict :unverifiable :reason :ambiguous-definition}
+ :metadata-mismatch {:load-ok? true :status :ok :verdict :unverifiable :reason :ambiguous-metadata}
+ :missing-var-line {:load-ok? true :status :ok :verdict :unverifiable :reason :missing-var-line}
+ :macro-call {:load-ok? true :status :ok :verdict :unverifiable :reason :absent-definition}}

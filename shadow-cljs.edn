@@ -1,0 +1,8 @@
+{:deps {:aliases [:cljs-test]}
+ :nrepl {:port 7894}
+ :builds
+ {:mangle-test
+  {:target :node-test
+   :output-to "target/mangle-test.js"
+   :ns-regexp "-test$"
+   :autorun true}}}

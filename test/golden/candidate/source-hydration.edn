@@ -1,0 +1,23 @@
+{:defn {:status :ok
+        :source "(defn inc2 [x] (+ x 2))"
+        :rendered "(defn inc2 [x] (+ x 2))"
+        :sexpr (defn inc2 [x] (+ x 2))}
+ :map {:status :ok
+       :source "{:plain :data}"
+       :rendered "{:plain :data}"
+       :sexpr {:plain :data}}
+ :multi {:status :error
+         :error :hydration/multi-form
+         :outcome :multi-form
+         :form-count 2}
+ :nil {:status :ok
+       :source "nil"
+       :rendered "nil"
+       :sexpr nil}
+ :reader {:status :error
+          :error :hydration/reader-conditional
+          :outcome :reader-conditional}
+ :unreadable {:status :error
+              :error :hydration/unreadable
+              :outcome :unreadable
+              :reason :parse-failure}}

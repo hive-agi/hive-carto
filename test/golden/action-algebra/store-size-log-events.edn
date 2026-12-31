@@ -1,0 +1,5 @@
+{:crosses-cap [:warn],
+ :crosses-hard [:error],
+ :first-check [:error :warn],
+ :recovers [:warn :info],
+ :steady-over []}

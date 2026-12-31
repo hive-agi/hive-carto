@@ -1,0 +1,35 @@
+{:empty
+ #:mangle{:status :refused, :issues [#:issue{:type :kernel/empty}]},
+ :nonportable
+ #:mangle{:status :refused,
+          :issues
+          [#:issue{:type :kernel/nonportable,
+                   :qns ["secret.kernel/c"]}]},
+ :open-callee
+ #:mangle{:status :refused,
+          :issues
+          [#:issue{:type :kernel/open-callee,
+                   :edges [["secret.kernel/d" "public.api/run"]]}]},
+ :other-customer
+ #:mangle{:status :ready,
+          :customer-tag "4df8666379af",
+          :rename-map
+          {"secret.kernel/a" "k_4df8666379af_0000",
+           "secret.kernel/b" "k_4df8666379af_0002",
+           "secret.kernel/c" "k_4df8666379af_0003",
+           "secret.kernel/d" "k_4df8666379af_0001"},
+          :isomorphic? true},
+ :public-symbol
+ #:mangle{:status :refused,
+          :issues
+          [#:issue{:type :kernel/public-symbol,
+                   :qns ["secret.kernel/a"]}]},
+ :ready
+ #:mangle{:status :ready,
+          :customer-tag "96167e53b9a7",
+          :rename-map
+          {"secret.kernel/a" "k_96167e53b9a7_0002",
+           "secret.kernel/b" "k_96167e53b9a7_0000",
+           "secret.kernel/c" "k_96167e53b9a7_0003",
+           "secret.kernel/d" "k_96167e53b9a7_0001"},
+          :isomorphic? true}}

@@ -1,0 +1,8 @@
+{:case-0 {:out #{}, :in nil},
+ :case-1 {:out #{"q" "foo.bar"}, :in "(foo.bar/baz) (q/r)"},
+ :case-2 {:out #{"str"}, :in "(str/join x)"},
+ :case-3 {:out #{}, :in "'(a/b)"},
+ :case-4 {:out #{}, :in nil},
+ :case-5 {:out #{}, :in nil},
+ :case-6 {:out #{}, :in nil},
+ :case-7 {:out #{}, :in nil}}

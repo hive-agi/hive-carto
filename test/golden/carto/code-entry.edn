@@ -1,0 +1,8 @@
+{:clj-defn true,
+ :cljc-protocol true,
+ :edn-by-form-only false,
+ :edn-by-lang-and-form false,
+ :edn-by-lang-only false,
+ :edn-coordinate false,
+ :empty-tags true,
+ :legacy-untagged true}

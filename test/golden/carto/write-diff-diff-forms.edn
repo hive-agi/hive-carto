@@ -1,0 +1,41 @@
+{:case-0 {:out {:changed-forms [], :sig-changes {}}, :in (nil nil)},
+ :case-1
+ {:out
+  {:changed-forms ["my.ns" "b" "c"],
+   :sig-changes
+   {"my.ns"
+    {:old {:name nil, :type nil, :arities [{:args []}]}, :new nil},
+    "b"
+    {:old nil,
+     :new
+     {:name nil,
+      :type :defn,
+      :arities [{:args ["x"]} {:args ["y" "x"]}]}},
+    "c" {:old nil, :new {:name nil, :type nil, :arities []}}}},
+  :in
+  ({"my.ns" {:arities [{:args []}]}}
+   {"b"
+    {:type :defn,
+     :arities [{:args ["x"]} {:args ["y" "x"]}],
+     :body-str "(defn a [])"},
+    "c" {:name nil, :arities [], :body-str "(def b 1)"}})},
+ :case-2 {:out {:changed-forms [], :sig-changes {}}, :in (nil nil)},
+ :case-3 {:out {:changed-forms [], :sig-changes {}}, :in (nil {})},
+ :case-4
+ {:out
+  {:changed-forms ["b" "a" "my.ns"],
+   :sig-changes
+   {"b" {:old {:name nil, :type :defn-, :arities []}, :new nil},
+    "a"
+    {:old {:name nil, :type nil, :arities [{:args [], :line -1}]},
+     :new nil},
+    "my.ns" {:old {:name nil, :type :defn, :arities []}, :new nil}}},
+  :in
+  ({"b" {:name nil, :type :defn-, :arities []},
+    "a" {:arities [{:args [], :line -1}]},
+    "my.ns"
+    {:name nil, :type :defn, :arities [], :body-str "(defn a [])"}}
+   nil)},
+ :case-5 {:out {:changed-forms [], :sig-changes {}}, :in (nil nil)},
+ :case-6 {:out {:changed-forms [], :sig-changes {}}, :in (nil nil)},
+ :case-7 {:out {:changed-forms [], :sig-changes {}}, :in (nil nil)}}

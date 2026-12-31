@@ -1,0 +1,5 @@
+{:empty [],
+ :in-root ["/nonexistent/carto-universe/a.clj"],
+ :out-of-root ["/proj/src/shop/orders.clj"],
+ :sibling ["/nonexistent/carto-universe-x/b.clj"],
+ :mixed ["/nonexistent/carto-universe/a.clj" "/proj/src/shop/orders.clj"]}

@@ -1,0 +1,10 @@
+{:main-checkout
+ {:candidates [:gone-scope :gone-scope],
+  :deferred [],
+  :renamed [],
+  :error nil},
+ :worktree-path
+ {:candidates [],
+  :deferred [],
+  :renamed [],
+  :error :worktree/registry-unavailable}}

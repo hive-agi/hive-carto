@@ -1,0 +1,2 @@
+;; Scanned as a corpus, never loaded: no dialect here shares a runtime.
+{:paths ["src"]}

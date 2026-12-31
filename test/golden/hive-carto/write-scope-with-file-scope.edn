@@ -1,0 +1,5 @@
+{:file {:file "/ws/repo/sub/src/a.clj", :scope "/ws/repo/sub"},
+ :file-path {:file-path "/lone/src/d.clj", :scope "/lone"},
+ :no-file {:qn "a/b"},
+ :no-root {:file "/elsewhere/e.clj"},
+ :relative {:file "src/a.clj"}}

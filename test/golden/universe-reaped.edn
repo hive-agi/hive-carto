@@ -1,0 +1,9 @@
+{:absent false,
+ :candidate true,
+ :clean false,
+ :deferred true,
+ :failed true,
+ :foreign true,
+ :git-defers true,
+ :renamed true,
+ :rescan true}

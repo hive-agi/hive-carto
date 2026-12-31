@@ -1,0 +1,23 @@
+{:bad-run-fn "Detector :run-fn must be a function",
+ :unregister [nil nil],
+ :run [{:qn "x/y", :confidence 1.0}],
+ :cache-key
+ [["zz-a" {:ns-pattern "p", :scope "s"}]
+  ["zz-b" {:limit 3, :scope "s"}]
+  nil],
+ :unknown :hive-carto.cartography.detectors.core/unknown-detector,
+ :b-footprint {:params-keys #{:limit :scope}},
+ :reregistered true,
+ :by-string true,
+ :missing [nil nil nil],
+ :listed
+ [{:key "zz-a", :name "zz-a", :description "", :footprint {}}
+  {:key "zz-b",
+   :name "zz-b",
+   :description "",
+   :footprint {:params-keys #{:limit :scope}}}],
+ :a
+ {:description "first",
+  :name "zz-a",
+  :rank-by :confidence,
+  :footprint {}}}

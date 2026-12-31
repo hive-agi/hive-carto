@@ -1,0 +1,9 @@
+{:capture-key {:bindings {:key ":a", :v "1"}},
+ :discarded {:bindings {:x "1"}},
+ :inconsistent nil,
+ :mismatch nil,
+ :namespaced {:bindings {}},
+ :namespaced-capture {:bindings {:x "2"}},
+ :namespaced-inner nil,
+ :odd nil,
+ :reordered {:bindings {:key ":a", :v "1"}}}

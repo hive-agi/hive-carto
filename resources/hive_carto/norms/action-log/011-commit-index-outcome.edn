@@ -1,0 +1,5 @@
+{:tx-data
+ [{:db/ident       :commit/index-outcome
+   :db/valueType   :db.type/string
+   :db/cardinality :db.cardinality/one
+   :db/doc         "EDN of the settled post-write pass for this commit: {:reindex :indexed|:error [:reason] [:evidence {:valid? :searched :forms-indexed}]}. Absent until the pass settles; read back by commit-id after a restart."}]}

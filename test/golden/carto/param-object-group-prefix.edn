@@ -1,0 +1,4 @@
+{:all-simple [a b c d],
+ :empty [],
+ :stops-at-destructure [a b],
+ :stops-at-underscore []}

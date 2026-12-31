@@ -1,0 +1,21 @@
+{:case-0 {:out {:by-sig {}, :by-qn {}}, :in ([])},
+ :case-1
+ {:out {:by-sig {"S" #{"d/e"}}, :by-qn {"d/e" #{"S"}}},
+  :in ([{:qn "d/e", :sigs ["S"]}])},
+ :case-2
+ {:out
+  {:by-sig {"6" #{"a/b"}, "V7" #{"a/b"}}, :by-qn {"a/b" #{"6" "V7"}}},
+  :in ([{:qn "a/c", :sigs #{}} {:qn "a/b", :sigs ["V7" "6"]}])},
+ :case-3
+ {:out {:by-sig {}, :by-qn {}},
+  :in ([{:qn "a/c", :sigs nil} {:qn "a/b", :sigs nil}])},
+ :case-4
+ {:out {:by-sig {}, :by-qn {}}, :in ([{:qn "d/e", :sigs nil}])},
+ :case-5
+ {:out
+  {:by-sig
+   {"has-doc" #{"a/c" "a/b"}, "fn" #{"a/c"}, "vis-public" #{"a/c"}},
+   :by-qn {"a/c" #{"has-doc" "fn" "vis-public"}, "a/b" #{"has-doc"}}},
+  :in
+  ([{:qn "a/c", :sigs #{"has-doc" "fn" "vis-public"}}
+    {:qn "a/b", :sigs #{"has-doc"}}])}}

@@ -1,0 +1,5 @@
+{:collector-down ["own" "parent-copy"],
+ :owner-unknown ["own" "shared"],
+ :parent-read ["own" "shared" "metadata" "elsewhere"],
+ :unplaced ["own" "parent-copy"],
+ :worktree-read ["wt-own" "own" "shared" "ownerless"]}

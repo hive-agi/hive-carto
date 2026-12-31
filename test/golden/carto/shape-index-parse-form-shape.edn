@@ -1,0 +1,88 @@
+{:case-0
+ {:out
+  {:form-type-sig "form-defn",
+   :form-type "defn",
+   :private? false,
+   :has-doc? false,
+   :arities #{2},
+   :tail-class :result-ok,
+   :protocol-method-count 0,
+   :impl-protocol-syms []},
+  :in ((defn f [a b] (r/ok a)))},
+ :case-1
+ {:out
+  {:form-type-sig nil,
+   :form-type nil,
+   :private? false,
+   :has-doc? false,
+   :arities #{},
+   :tail-class nil,
+   :protocol-method-count 0,
+   :impl-protocol-syms []},
+  :in (#{1})},
+ :case-2
+ {:out
+  {:form-type-sig "form-defrecord",
+   :form-type "defrecord",
+   :private? false,
+   :has-doc? false,
+   :arities #{},
+   :tail-class nil,
+   :protocol-method-count 0,
+   :impl-protocol-syms [P Q]},
+  :in ((defrecord R [a] P (p1 [_] 1) Q (q [_] 2)))},
+ :case-3
+ {:out
+  {:form-type-sig "form-def",
+   :form-type "def",
+   :private? false,
+   :has-doc? false,
+   :arities #{},
+   :tail-class nil,
+   :protocol-method-count 0,
+   :impl-protocol-syms []},
+  :in ((def solo))},
+ :case-4
+ {:out
+  {:form-type-sig "form-defn",
+   :form-type "defn",
+   :private? false,
+   :has-doc? true,
+   :arities #{1},
+   :tail-class :other,
+   :protocol-method-count 0,
+   :impl-protocol-syms []},
+  :in ((defn m "doc" {:k 1} [x] (let [y x] y)))},
+ :case-5
+ {:out
+  {:form-type-sig nil,
+   :form-type nil,
+   :private? false,
+   :has-doc? false,
+   :arities #{},
+   :tail-class nil,
+   :protocol-method-count 0,
+   :impl-protocol-syms []},
+  :in (nil)},
+ :case-6
+ {:out
+  {:form-type-sig "form-other",
+   :form-type "other",
+   :private? false,
+   :has-doc? false,
+   :arities #{},
+   :tail-class nil,
+   :protocol-method-count 0,
+   :impl-protocol-syms []},
+  :in ((defadt X))},
+ :case-7
+ {:out
+  {:form-type-sig "form-defn",
+   :form-type "defn",
+   :private? false,
+   :has-doc? true,
+   :arities #{1},
+   :tail-class :other,
+   :protocol-method-count 0,
+   :impl-protocol-syms []},
+  :in ((defn m "doc" {:k 1} [x] (let [y x] y)))}}

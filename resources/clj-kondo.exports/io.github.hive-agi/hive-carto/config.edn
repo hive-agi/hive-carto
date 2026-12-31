@@ -1,0 +1,4 @@
+;; clj-kondo config exported by hive-carto.
+{:hooks
+ {:analyze-call
+  {hive-carto.carto-editing.recipe/defrecipe hive-carto.hooks.macros/defrecipe}}}

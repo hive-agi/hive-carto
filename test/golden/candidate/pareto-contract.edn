@@ -1,0 +1,6 @@
+{:default
+ {:status :ok
+  :ids ["a" "b" "c"]
+  :no-dominated? true
+  :optimality :bounded
+  :truncated? false}}

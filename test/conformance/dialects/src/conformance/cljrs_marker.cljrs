@@ -1,0 +1,7 @@
+(ns conformance.cljrs-marker
+  "Dialect conformance marker for .cljrs — see ../../README.md.")
+
+(defn cljrs-marker
+  "Present so a scan of this corpus can prove .cljrs is indexed."
+  [x]
+  (inc x))

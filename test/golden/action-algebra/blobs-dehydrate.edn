@@ -1,0 +1,30 @@
+{:case-0 {:out {:refs {}, :blobs []}, :in (nil)},
+ :case-1
+ {:out
+  {:refs
+   {"/c.clj"
+    #:blob{:hash
+           "4c7fef91ca7a3597f093e0399c0d2f31edcad5261f6f68162341b8c298b60b81"},
+    "/d.clj" :hive-carto.carto-editing.patch-apply/absent},
+   :blobs
+   [#:blob{:hash
+           "4c7fef91ca7a3597f093e0399c0d2f31edcad5261f6f68162341b8c298b60b81",
+           :content "ü-utf8",
+           :byte-count 7}]},
+  :in
+  ({"/c.clj" "ü-utf8",
+    "/d.clj" :hive-carto.carto-editing.patch-apply/absent})},
+ :case-2 {:out {:refs {}, :blobs []}, :in ({})},
+ :case-3
+ {:out
+  {:refs
+   {"/d.clj"
+    #:blob{:hash
+           "081357430bf4a9bbb7b12ee5c2b9e25f08fb288772b719ff1363eb098cbfb793"}},
+   :blobs
+   [#:blob{:hash
+           "081357430bf4a9bbb7b12ee5c2b9e25f08fb288772b719ff1363eb098cbfb793",
+           :content "(ns a)",
+           :byte-count 6}]},
+  :in ({"/d.clj" "(ns a)"})},
+ :case-4 {:out {:refs {}, :blobs []}, :in (nil)}}

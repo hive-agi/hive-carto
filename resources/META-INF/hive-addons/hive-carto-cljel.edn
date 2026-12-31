@@ -1,0 +1,10 @@
+{:addon/id           "hive.knowledge.cljel"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-carto.cartography.scan.cljel-addon"
+ :addon/init-fn      "addon-ctor"
+ :addon/capabilities #{:cartography :health-reporting}
+ :addon/dependencies #{}
+ :addon/description  "cljel semantic-edge analyzer: owns the ICljelAnalysisSource carto scans consult; health reports whether the clojure-elisp analyzer bridge is on the classpath."
+ :addon/maturity     :stable
+ :addon/trust-class  :foss}

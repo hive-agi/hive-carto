@@ -1,0 +1,166 @@
+{:case-0
+ {:out
+  {:ok
+   {:patch
+    {:adt/variant :patch/add-require,
+     :adt/type :CartoPatch,
+     :file "/t/b.clj",
+     :ns "x.y",
+     :as nil}}},
+  :in
+  ({:adt/variant :patch/add-require,
+    :adt/type :CartoPatch,
+    :file "/t/b.clj",
+    :ns "x.y",
+    :as nil}
+   #:adt{:variant :patch/empty, :type :CartoPatch})},
+ :case-1
+ {:out
+  {:ok
+   {:patch
+    {:adt/variant :patch/concat,
+     :adt/type :CartoPatch,
+     :patches
+     [{:adt/variant :patch/replace-form,
+       :adt/type :CartoPatch,
+       :qn "t.a/foo",
+       :new-body "(defn x [] 1)"}
+      {:adt/variant :patch/create-file,
+       :adt/type :CartoPatch,
+       :file "/t/a.clj",
+       :ns-form "(defn x [] 2)"}
+      {:adt/variant :patch/remove-require,
+       :adt/type :CartoPatch,
+       :file "/t/a.clj",
+       :ns "x.y"}
+      {:adt/variant :patch/create-file,
+       :adt/type :CartoPatch,
+       :file "/t/b.clj",
+       :ns-form "(defn x [] 1)"}
+      {:adt/variant :patch/insert-form,
+       :adt/type :CartoPatch,
+       :file "/t/b.clj",
+       :body "(defn x [] 1)",
+       :after nil}]}}},
+  :in
+  ({:adt/variant :patch/insert-form,
+    :adt/type :CartoPatch,
+    :file "/t/b.clj",
+    :body "(defn x [] 1)",
+    :after nil}
+   {:adt/variant :patch/concat,
+    :adt/type :CartoPatch,
+    :patches
+    [{:adt/variant :patch/create-file,
+      :adt/type :CartoPatch,
+      :file "/t/a.clj",
+      :ns-form "(defn x [] 2)"}
+     {:adt/variant :patch/remove-require,
+      :adt/type :CartoPatch,
+      :file "/t/a.clj",
+      :ns "x.y"}
+     {:adt/variant :patch/create-file,
+      :adt/type :CartoPatch,
+      :file "/t/b.clj",
+      :ns-form "(defn x [] 1)"}
+     {:adt/variant :patch/replace-form,
+      :adt/type :CartoPatch,
+      :qn "t.a/foo",
+      :new-body "(defn x [] 1)"}]})},
+ :case-2
+ {:out
+  {:ok
+   {:patch
+    {:adt/variant :patch/add-require,
+     :adt/type :CartoPatch,
+     :file "/t/a.clj",
+     :ns "x.y",
+     :as nil}}},
+  :in
+  (#:adt{:variant :patch/empty, :type :CartoPatch}
+   {:adt/variant :patch/add-require,
+    :adt/type :CartoPatch,
+    :file "/t/a.clj",
+    :ns "x.y",
+    :as nil})},
+ :case-3
+ {:out
+  {:ok
+   {:patch
+    {:adt/variant :patch/delete-form,
+     :adt/type :CartoPatch,
+     :qn "t.b/baz"}}},
+  :in
+  (#:adt{:variant :patch/empty, :type :CartoPatch}
+   {:adt/variant :patch/delete-form,
+    :adt/type :CartoPatch,
+    :qn "t.b/baz"})},
+ :case-4
+ {:out
+  {:error :conflict,
+   :conflicts
+   [{:type :create-file-collision,
+     :a-op
+     {:adt/variant :patch/create-file,
+      :adt/type :CartoPatch,
+      :file "/t/b.clj",
+      :ns-form "(defn x [] 2)"},
+     :b-op
+     {:adt/variant :patch/create-file,
+      :adt/type :CartoPatch,
+      :file "/t/b.clj",
+      :ns-form "(defn x [] 1)"},
+     :detail "Both patches create /t/b.clj with different ns-form",
+     :anchor {:file "/t/b.clj"}}]},
+  :in
+  ({:adt/variant :patch/concat,
+    :adt/type :CartoPatch,
+    :patches
+    [{:adt/variant :patch/delete-form,
+      :adt/type :CartoPatch,
+      :qn "t.a/bar"}
+     {:adt/variant :patch/remove-require,
+      :adt/type :CartoPatch,
+      :file "/t/b.clj",
+      :ns "x.z"}
+     {:adt/variant :patch/create-file,
+      :adt/type :CartoPatch,
+      :file "/t/a.clj",
+      :ns-form "(defn x [] 1)"}
+     {:adt/variant :patch/create-file,
+      :adt/type :CartoPatch,
+      :file "/t/b.clj",
+      :ns-form "(defn x [] 2)"}
+     {:adt/variant :patch/add-require,
+      :adt/type :CartoPatch,
+      :file "/t/a.clj",
+      :ns "x.z",
+      :as nil}]}
+   {:adt/variant :patch/create-file,
+    :adt/type :CartoPatch,
+    :file "/t/b.clj",
+    :ns-form "(defn x [] 1)"})},
+ :case-5
+ {:out
+  {:ok
+   {:patch
+    {:adt/variant :patch/concat,
+     :adt/type :CartoPatch,
+     :patches
+     [{:adt/variant :patch/delete-form,
+       :adt/type :CartoPatch,
+       :qn "t.a/bar"}
+      {:adt/variant :patch/add-require,
+       :adt/type :CartoPatch,
+       :file "/t/a.clj",
+       :ns "x.y",
+       :as nil}]}}},
+  :in
+  ({:adt/variant :patch/delete-form,
+    :adt/type :CartoPatch,
+    :qn "t.a/bar"}
+   {:adt/variant :patch/add-require,
+    :adt/type :CartoPatch,
+    :file "/t/a.clj",
+    :ns "x.y",
+    :as nil})}}

@@ -1,0 +1,26 @@
+{:clj->bb
+ {:pair ["/r/src/a/own.clj" "/r/src/a/sib.bb"], :destination? false},
+ :clj->clj
+ {:pair ["/r/src/a/own.clj" "/r/src/a/sib.clj"], :destination? true},
+ :clj->cljc
+ {:pair ["/r/src/a/own.clj" "/r/src/a/sib.cljc"], :destination? true},
+ :clj->cljs
+ {:pair ["/r/src/a/own.clj" "/r/src/a/sib.cljs"], :destination? false},
+ :cljc->clj
+ {:pair ["/r/src/a/own.cljc" "/r/src/a/sib.clj"], :destination? false},
+ :cljc->cljc
+ {:pair ["/r/src/a/own.cljc" "/r/src/a/sib.cljc"], :destination? true},
+ :cljd->cljd
+ {:pair ["/r/src/a/own.cljd" "/r/src/a/sib.cljd"], :destination? true},
+ :cljs->clj
+ {:pair ["/r/src/a/own.cljs" "/r/src/a/sib.clj"], :destination? false},
+ :cljs->cljc
+ {:pair ["/r/src/a/own.cljs" "/r/src/a/sib.cljc"], :destination? true},
+ :edn-candidate
+ {:pair ["/r/src/a/own.clj" "/r/src/a/config.edn"],
+  :destination? false},
+ :nil-candidate {:pair ["/r/src/a/own.clj" nil], :destination? false},
+ :not-source
+ {:pair ["/r/src/a/own.clj" "/r/src/a/notes.md"], :destination? false},
+ :self
+ {:pair ["/r/src/a/own.clj" "/r/src/a/own.clj"], :destination? false}}

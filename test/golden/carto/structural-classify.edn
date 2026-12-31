@@ -1,0 +1,60 @@
+{:case-0
+ {:out
+  {:name-pattern "\\QX\\E", :match-mode "regex", :route :name-pattern},
+  :in (:query :X {:form-type :defn, :arity 1, :limit nil})},
+ :case-1
+ {:out
+  {:route :refuse,
+   :message
+   "structural-grep filters top-level forms by :name-pattern / :form-type / :arity / :ns-pattern and has no :query param. Pick the call you meant: a form NAME -> `carto structural-grep name-pattern=\"\" match-mode=\"regex\"`; text or a concept anywhere in code -> `carto multi-search query=\"\"`; an s-expression shape -> `carto structural-search pattern=\"(defn ?name ?&body)\"`. Nothing was searched."},
+  :in
+  (:query
+   nil
+   {:pattern "   ",
+    :query "(unbalanced",
+    :name-pattern nil,
+    :arity 1,
+    :limit nil})},
+ :case-2
+ {:out
+  {:route :refuse,
+   :message
+   "structural-grep filters top-level forms by :name-pattern / :form-type / :arity / :ns-pattern and has no :pattern param. Pick the call you meant: a form NAME -> `carto structural-grep name-pattern=\"\" match-mode=\"regex\"`; text or a concept anywhere in code -> `carto multi-search query=\"\"`; an s-expression shape -> `carto structural-search pattern=\"(defn ?name ?&body)\"`. Nothing was searched."},
+  :in (:pattern nil {:query :D-, :ns-pattern "a.b"})},
+ :case-3
+ {:out
+  {:route :refuse,
+   :message
+   "structural-grep filters top-level forms by :name-pattern / :form-type / :arity / :ns-pattern and has no :pattern param. Pick the call you meant: a form NAME -> `carto structural-grep name-pattern=\"\" match-mode=\"regex\"`; text or a concept anywhere in code -> `carto multi-search query=\"   \"`; an s-expression shape -> `carto structural-search pattern=\"(defn ?name ?&body)\"`. Nothing was searched."},
+  :in (:pattern "   " {:form-type :defn, :arity 1, :limit nil})},
+ :case-4
+ {:out
+  {:name-pattern "\\Qq\\E", :match-mode "regex", :route :name-pattern},
+  :in (:pattern :q {:query nil, :arity 1, :ns-pattern nil})},
+ :case-5
+ {:out
+  {:route :refuse,
+   :message
+   "structural-grep filters top-level forms by :name-pattern / :form-type / :arity / :ns-pattern and has no :pattern param. Pick the call you meant: a form NAME -> `carto structural-grep name-pattern=\"\" match-mode=\"regex\"`; text or a concept anywhere in code -> `carto multi-search query=\"\"`; an s-expression shape -> `carto structural-search pattern=\"(defn ?name ?&body)\"`. Nothing was searched."},
+  :in
+  (:pattern
+   nil
+   {:query :!+,
+    :name-pattern "f",
+    :form-type "defn",
+    :arity "1",
+    :ns-pattern nil,
+    :limit nil})},
+ :case-6
+ {:out
+  {:name-pattern "^a|b$", :match-mode "regex", :route :name-pattern},
+  :in
+  (:pattern
+   "^a|b$"
+   {:pattern :q?H, :name-pattern "", :form-type nil, :limit nil})},
+ :case-7
+ {:out
+  {:route :refuse,
+   :message
+   "structural-grep: an s-expression :query runs as structural-search, which matches the shape only; it cannot also apply :form-type. Send the shape alone (`carto structural-search pattern=\"[a b]\"`) or the filters alone (no :query). Nothing was searched."},
+  :in (:query "[a b]" {:pattern "$$$", :query :d+, :form-type :defn})}}

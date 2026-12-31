@@ -1,0 +1,46 @@
+{:applied
+ {:result {:status :stored},
+  :id? true,
+  :held
+  [{:type :note,
+    :tags
+    ["formula-instance"
+     "formula:dip-port"
+     "mode:greenfield"
+     "tier:malli"
+     "verdict:proven"],
+    :project-id "acme",
+    :duration "long"}]},
+ :duplicate
+ {:result {:status :duplicate},
+  :id? true,
+  :held
+  [{:type :note,
+    :tags
+    ["formula-instance"
+     "formula:dip-port"
+     "mode:greenfield"
+     "tier:malli"
+     "verdict:proven"],
+    :project-id "acme",
+    :duration "long"}]},
+ :no-scope
+ {:result {:status :stored},
+  :id? true,
+  :held
+  [{:type :note,
+    :tags
+    ["formula-instance"
+     "formula:multi-dispatch"
+     "mode:greenfield"
+     "tier:malli"
+     "verdict:proven"],
+    :duration "long"}]},
+ :no-store
+ {:result {:status :skipped, :reason :no-memory-store},
+  :id? false,
+  :held []},
+ :preview
+ {:result {:status :skipped, :reason :not-applied},
+  :id? false,
+  :held []}}

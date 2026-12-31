@@ -1,0 +1,26 @@
+{:addon/id           "hive.carto"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-carto.carto-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.knowledge"}
+ :addon/capabilities #{:tools :schema :health-reporting}
+ :addon/description  "Cartography + Artisan — structural code-as-data editing & navigation (carto tool + code-tool carto subdomain), sourced from hive-carto"
+
+ ;; The seams hive-carto opens. A provider fills one by declaring the point's
+ ;; :extension/capability in its own :addon/capabilities, and by registering
+ ;; itself in the named registry on init.
+ :addon/extension-points
+ [{:extension/capability  :type-dialects
+   :extension/summary     "A type notation carto can read: how a contract, schema or annotation is spelled in some dialect."
+   :extension/port        "hive-carto.cartography.types.ports/ITypeDialect"
+   :extension/registry    "hive-carto.cartography.types.registry/register!"
+   :extension/cardinality :cardinality/many
+   :extension/stability   :stability/stable}
+  {:extension/capability  :detectors
+   :extension/summary     "A code smell carto can look for, run by key and reported as rows beside the built-in detectors."
+   :extension/registry    "hive-carto.cartography.detectors.core/register!"
+   :extension/cardinality :cardinality/many
+   :extension/stability   :stability/stable}]
+ :addon/maturity :stable
+ :addon/trust-class :foss}

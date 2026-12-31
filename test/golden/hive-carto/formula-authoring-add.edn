@@ -1,0 +1,21 @@
+{:unknown-gen
+ {:error :formula/unknown-gen,
+  :pending [],
+  :proof-status nil,
+  :registered [],
+  :status :error,
+  :under-resources? false},
+ :unknown-params-schema
+ {:error :formula/unknown-params-schema,
+  :pending [],
+  :proof-status nil,
+  :registered [],
+  :status :error,
+  :under-resources? false},
+ :valid
+ {:error nil,
+  :pending ["/demo/.carto/formulas-pending/authored-dead-form.edn"],
+  :proof-status :unproven,
+  :registered [:authored-dead-form],
+  :status :registered,
+  :under-resources? false}}

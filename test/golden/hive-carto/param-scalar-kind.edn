@@ -1,0 +1,12 @@
+{:array nil,
+ :bool :bool,
+ :bool-or-text :bool,
+ :int :int,
+ :int-or-bool nil,
+ :int-or-null :int,
+ :int-or-text :int,
+ :number-mixed :number,
+ :object :object,
+ :object-or-text nil,
+ :text nil,
+ :untyped nil}

@@ -1,0 +1,4 @@
+{:after-set {"HEAD" "c1", "topic" nil},
+ :after-move {"HEAD" "c2"},
+ :head "c2",
+ :topic-exists false}

@@ -1,0 +1,9 @@
+{:orphan [2 6]
+ :attached []
+ :multi-attached []
+ :multi-orphan [2]
+ :file-header []
+ :conditional []
+ :adjacent-ordinary []
+ :nested []
+ :plain []}

@@ -1,0 +1,13 @@
+{:case-0
+ {:out "(1 2)",
+  :in
+  ["#{1 2}"
+   [{:range {:row 1, :col 1, :end-row 1, :end-col 7},
+     :new-text "(1 2)"}]]},
+ :case-1 {:out "(defn f [x] x)", :in ["(defn f [x] x)" []]},
+ :case-2 {:out "(f (g x) y)", :in ["(f (g x) y)" []]},
+ :case-3 {:out "(cond c a :else b)", :in ["(cond c a :else b)" []]},
+ :case-4 {:out "(f (g x) y)", :in ["(f (g x) y)" []]},
+ :case-5 {:out "(-> x (f a) (g b))", :in ["(-> x (f a) (g b))" []]},
+ :case-6 {:out "(if c a b)", :in ["(if c a b)" []]},
+ :case-7 {:out "x", :in ["x" []]}}

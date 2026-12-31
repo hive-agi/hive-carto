@@ -1,0 +1,7 @@
+(ns not-elisp
+  "Fixture: a ClojureCLR file. The fs-walk hands it to the scan beside the
+   .cljel files, and the elisp analyzer must not read it.")
+
+(defn a [] 1)
+
+(defn b [] (a))

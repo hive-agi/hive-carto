@@ -1,0 +1,9 @@
+{:clj {:clj-file? true, :discovered? true},
+ :cljc {:clj-file? true, :discovered? true},
+ :cljd {:clj-file? true, :discovered? true},
+ :cljel {:clj-file? false, :discovered? false},
+ :cljs {:clj-file? true, :discovered? true},
+ :edn {:clj-file? false, :discovered? false},
+ :md {:clj-file? false, :discovered? false},
+ :no-ext {:clj-file? false, :discovered? false},
+ :py {:clj-file? false, :discovered? false}}

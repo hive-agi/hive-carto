@@ -1,0 +1,29 @@
+;; Recorded engine vocabulary, captured VERBATIM from
+;;   codebase-memory-mcp cli --json get_graph_schema '{"project":"ClojureWasm-c59c4a19"}'
+;; on 2026-11-28, engine 0.10.8, project root /home/alice/PP/ClojureWasm.
+;;
+;; This is a RECORDED FIXTURE, not a wish list: every label and type here was
+;; actually emitted by the engine on a real Clojure repository. The cards
+;; 20261127230955-31fed9e8 (labels) and 20261127230955-34a8ff4b (edges) exist
+;; because five labels and four edge types appeared here while being absent
+;; from both the ingestion and the refusal tables in cbm.clj.
+;;
+;; The suite asserts that EVERY member is classified as fetched / alias /
+;; documented-skip (labels) or ingested / documented-refusal (edges), so the
+;; day the engine starts emitting a new one, the test fails instead of the
+;; vocabulary silently vanishing. Counts are kept because they are evidence of
+;; which labels are load-bearing and which are one-off:
+;;   Field=6 and Decorator=1 were invisible before this accounting;
+;;   IMPLEMENTS=2, OVERRIDE=2, DECORATES=2, CALL_REFERENCE=1 likewise.
+{:source "codebase-memory-mcp 0.10.8 cli get_graph_schema"
+ :project "ClojureWasm-c59c4a19"
+ :captured "2026-11-28"
+ :node-labels [["Function" 6746] ["Variable" 5140] ["File" 882] ["Module" 689]
+               ["Section" 431] ["Folder" 154] ["Struct" 69] ["Class" 57]
+               ["Method" 56] ["Interface" 52] ["Route" 11] ["Enum" 9]
+               ["Field" 6] ["Branch" 1] ["Decorator" 1] ["Project" 1]]
+ :edge-types [["USAGE" 45207] ["CALLS" 24232] ["DEFINES" 13934] ["IMPORTS" 3126]
+              ["CONTAINS_FILE" 882] ["WRITES" 629] ["CONTAINS_FOLDER" 147]
+              ["DEFINES_METHOD" 51] ["CONFIGURES" 39] ["HTTP_CALLS" 13]
+              ["DECORATES" 2] ["IMPLEMENTS" 2] ["OVERRIDE" 2]
+              ["CALL_REFERENCE" 1] ["HAS_BRANCH" 1]]}

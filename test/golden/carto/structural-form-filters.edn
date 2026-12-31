@@ -1,0 +1,28 @@
+{:case-0 {:out [:ns-pattern], :in ({:query :., :ns-pattern "a.b"})},
+ :case-1
+ {:out [:form-type],
+  :in
+  ({:pattern "   ",
+    :query nil,
+    :name-pattern nil,
+    :form-type :defn,
+    :arity nil})},
+ :case-2
+ {:out [:form-type],
+  :in ({:query ":ns/kw", :form-type "defn", :limit nil})},
+ :case-3
+ {:out [:ns-pattern],
+  :in
+  ({:ns-pattern "a.b",
+    :limit [#uuid "a39eb78b-7a48-4988-aad4-936d6aeb72ba"]})},
+ :case-4
+ {:out [:form-type],
+  :in ({:pattern :_?, :query "{:k ?v}", :form-type :defn})},
+ :case-5
+ {:out [:form-type :arity],
+  :in
+  ({:query nil,
+    :form-type "defn",
+    :arity 1,
+    :ns-pattern nil,
+    :limit {}})}}

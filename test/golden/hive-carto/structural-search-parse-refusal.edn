@@ -1,0 +1,9 @@
+{:auto-keyword
+ "Failed to parse 'pattern' as Clojure source: Unsupported in a structural pattern: auto-resolved keyword (::) in \"::k\"",
+ :eof
+ "Failed to parse 'pattern' as Clojure source: Unexpected EOF. [at line 1, column 3]",
+ :parses 1,
+ :reader-conditional
+ "Failed to parse 'pattern' as Clojure source: Unsupported in a structural pattern: reader conditional or tagged literal (#?, #?@, #inst ...) in \"#?(:clj 1)\"",
+ :several
+ "Failed to parse 'pattern' as Clojure source: A structural pattern is ONE form; the text holds 2: \"(f)\", \"(g)\""}

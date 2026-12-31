@@ -1,0 +1,8 @@
+{:case-0 {:out "a-b.c", :in "/p/src/a_b/c.clj"},
+ :case-1 {:out nil, :in "/p/lib/z.clj"},
+ :case-2 {:out "m", :in "/p/src/m.cljs"},
+ :case-3 {:out ".x.y-test", :in "/p/test/x/y_test.cljc"},
+ :case-4 {:out "a-b.c", :in "/p/src/a_b/c.clj"},
+ :case-5 {:out "a.b.edn", :in "/p/src/a/b.edn"},
+ :case-6 {:out "m", :in "/p/src/m.cljs"},
+ :case-7 {:out ".x.y-test", :in "/p/test/x/y_test.cljc"}}

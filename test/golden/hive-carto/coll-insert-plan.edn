@@ -1,0 +1,40 @@
+{:append-inline
+ {:new-source
+  "(ns demo)\n\n;; keep me\n(def ^:private cases\n  \"doc\"\n  {:a [1 2 3]\n   :deps {:x 1}\n   :lines [:one\n           :two]})\n\n(def s #{:p})\n(def e [])\n(defn f [] (+ 1 2))\n",
+  :grew-by-one? true,
+  :rest-kept? true},
+ :append-multiline
+ {:new-source
+  "(ns demo)\n\n;; keep me\n(def ^:private cases\n  \"doc\"\n  {:a [1 2]\n   :deps {:x 1}\n   :lines [:one\n           :two\n           :three]})\n\n(def s #{:p})\n(def e [])\n(defn f [] (+ 1 2))\n",
+  :grew-by-one? true,
+  :rest-kept? true},
+ :bad-index {:error :coll/bad-index},
+ :bad-map-entry {:error :coll/bad-element},
+ :empty-vector
+ {:new-source
+  "(ns demo)\n\n;; keep me\n(def ^:private cases\n  \"doc\"\n  {:a [1 2]\n   :deps {:x 1}\n   :lines [:one\n           :two]})\n\n(def s #{:p})\n(def e [:q])\n(defn f [] (+ 1 2))\n",
+  :grew-by-one? true,
+  :rest-kept? true},
+ :insert-first
+ {:new-source
+  "(ns demo)\n\n;; keep me\n(def ^:private cases\n  \"doc\"\n  {:a [0 1 2]\n   :deps {:x 1}\n   :lines [:one\n           :two]})\n\n(def s #{:p})\n(def e [])\n(defn f [] (+ 1 2))\n",
+  :grew-by-one? true,
+  :rest-kept? true},
+ :map-entry
+ {:new-source
+  "(ns demo)\n\n;; keep me\n(def ^:private cases\n  \"doc\"\n  {:a [1 2]\n   :deps {:x 1 :y 2}\n   :lines [:one\n           :two]})\n\n(def s #{:p})\n(def e [])\n(defn f [] (+ 1 2))\n",
+  :grew-by-one? true,
+  :rest-kept? true},
+ :missing-form {:error :coll/form-not-found},
+ :not-a-coll {:error :coll/not-a-collection},
+ :path-miss {:error :coll/path-miss},
+ :set
+ {:new-source
+  "(ns demo)\n\n;; keep me\n(def ^:private cases\n  \"doc\"\n  {:a [1 2]\n   :deps {:x 1}\n   :lines [:one\n           :two]})\n\n(def s #{:p :q})\n(def e [])\n(defn f [] (+ 1 2))\n",
+  :grew-by-one? true,
+  :rest-kept? true},
+ :value-map
+ {:new-source
+  "(ns demo)\n\n;; keep me\n(def ^:private cases\n  \"doc\"\n  {:a [1 2]\n   :deps {:x 1}\n   :lines [:one\n           :two]\n   :z 9})\n\n(def s #{:p})\n(def e [])\n(defn f [] (+ 1 2))\n",
+  :grew-by-one? true,
+  :rest-kept? true}}

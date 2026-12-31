@@ -1,0 +1,3 @@
+{:boundary {},
+ :own {"/root/src/a.clj" "sha"},
+ :sibling {"/root/nested-a/a.clj" "sha"}}

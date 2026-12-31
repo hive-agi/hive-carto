@@ -1,0 +1,1 @@
+"(ns acme.store.port)\n\n(defprotocol Store\n  \"Port: Store.\"\n  (tick [this] \"Bump the version.\")\n  (fetch [this k] \"Contract: :acme.store/k -> :acme.store/record.\")\n  (put [this k v] \"Contract: :acme.store/k -> :acme.store/version.\"))\n"

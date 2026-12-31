@@ -1,0 +1,5 @@
+{:empty #{},
+ :ignored #{"src/a.clj"},
+ :mixed-in-out #{"src/a.clj"},
+ :nested #{"nestx/d.clj" "src/a.clj"},
+ :sibling-root #{"src/a.clj"}}

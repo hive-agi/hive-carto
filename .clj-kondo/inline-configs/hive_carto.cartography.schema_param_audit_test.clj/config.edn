@@ -1,0 +1,1 @@
+{:config-in-call {hive-carto.cartography.schema-param-audit-test/probe-delegate {:ignore [:unused-private-var]}, hive-carto.cartography.schema-param-audit-test/probe-multi-dispatch {:ignore [:unused-private-var]}}}

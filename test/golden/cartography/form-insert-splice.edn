@@ -1,0 +1,23 @@
+{:crlf-after
+ {:new-content
+  "(ns f)\r\n(defn alpha [] 1)\r\n\r\n(def added 1)\r\n(defn beta [] 2)\r\n",
+  :insert-line 3},
+ :crlf-before
+ {:new-content
+  "(ns f)\r\n(def added 1)\r\n\r\n(defn alpha [] 1)\r\n(defn beta [] 2)\r\n",
+  :insert-line 2},
+ :multi-line-form
+ {:new-content
+  "(ns f)\n(defn alpha\n  []\n  1)\n\n(def added 1)\n(def z 0)\n",
+  :insert-line 5},
+ :trailing-after
+ {:new-content
+  "(ns f)\n(defn alpha [] 1)\n(defn beta [] 2)\n\n(def added 1)\n\n\n",
+  :insert-line 4},
+ :trailing-before
+ {:new-content
+  "(def added 1)\n\n(ns f)\n(defn alpha [] 1)\n(defn beta [] 2)\n\n\n",
+  :insert-line 1},
+ :unterminated
+ {:new-content "(ns f)\n(defn alpha [] 1)\n\n(def added 1)",
+  :insert-line 3}}

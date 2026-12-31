@@ -1,0 +1,38 @@
+{:changed-count-wins
+ {:strategy :warm-stale,
+  :baseline 2,
+  :stale 7,
+  :deleted 0,
+  :scope "s"},
+ :cold-derived
+ {:strategy :cold, :baseline 0, :stale 0, :deleted 0, :scope "s"},
+ :cold-explicit
+ {:strategy :cold, :baseline 0, :stale 0, :deleted 0, :scope "s"},
+ :cold-no-keys
+ {:strategy :cold, :baseline 0, :stale 0, :deleted 0, :scope "s"},
+ :explicit-outranks
+ {:strategy :warm-fresh,
+  :baseline 5,
+  :stale 0,
+  :deleted 0,
+  :scope "s"},
+ :warm-fresh
+ {:strategy :warm-fresh,
+  :baseline 2,
+  :stale 0,
+  :deleted 0,
+  :scope "s"},
+ :warm-fresh-derived
+ {:strategy :warm-fresh,
+  :baseline 2,
+  :stale 0,
+  :deleted 0,
+  :scope "s"},
+ :warm-stale
+ {:strategy :warm-stale,
+  :baseline 1,
+  :stale 1,
+  :deleted 0,
+  :scope "s"},
+ :warm-stale-deleted
+ {:strategy :warm-stale, :baseline 3, :stale 2, :deleted 1, :scope "s"}}

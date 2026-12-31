@@ -1,0 +1,6 @@
+{:case-0 {:out {}, :in ({})},
+ :case-1 {:out {"s" #{"b"}}, :in ({"b" "s"})},
+ :case-2 {:out {"s" #{"c"}, :q #{"a"}}, :in ({"c" "s", "a" :q})},
+ :case-3 {:out {:p #{"e"}, :r #{"a"}}, :in ({"e" :p, "a" :r})},
+ :case-4 {:out {:q #{"c"}}, :in ({"c" :q})},
+ :case-5 {:out {:r #{"d"}, :p #{"a"}}, :in ({"d" :r, "a" :p})}}

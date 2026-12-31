@@ -1,0 +1,20 @@
+{:formula/id :effect-boundary
+ :formula/version 1
+ :name "effect-boundary"
+ :description "CPPB boundary extraction: hoist an existing effectful defn's body into a generated .boundary namespace and leave the original delegating to it through an aliased require. Refactor target: a defn that mixes decision logic with IO/state effects."
+ :mechanism :defn
+ :lens #{:cppb/boundary :fp/purity :solid/srp}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/effect-boundary-params
+ :blueprint
+ {:nses
+  [{:role :boundary :slot :boundary
+    :ns "?base-ns.boundary" :file "?src-dir/?base-path/boundary.clj"
+    :on-exists :insert
+    :forms [{:gen :cppb/hoisted-boundary-fn}]}]}
+ :edges-fn :hive.formula.edges/effect-boundary
+ :rewrite-fn :hive.formula.rewrite/delegate-to-boundary
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

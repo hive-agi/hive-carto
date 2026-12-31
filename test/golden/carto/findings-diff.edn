@@ -1,0 +1,16 @@
+{:all-persist {:new [],
+               :seen #{["dead-code" "a/x" "src/a.clj" 1] ["dead-code" "a/y" "src/a.clj" 2]},
+               :baseline? false},
+ :baseline {:new [],
+            :seen #{["dead-code" "a/x" "src/a.clj" 1] ["dead-code" "a/y" "src/a.clj" 2]},
+            :baseline? true},
+ :gone-finding {:new [], :seen #{["dead-code" "a/y" "src/a.clj" 2]}, :baseline? false},
+ :one-new {:new [{:qn "a/y", :file "src/a.clj", :line 2, :confidence 0.5}],
+           :seen #{["dead-code" "a/x" "src/a.clj" 1] ["dead-code" "a/y" "src/a.clj" 2]},
+           :baseline? false},
+ :ranked-capped {:new [{:qn "a/x", :file "src/a.clj", :line 1, :confidence 0.9}
+                       {:qn "a/z", :file "src/a.clj", :line 3, :confidence 0.7}],
+                 :seen #{["dead-code" "a/x" "src/a.clj" 1] ["dead-code" "a/y" "src/a.clj" 2]
+                         ["dead-code" "a/z" "src/a.clj" 3]},
+                 :baseline? false},
+ :zero-cap {:new [], :seen #{["dead-code" "a/x" "src/a.clj" 1]}, :baseline? false}}

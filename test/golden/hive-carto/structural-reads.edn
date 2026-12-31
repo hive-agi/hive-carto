@@ -1,0 +1,6 @@
+{:parse-qn [["a.b" "f"] ["a.b" "m:k"] nil],
+ :extract {:form-str "(defn f [x] (d/g x))", :type :defn, :name "f"},
+ :missing true,
+ :ns-name "a.b",
+ :outline-ns "a.b",
+ :forms 3}

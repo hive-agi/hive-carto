@@ -1,0 +1,11 @@
+{:all-land
+ {:claimed ["a/f" "a/g"],
+  :stored ["a/f" "a/g"],
+  :stats {:hits 0, :misses 2}},
+ :empty {:claimed [], :stored [], :stats {:hits 0, :misses 0}},
+ :persistent
+ {:claimed [], :stored [], :stats {:hits 0, :misses 2, :dropped 2}},
+ :transient-drop
+ {:claimed ["a/f" "a/g"],
+  :stored ["a/f" "a/g"],
+  :stats {:hits 0, :misses 2}}}

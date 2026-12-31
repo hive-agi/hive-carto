@@ -1,0 +1,6 @@
+{"prune-0" #{},
+ "prune-1" #{},
+ "prune-2" #{"a"},
+ "prune-3" #{"a" "b" "c"},
+ "prune-4" #{"a" "b"},
+ "prune-5" #{"a" "b"}}

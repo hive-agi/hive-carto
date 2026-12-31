@@ -1,0 +1,23 @@
+{:missing-to
+ {:error
+  "Missing required param 'to' (Clojure source text, e.g. \"(reset-vals! ?a ?expr)\")"},
+ :parse-error
+ {:error
+  "Failed to parse 'pattern' or 'to' as Clojure source: Unexpected EOF. [at line 1, column 8]"},
+ :preview-ok
+ {:command "rewrite",
+  :files-scanned 1,
+  :files-with-hits 1,
+  :total-replacements 1,
+  :file-results
+  [{:file "<fixtures>/plan/hit.clj",
+    :ns "fixture.hit",
+    :hits [{:qn "fixture.hit/good", :replacements 1}]}],
+  :ops 1,
+  :preview? true},
+ :self-ref-and-site
+ {:error
+  "rewrite REFUSED and wrote nothing: the :to template refers to the very form it would replace, which substitutes a call to itself (this is how a dynamic var became infinite self-recursion). Offending form(s): fixture.mixed/*eval-fn* in <fixtures>/mixed/mixed.clj. Rename the target, or name it in :skip-qns if it must be left alone. Refused site(s): fixture.mixed/template in <fixtures>/mixed/mixed.clj:5 (:rewrite/escaped-placeholder): Capture ?code holds the #() placeholder in \"%\" and the template emits it outside any #(). Change the :to template, or name the form in :skip-qns."},
+ :site-only
+ {:error
+  "rewrite REFUSED and wrote nothing: refused site(s): fixture.refused-only/bad in <fixtures>/plan/refused_only.clj:3 (:rewrite/escaped-placeholder): Capture ?k holds the #() placeholder in \"(:a %)\" and the template emits it outside any #(). Change the :to template, or name the form in :skip-qns."}}

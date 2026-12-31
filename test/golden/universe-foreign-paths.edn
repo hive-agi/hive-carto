@@ -1,0 +1,5 @@
+{:nested-checkout ["/r/wt/src/a.clj"],
+ :outside-root [],
+ :sibling-prefix [],
+ :sorted-distinct ["/r/a.clj" "/r/b.clj"],
+ :trailing-slash ["/r/ignored/a.clj"]}

@@ -1,0 +1,187 @@
+;; Carto data-recipe — port direct java.time.* / System/currentTimeMillis
+;; calls to the hive-ttracking.clock facade (DIP rule). Domain code must
+;; not pin time on JVM statics; ttrack lets tests rebind *clock* without
+;; with-redefs gymnastics.
+;;
+;; Loaded by hive-knowledge.cartography.recipes.loader at boot.
+;; Run via:
+;;   (run-recipe :ttrack-port-current-time-millis {:file "src/foo.clj"})
+;;
+;; Guard skips hive-ttracking.* — those calls are the legitimate base
+;; of the facade.
+
+[{:name        "ttrack-port-current-time-millis"
+  :description "(System/currentTimeMillis) → (hive-ttracking.clock/now-millis)"
+  :patterns    ["(System/currentTimeMillis) → (hive-ttracking.clock/now-millis)"]
+  :match       (System/currentTimeMillis)
+  :rewrite     (hive-ttracking.clock/now-millis)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"
+                             "hive-ttracking.bench"
+                             "hive-ttracking.budget"
+                             "hive-ttracking.span"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fully-qualified-current-time-millis"
+  :description "(java.lang.System/currentTimeMillis) → (hive-ttracking.clock/now-millis)"
+  :patterns    ["(java.lang.System/currentTimeMillis) → (hive-ttracking.clock/now-millis)"]
+  :match       (java.lang.System/currentTimeMillis)
+  :rewrite     (hive-ttracking.clock/now-millis)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"
+                             "hive-ttracking.bench"
+                             "hive-ttracking.budget"
+                             "hive-ttracking.span"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-instant-now"
+  :description "(Instant/now) → (hive-ttracking.clock/now-instant)"
+  :patterns    ["(Instant/now) → (hive-ttracking.clock/now-instant)"
+                "(java.time.Instant/now) → (hive-ttracking.clock/now-instant)"]
+  :match       (Instant/now)
+  :rewrite     (hive-ttracking.clock/now-instant)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-instant-now"
+  :description "(java.time.Instant/now) → (hive-ttracking.clock/now-instant)"
+  :patterns    ["(java.time.Instant/now) → (hive-ttracking.clock/now-instant)"]
+  :match       (java.time.Instant/now)
+  :rewrite     (hive-ttracking.clock/now-instant)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-zoned-date-time-now"
+  :description "(ZonedDateTime/now) → (hive-ttracking.clock/now-zoned-date-time)"
+  :patterns    ["(ZonedDateTime/now) → (hive-ttracking.clock/now-zoned-date-time)"]
+  :match       (ZonedDateTime/now)
+  :rewrite     (hive-ttracking.clock/now-zoned-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-zoned-date-time-now"
+  :description "(java.time.ZonedDateTime/now) → (hive-ttracking.clock/now-zoned-date-time)"
+  :patterns    ["(java.time.ZonedDateTime/now) → (hive-ttracking.clock/now-zoned-date-time)"]
+  :match       (java.time.ZonedDateTime/now)
+  :rewrite     (hive-ttracking.clock/now-zoned-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-local-date-time-now"
+  :description "(LocalDateTime/now) → (hive-ttracking.clock/now-local-date-time)"
+  :patterns    ["(LocalDateTime/now) → (hive-ttracking.clock/now-local-date-time)"]
+  :match       (LocalDateTime/now)
+  :rewrite     (hive-ttracking.clock/now-local-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-local-date-time-now"
+  :description "(java.time.LocalDateTime/now) → (hive-ttracking.clock/now-local-date-time)"
+  :patterns    ["(java.time.LocalDateTime/now) → (hive-ttracking.clock/now-local-date-time)"]
+  :match       (java.time.LocalDateTime/now)
+  :rewrite     (hive-ttracking.clock/now-local-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-local-date-now"
+  :description "(LocalDate/now) → (hive-ttracking.clock/now-local-date)"
+  :patterns    ["(LocalDate/now) → (hive-ttracking.clock/now-local-date)"]
+  :match       (LocalDate/now)
+  :rewrite     (hive-ttracking.clock/now-local-date)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-local-date-now"
+  :description "(java.time.LocalDate/now) → (hive-ttracking.clock/now-local-date)"
+  :patterns    ["(java.time.LocalDate/now) → (hive-ttracking.clock/now-local-date)"]
+  :match       (java.time.LocalDate/now)
+  :rewrite     (hive-ttracking.clock/now-local-date)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ ;; A fn literal is matched only by an explicit (?reader-fn ...) entry
+ ;; (strict containers): each call recipe above has its #() twin below.
+
+ {:name        "ttrack-port-current-time-millis-reader-fn"
+  :description "#(System/currentTimeMillis) → #(hive-ttracking.clock/now-millis)"
+  :patterns    ["#(System/currentTimeMillis) → #(hive-ttracking.clock/now-millis)"]
+  :match       (?reader-fn System/currentTimeMillis)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-millis)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"
+                             "hive-ttracking.bench"
+                             "hive-ttracking.budget"
+                             "hive-ttracking.span"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fully-qualified-current-time-millis-reader-fn"
+  :description "#(java.lang.System/currentTimeMillis) → #(hive-ttracking.clock/now-millis)"
+  :patterns    ["#(java.lang.System/currentTimeMillis) → #(hive-ttracking.clock/now-millis)"]
+  :match       (?reader-fn java.lang.System/currentTimeMillis)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-millis)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"
+                             "hive-ttracking.bench"
+                             "hive-ttracking.budget"
+                             "hive-ttracking.span"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-instant-now-reader-fn"
+  :description "#(Instant/now) → #(hive-ttracking.clock/now-instant)"
+  :patterns    ["#(Instant/now) → #(hive-ttracking.clock/now-instant)"]
+  :match       (?reader-fn Instant/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-instant)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-instant-now-reader-fn"
+  :description "#(java.time.Instant/now) → #(hive-ttracking.clock/now-instant)"
+  :patterns    ["#(java.time.Instant/now) → #(hive-ttracking.clock/now-instant)"]
+  :match       (?reader-fn java.time.Instant/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-instant)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-zoned-date-time-now-reader-fn"
+  :description "#(ZonedDateTime/now) → #(hive-ttracking.clock/now-zoned-date-time)"
+  :patterns    ["#(ZonedDateTime/now) → #(hive-ttracking.clock/now-zoned-date-time)"]
+  :match       (?reader-fn ZonedDateTime/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-zoned-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-zoned-date-time-now-reader-fn"
+  :description "#(java.time.ZonedDateTime/now) → #(hive-ttracking.clock/now-zoned-date-time)"
+  :patterns    ["#(java.time.ZonedDateTime/now) → #(hive-ttracking.clock/now-zoned-date-time)"]
+  :match       (?reader-fn java.time.ZonedDateTime/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-zoned-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-local-date-time-now-reader-fn"
+  :description "#(LocalDateTime/now) → #(hive-ttracking.clock/now-local-date-time)"
+  :patterns    ["#(LocalDateTime/now) → #(hive-ttracking.clock/now-local-date-time)"]
+  :match       (?reader-fn LocalDateTime/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-local-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-local-date-time-now-reader-fn"
+  :description "#(java.time.LocalDateTime/now) → #(hive-ttracking.clock/now-local-date-time)"
+  :patterns    ["#(java.time.LocalDateTime/now) → #(hive-ttracking.clock/now-local-date-time)"]
+  :match       (?reader-fn java.time.LocalDateTime/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-local-date-time)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-local-date-now-reader-fn"
+  :description "#(LocalDate/now) → #(hive-ttracking.clock/now-local-date)"
+  :patterns    ["#(LocalDate/now) → #(hive-ttracking.clock/now-local-date)"]
+  :match       (?reader-fn LocalDate/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-local-date)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}
+
+ {:name        "ttrack-port-fq-local-date-now-reader-fn"
+  :description "#(java.time.LocalDate/now) → #(hive-ttracking.clock/now-local-date)"
+  :patterns    ["#(java.time.LocalDate/now) → #(hive-ttracking.clock/now-local-date)"]
+  :match       (?reader-fn java.time.LocalDate/now)
+  :rewrite     (?reader-fn hive-ttracking.clock/now-local-date)
+  :guard       {:ns-not-in #{"hive-ttracking.clock"}}
+  :ensure-require [{:ns "hive-ttracking.clock" :as "clock"}]}]

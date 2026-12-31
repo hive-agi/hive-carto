@@ -1,0 +1,58 @@
+{:atom-actual
+ {:round-trips? true,
+  :fields
+  {:actual
+   {:len-bounded? true, :truncated? false, :prefix "#<tagged>"},
+   :expected
+   {:len-bounded? true, :truncated? false, :prefix "(= 1 (clojure."},
+   :file {:len-bounded? true, :truncated? false, :prefix "a_test.clj"},
+   :line 4,
+   :message :nil}},
+ :fn-actual
+ {:round-trips? true,
+  :fields
+  {:actual
+   {:len-bounded? true, :truncated? false, :prefix "#<tagged>"},
+   :expected
+   {:len-bounded? true, :truncated? false, :prefix "(= 1 (f))"},
+   :file {:len-bounded? true, :truncated? false, :prefix "a_test.clj"},
+   :line 3,
+   :message :nil}},
+ :huge-map
+ {:round-trips? true,
+  :fields
+  {:actual
+   {:len-bounded? true, :truncated? true, :prefix "{0 \"vvvvvvvvvv"},
+   :expected {:len-bounded? true, :truncated? false, :prefix "{}"},
+   :file {:len-bounded? true, :truncated? false, :prefix "a_test.clj"},
+   :line 6,
+   :message :nil}},
+ :huge-string
+ {:round-trips? true,
+  :fields
+  {:actual
+   {:len-bounded? true, :truncated? true, :prefix "{:blob \"xxxxxx"},
+   :expected :nil,
+   :file {:len-bounded? true, :truncated? false, :prefix "a_test.clj"},
+   :line 7,
+   :message :nil}},
+ :infinite-seq
+ {:round-trips? true,
+  :fields
+  {:actual
+   {:len-bounded? true, :truncated? false, :prefix "(0 1 2 3 4 5 6"},
+   :expected
+   {:len-bounded? true, :truncated? false, :prefix "(= [] xs)"},
+   :file {:len-bounded? true, :truncated? false, :prefix "a_test.clj"},
+   :line 5,
+   :message :nil}},
+ :plain
+ {:round-trips? true,
+  :fields
+  {:actual
+   {:len-bounded? true, :truncated? false, :prefix "(not (= 1 2))"},
+   :expected
+   {:len-bounded? true, :truncated? false, :prefix "(= 1 2)"},
+   :file {:len-bounded? true, :truncated? false, :prefix "a_test.clj"},
+   :line 8,
+   :message {:len-bounded? true, :truncated? false, :prefix "m"}}}}

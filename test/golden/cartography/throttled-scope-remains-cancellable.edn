@@ -1,0 +1,1 @@
+{:cancel {:during :queued, :cancelled? true, :claims 1, :scans [], :heap-admitted? nil, :final :cancelled}, :admit {:during :queued, :cancelled? false, :claims 1, :scans ["throttled-fixture"], :heap-admitted? true, :final :running}}

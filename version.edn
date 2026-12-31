@@ -1,0 +1,7 @@
+{:lib      io.github.hive-agi/hive-carto
+ :minor    4
+ :license  {:name "LicenseRef-MITNC-1.1" :url "https://github.com/the-shop/mitnc/blob/v1.1/LICENSE"}
+ :scm-url  "https://github.com/hive-agi/hive-carto"
+ :aot/java-opts ["--add-modules=jdk.incubator.vector"]
+ :aot/package-protocols [hive-addon.protocol/IAddon]
+ :src-dirs ["src" "resources"] :publish  :clojars}

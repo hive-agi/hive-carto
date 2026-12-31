@@ -1,0 +1,20 @@
+{:check-fails
+ {:status :failed,
+  :checks
+  [{:id "gofmt", :status :passed} {:id "go vet", :status :failed}]},
+ :clean
+ {:status :passed,
+  :checks
+  [{:id "gofmt", :status :passed}
+   {:id "go build", :status :passed}
+   {:id "iso", :status :passed}]},
+ :iso-fails
+ {:status :failed,
+  :checks
+  [{:id "go build", :status :passed} {:id "iso", :status :failed}]},
+ :skipped
+ {:status :not-run,
+  :checks
+  [{:id "check", :status :skipped} {:id "iso", :status :skipped}]},
+ :write-fails
+ {:status :failed, :checks [{:id "transaction", :status :failed}]}}

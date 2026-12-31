@@ -1,0 +1,20 @@
+{:no-file-tag {:stored ["carto" "ns:a"], :seen ["carto" "ns:a"]},
+ :no-root
+ {:stored ["carto" "file:/w/host-a/x.clj"],
+  :seen ["carto" "file:/w/host-a/x.clj" "path:unanchored"]},
+ :other-checkout
+ {:stored ["carto" "file:/w/host-b/other/x.clj"],
+  :seen ["carto" "file:/w/host-b/other/x.clj"]},
+ :reanchored
+ {:stored ["carto" "file:src/b.clj"],
+  :seen ["carto" "file:/w/host-b/proj/src/b.clj"]},
+ :relative
+ {:stored ["carto" "file:src/a.clj"],
+  :seen ["carto" "file:/w/host-b/proj/src/a.clj"]},
+ :unanchored
+ {:stored ["carto" "file:/w/host-a/PP/proj/src/gone.clj"],
+  :seen
+  ["carto" "file:/w/host-a/PP/proj/src/gone.clj" "path:unanchored"]},
+ :under-root
+ {:stored ["carto" "file:src/a.clj"],
+  :seen ["carto" "file:/w/host-b/proj/src/a.clj"]}}

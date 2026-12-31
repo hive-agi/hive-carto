@@ -1,0 +1,11 @@
+{:case-0 {:out "[x.y.z :as q]", :in {:ns "x.y.z", :as "q"}},
+ :case-1 {:out "[x.y.z :as q]", :in {:ns "x.y.z", :as "q", :refer []}},
+ :case-2 {:out "[a.b :as b]", :in {:ns "a.b", :as nil, :refer nil}},
+ :case-3
+ {:out "[clojure.string :as string]",
+  :in {:ns "clojure.string", :refer nil}},
+ :case-4 {:out "[a.b :as b]", :in {:ns "a.b", :as nil}},
+ :case-5 {:out "[a.b :as b]", :in {:ns "a.b", :as nil}},
+ :case-6
+ {:out "[clojure.string :as string]", :in {:ns "clojure.string"}},
+ :case-7 {:out "[x.y.z :as z]", :in {:ns "x.y.z"}}}

@@ -1,0 +1,44 @@
+(ns flowlite
+  "Fixture for hive-carto's cljel call-edge tests, in the shape of
+   hive-carto-flow-emacs/src/cljel/flow.cljel: a defgroup, a defcustom, two
+   defvars, private and public defns that call each other, and elisp built-ins
+   that must make no edge.")
+
+(defgroup flowlite nil
+  "Fixture group."
+  :group 'tools
+  :prefix "flowlite-")
+
+(defcustom flowlite-buffer-name "*flowlite*"
+  "Fixture presentation buffer."
+  :type 'string
+  :group 'flowlite)
+
+(defvar flowlite--frames '()
+  "Frames in arrival order.")
+
+(defvar flowlite--cursor -1
+  "Zero-based index of the highlighted frame.")
+
+(defn- clamp [n]
+  (max 0 (min n (- (length flowlite--frames) 1))))
+
+(defn- move [delta]
+  (when (> (length flowlite--frames) 0)
+    (setq flowlite--cursor (clamp (+ flowlite--cursor delta)))
+    (message "frame %d" flowlite--cursor)))
+
+(defn next-frame []
+  "Move to the next frame."
+  (interactive)
+  (move 1))
+
+(defn prev-frame []
+  "Move to the previous frame."
+  (interactive)
+  (move -1))
+
+(defn show []
+  "Show the fixture buffer."
+  (interactive)
+  (switch-to-buffer (get-buffer-create flowlite-buffer-name)))

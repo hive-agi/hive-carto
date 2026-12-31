@@ -1,0 +1,13 @@
+{:dispatch {:line 5 :type :defmethod :name "draw"},
+ :missing {:type :carto/anchor-not-found},
+ :namespace {:line 1 :type :ns :name "scene"},
+ :qualified {:line 3 :type :defn :name "beta"},
+ :short {:line 2 :type :defn :name "alpha"},
+ :typed {:line 4 :type :defmulti :name "draw"},
+ :wrong-dispatch {:type :carto/anchor-not-found}
+ :nested-comment {:type :carto/anchor-not-top-level, :enclosing {:line 3, :end-line 5, :anchor nil}, :suggestions [{:after "m.core/ns"} {:before "m.core/outer"}]}
+ :nested-protocol-member {:type :carto/anchor-not-top-level, :enclosing {:line 3, :end-line 5, :anchor "p.core/Shape"}, :suggestions [{:after "p.core/Shape"} {:before "p.core/Shape"}]}
+ :nested-reader-conditional {:type :carto/anchor-not-top-level, :enclosing {:line 3, :end-line 3, :anchor nil}, :suggestions [{:after "rc.core/ns"} {:before "rc.core/baz"}]}
+ :top-level-control {:line 7, :type :defn, :name "outer"}
+ :ambiguous-family {:type :carto/anchor-ambiguous, :candidates [{:anchor "sample.scene/defmulti:draw", :line 4} {:anchor "sample.scene/draw::square", :line 5} {:anchor "sample.scene/draw::[::a]", :line 6} {:anchor "sample.scene/draw::{:k ::v}", :line 7}], :duplicates [{:anchor "sample.scene/draw::a", :lines [8 9]}]}
+ :duplicate-defs {:type :carto/anchor-ambiguous, :candidates [], :duplicates [{:anchor "sample.scene/alpha", :lines [2 10]}]}}

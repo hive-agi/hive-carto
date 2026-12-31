@@ -1,0 +1,16 @@
+{:error
+ {:kondo-union
+  {:status :error,
+   :error :analysis/kondo-unavailable,
+   :message "clj-kondo.core not on classpath"},
+  :warning
+  "clj-kondo union pass did not complete (error, :analysis/kondo-unavailable: clj-kondo.core not on classpath): no kondo call sites were unioned and no protocol method definitions were recovered"},
+ :ok {:kondo-union {:status :ok}, :warning nil},
+ :threw
+ {:kondo-union {:status :error, :error :analysis/kondo-union-threw},
+  :warning
+  "clj-kondo union pass did not complete (error, :analysis/kondo-union-threw): no kondo call sites were unioned and no protocol method definitions were recovered"},
+ :timeout
+ {:kondo-union {:status :timeout},
+  :warning
+  "clj-kondo union pass did not complete (timeout): no kondo call sites were unioned and no protocol method definitions were recovered"}}

@@ -1,0 +1,7 @@
+(ns conformance.lpy-marker
+  "Dialect conformance marker for .lpy — see ../../README.md.")
+
+(defn lpy-marker
+  "Present so a scan of this corpus can prove .lpy is indexed."
+  [x]
+  (inc x))

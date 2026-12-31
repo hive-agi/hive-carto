@@ -1,0 +1,10 @@
+{:ensure-require-alias {:file "/a.clj", :ns "a.b", :as "ab"},
+ :ensure-require-both {:file "/a.clj", :ns "a.b", :alias "x", :as "ab"},
+ :no-command {:text "x"},
+ :non-map "not-a-map",
+ :ns-edit-alias {:op "add-require", :ns "a.b", :as "ab"},
+ :ns-edit-both {:op "add-require", :ns "a.b", :alias "x", :as "ab"},
+ :other-command {:file-path "/a.clj", :text "x"},
+ :raw-splice-aliases {:start-line 1, :file "/a.clj", :new-text "x"},
+ :raw-splice-both {:file "/a.clj", :file-path "/b.clj"},
+ :raw-splice-canonical {:file "/a.clj", :new-text "x"}}

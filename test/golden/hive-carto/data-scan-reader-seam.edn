@@ -1,0 +1,6 @@
+{:reader-fn [["#(inc %)" "#(dec %)" nil]],
+ :refused
+ [["(filter #(= (:a %) (:id %)) c)" nil :rewrite/escaped-placeholder]],
+ :strict-list [],
+ :strict-vector [["(inc 2)" "(dec 2)" nil]],
+ :string-literal [["\"#(inc %)\"" nil nil]]}

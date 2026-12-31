@@ -1,0 +1,11 @@
+{:alias [:ok 2],
+ :cljc [:ok 1],
+ :duplicate [:rewrite/unreadable "Duplicate key: :a"],
+ :eof
+ [:rewrite/unreadable "Unexpected EOF while reading item 2 of list."],
+ :nested-fn [:rewrite/unreadable "Nested #()s are not allowed"],
+ :not-a-string [:rewrite/unreadable "Not source text: nil"],
+ :read-eval
+ [:rewrite/unreadable "#= not allowed when *read-eval* is false"],
+ :reads [:ok 2],
+ :tagged [:ok 2]}

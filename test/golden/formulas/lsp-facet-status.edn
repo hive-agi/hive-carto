@@ -1,0 +1,6 @@
+{:adapter-throws {:status :refuted, :divergent [:b]},
+ :all-agree {:status :confirmed, :divergent []},
+ :divergent-hidden-by-majority {:status :refuted, :divergent [:d]},
+ :nil-result-agrees {:status :confirmed, :divergent []},
+ :no-observations {:status :unobserved, :divergent []},
+ :one-divergent {:status :refuted, :divergent [:b]}}

@@ -1,0 +1,84 @@
+{:case-0 {:out [], :in ([])},
+ :case-1
+ {:out
+  [#:kg-edge{:to "self",
+             :relation :implements,
+             :confidence 0.9,
+             :scope "9",
+             :line 1}],
+  :in
+  ([#:kg-edge{:to "self",
+              :relation :implements,
+              :confidence 0.9,
+              :scope "9",
+              :line 1}])},
+ :case-2
+ {:out
+  [#:kg-edge{:from "b", :file "src/b.clj", :col 5}
+   #:kg-edge{:from "self",
+             :to "a",
+             :relation :depends-on,
+             :confidence nil}],
+  :in
+  ([#:kg-edge{:from "b", :file "src/b.clj", :col 5}
+    #:kg-edge{:from "self",
+              :to "a",
+              :relation :depends-on,
+              :confidence nil}])},
+ :case-3
+ {:out
+  [#:kg-edge{:from "b",
+             :relation :implements,
+             :confidence nil,
+             :file "src/a.clj",
+             :source-type :K?}
+   #:kg-edge{:from "d",
+             :relation :contains,
+             :file "src/b.clj",
+             :col 1}],
+  :in
+  ([#:kg-edge{:from "b",
+              :relation :implements,
+              :confidence nil,
+              :file "src/a.clj",
+              :source-type :K?}
+    #:kg-edge{:from "d",
+              :relation :contains,
+              :file "src/b.clj",
+              :col 1}])},
+ :case-4
+ {:out
+  [#:kg-edge{:from "c",
+             :confidence nil,
+             :file "src/a.clj",
+             :line 3,
+             :source-type :HX}],
+  :in
+  ([#:kg-edge{:from "c",
+              :confidence nil,
+              :file "src/a.clj",
+              :line 3,
+              :source-type :HX}])},
+ :case-5
+ {:out
+  [#:kg-edge{:from "d",
+             :relation :depends-on,
+             :scope "R9S",
+             :line 3,
+             :source-type :*n}
+   #:kg-edge{:from "b",
+             :file "src/a.clj",
+             :line 1,
+             :col 5,
+             :source-type :v?}],
+  :in
+  ([#:kg-edge{:from "d",
+              :relation :depends-on,
+              :scope "R9S",
+              :line 3,
+              :source-type :*n}
+    #:kg-edge{:from "b",
+              :file "src/a.clj",
+              :line 1,
+              :col 5,
+              :source-type :v?}])}}

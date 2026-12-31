@@ -1,0 +1,21 @@
+{:absent
+ {:diff
+  "--- a/src/a/b.clj\n+++ b/src/a/b.clj\n@@ -1,3 +1,2 @@\n-(defn foo []\n-  (io!)\n-  1)\n+(defn foo [x]\n+  x)",
+  :truncated? false,
+  :forms 1},
+ :diff
+ {:diff
+  "--- a/src/a/b.clj\n+++ b/src/a/b.clj\n@@ -1,3 +1,2 @@\n-(defn foo []\n-  (io!)\n-  1)\n+(defn foo [x]\n+  x)",
+  :truncated? false,
+  :forms 1},
+ :full
+ {:diff
+  "--- a/src/a/b.clj\n+++ b/src/a/b.clj\n@@ -1,3 +1,2 @@\n-(defn foo []\n-  (io!)\n-  1)\n+(defn foo [x]\n+  x)",
+  :truncated? false,
+  :forms 1},
+ :summary nil,
+ :unknown
+ {:diff
+  "--- a/src/a/b.clj\n+++ b/src/a/b.clj\n@@ -1,3 +1,2 @@\n-(defn foo []\n-  (io!)\n-  1)\n+(defn foo [x]\n+  x)",
+  :truncated? false,
+  :forms 1}}

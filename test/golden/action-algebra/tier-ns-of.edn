@@ -1,0 +1,6 @@
+{:case-0 {:out nil, :in (nil)},
+ :case-1 {:out nil, :in ("")},
+ :case-2 {:out "x.y", :in ("x.y/f")},
+ :case-3 {:out "x.y", :in ("x.y/f")},
+ :case-4 {:out "app.core", :in ("app.core/f")},
+ :case-5 {:out "app.core", :in ("app.core/f")}}

@@ -1,0 +1,2 @@
+{:on {:ok? true, :content "(ns comment.example)\n(defn retained [] 2)\n", :flag true}
+ :off {:ok? true, :content "(ns comment.example)\n;; owned by target\n(defn retained [] 2)\n", :flag nil}}

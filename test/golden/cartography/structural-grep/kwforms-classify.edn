@@ -1,0 +1,60 @@
+{:bare-keyword-name
+ {:hits [{:form-type :reg-sub, :name "items", :line 3}],
+  :conformal? true},
+ :def-macros-and-calls
+ {:hits
+  [{:form-type :ns, :name "demo.subs", :line 1}
+   {:form-type :defn, :name "helper", :line 3}
+   {:form-type :def, :name "answer", :line 4}
+   {:form-type :deftest, :name "checks-invariant", :line 5}],
+  :conformal? true},
+ :empty-source {:hits [], :conformal? true},
+ :everything
+ {:hits
+  [{:form-type :ns, :name "demo.subs", :line 1}
+   {:form-type :reg-sub, :name "items", :line 3}
+   {:form-type :reg-sub, :name "loading?", :line 4}
+   {:form-type :reg-event-db, :name "open-modal", :line 5}
+   {:form-type :reg-fx, :name "navigate!", :line 6}
+   {:form-type :def, :name "parcela", :line 7}
+   {:form-type :defevent, :name "baz", :line 8}
+   {:form-type :defn, :name "helper", :line 9}
+   {:form-type :defn-, :name "hidden", :line 10}
+   {:form-type :def, :name "answer", :line 11}
+   {:form-type :defonce, :name "cache", :line 12}
+   {:form-type :deftest, :name "checks-invariant", :line 13}
+   {:form-type :defmulti, :name "area", :line 14}
+   {:form-type :defmethod, :name "area", :line 15}
+   {:form-type :defprotocol, :name "IPing", :line 16}
+   {:form-type :println, :name "also-a-name", :line 19}
+   {:form-type :defprotocol-method, :name "ping", :line 16}],
+  :conformal? true},
+ :head-qualified-name
+ {:hits [{:form-type :reg-sub, :name "loading?", :line 4}],
+  :conformal? true},
+ :namespaced-def-head
+ {:hits
+  [{:form-type :ns, :name "demo.subs", :line 1}
+   {:form-type :def, :name "parcela", :line 3}
+   {:form-type :defevent, :name "baz", :line 4}],
+  :conformal? true},
+ :ns-pattern-miss {:hits [], :conformal? true},
+ :protocol-and-wrapper
+ {:hits
+  [{:form-type :ns, :name "demo.subs", :line 1}
+   {:form-type :defprotocol, :name "IPing", :line 3}
+   {:form-type :defprotocol-method, :name "ping", :line 3}],
+  :conformal? true},
+ :re-frame-registrations
+ {:hits
+  [{:form-type :ns, :name "demo.subs", :line 1}
+   {:form-type :reg-sub, :name "items", :line 3}
+   {:form-type :reg-sub, :name "loading?", :line 4}
+   {:form-type :reg-event-db, :name "open-modal", :line 5}
+   {:form-type :reg-fx, :name "navigate!", :line 6}],
+  :conformal? true},
+ :reg-sub-form-type
+ {:hits
+  [{:form-type :reg-sub, :name "items", :line 3}
+   {:form-type :reg-sub, :name "loading?", :line 4}],
+  :conformal? true}}

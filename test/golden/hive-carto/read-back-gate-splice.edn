@@ -1,0 +1,4 @@
+{:dup {:error :rewrite/unreadable, :line 2, :col 10},
+ :nested {:error :rewrite/nested-reader-fn, :line 2, :col 14},
+ :no-sexp {:error :rewrite/splice-failed, :line 9, :col 1},
+ :reads {:ok "(ns g)\n(def v #{:c :b})\n"}}

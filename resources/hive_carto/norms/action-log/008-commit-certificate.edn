@@ -1,0 +1,5 @@
+{:tx-data
+ [{:db/ident       :commit/certificate-edn
+   :db/valueType   :db.type/string
+   :db/cardinality :db.cardinality/one
+   :db/doc         "pr-str of the transition proof certificate carried by this ActionCommit. Missing values identify pre-norm-008 commits and decode as the explicit :none/:unknown bottom witness, never the proven identity."}]}

@@ -1,0 +1,11 @@
+{:case-0 {:out "[x :as q]", :in {:ns "x", :as "q"}},
+ :case-1
+ {:out "[x :as q :refer :all]", :in {:ns "x", :as "q", :refer :all}},
+ :case-2 {:out "[a.b]", :in {:ns "a.b", :as nil, :refer nil}},
+ :case-3
+ {:out "[hive-carto.foo.bar]",
+  :in {:ns "hive-carto.foo.bar", :refer nil}},
+ :case-4 {:out "[a.b]", :in {:ns "a.b", :as nil}},
+ :case-5 {:out "[a.b]", :in {:ns "a.b", :as nil}},
+ :case-6 {:out "[hive-carto.foo.bar]", :in {:ns "hive-carto.foo.bar"}},
+ :case-7 {:out "[x]", :in {:ns "x"}}}

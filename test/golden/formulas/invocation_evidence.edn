@@ -1,0 +1,13 @@
+{:empty
+ {:error :invocation/invalid, :reasons [:evidence-not-resolved]},
+ :materialized
+ {:entries [["/tmp/hive-formula-verify-abc/src" :session]]},
+ :target
+ {:entries
+  [["/work/proj/src" :target-project]
+   ["/work/libs/dsl/src" :target-project]
+   ["/home/u/.m2/repository/a/b/1/b-1.jar" :target-project]
+   ["/home/u/.gitlibs/libs/x/y/abc" :target-project]]},
+ :unclean {:error :invocation/invalid, :reasons [:unclean-path]},
+ :unmapped
+ {:error :invocation/invalid, :reasons [:unmapped-provenance]}}

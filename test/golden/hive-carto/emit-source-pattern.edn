@@ -1,0 +1,7 @@
+{:fn "(map #(str %) ?xs)",
+ :map "{:a 1, :b [2 3]}",
+ :metadata "^{:a 1, :b 2} (ns x)",
+ :plain "(swap! ?a (fn [_] ?expr))",
+ :quote "(g 'k @s #'v)",
+ :regex "#\"a\\d+b\"",
+ :string "\"(?reader-fn x)\""}

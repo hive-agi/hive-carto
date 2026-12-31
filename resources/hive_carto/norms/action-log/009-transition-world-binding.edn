@@ -1,0 +1,13 @@
+{:tx-data
+ [{:db/ident       :commit/source-world-edn
+   :db/valueType   :db.type/string
+   :db/cardinality :db.cardinality/one
+   :db/doc         "pr-str of the exact source WorldRef for this transition. Missing or empty means a legacy unbound commit; it never implies proof."}
+  {:db/ident       :commit/target-world-edn
+   :db/valueType   :db.type/string
+   :db/cardinality :db.cardinality/one
+   :db/doc         "pr-str of the exact target WorldRef for this transition. Missing or empty means a legacy unbound commit; it never implies proof."}
+  {:db/ident       :commit/patch-digest
+   :db/valueType   :db.type/string
+   :db/cardinality :db.cardinality/one
+   :db/doc         "Canonical SHA-256 of the CartoPatch bound to this transition. Missing or empty means legacy unbound evidence."}]}

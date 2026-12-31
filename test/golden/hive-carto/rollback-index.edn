@@ -1,0 +1,14 @@
+{:clean
+ {:error :verify-failed,
+  :rollback-ok? true,
+  :index-recovery-failed? false,
+  :file-restored? true,
+  :edges #{[:value :before]},
+  :recovery-called? true},
+ :recovery-failure
+ {:error :verify-failed,
+  :rollback-ok? false,
+  :index-recovery-failed? true,
+  :file-restored? true,
+  :edges #{[:value :after] [:value :stale]},
+  :recovery-called? true}}

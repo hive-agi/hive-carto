@@ -1,0 +1,35 @@
+{:absent
+ {:error
+  "Cannot read source: /nonexistent/carto-reader-edges/fixture.clj"},
+ :clerk
+ {:ok true,
+  :op :add-require,
+  :changed? true,
+  :reason "appended require",
+  :preview? true,
+  :new-content
+  "^{:nextjournal.clerk/visibility {:code :hide}} (ns notebooks.demo (:require [clojure.string :as str]\n                                                                            [clojure.set :as set]))"},
+ :missing {:error "No ns form found"},
+ :stacked
+ {:ok true,
+  :op :add-require,
+  :changed? true,
+  :reason "appended require",
+  :preview? true,
+  :new-content
+  "^:a ^:b (ns app.old (:require [clojure.string :as str]\n                              [clojure.set :as set]))"},
+ :top
+ {:ok true,
+  :op :add-require,
+  :changed? true,
+  :reason "appended require",
+  :preview? true,
+  :new-content
+  "(ns app.top\n  (:require [clojure.string :as str]\n            [clojure.set :as set]))\n"}
+ :crlf {:ok true,
+         :op :add-require,
+         :changed? true,
+         :reason "appended require",
+         :preview? true,
+         :new-content
+         "^{:nextjournal.clerk/visibility {:code :hide}}\r\n(ns notebooks.demo\r\n  (:require [clojure.string :as str]\r\n            [clojure.set :as set]))\r\n\r\n(def x 1)\r\n"}}

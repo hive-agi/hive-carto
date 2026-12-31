@@ -1,0 +1,38 @@
+{:both-failed
+ {:outcome {:reindex :error, :reason "offline"},
+  :settled
+  {:reindex :error,
+   :reason
+   "offline; KG re-projection did not complete; its commit stays owed for reconcile"},
+  :owed? true},
+ :index-failed
+ {:outcome {:reindex :error, :reason "offline"},
+  :settled {:reindex :error, :reason "offline"},
+  :owed? false},
+ :indexed
+ {:outcome
+  {:reindex :deferred,
+   :reason
+   "indexed; the KG re-projection runs on its own and settles the commit"},
+  :settled {:reindex :indexed},
+  :owed? false},
+ :reprojection-failed
+ {:outcome
+  {:reindex :deferred,
+   :reason
+   "indexed; the KG re-projection runs on its own and settles the commit"},
+  :settled
+  {:reindex :error,
+   :reason
+   "KG re-projection did not complete; its commit stays owed for reconcile"},
+  :owed? true},
+ :reprojection-reported-errors
+ {:outcome
+  {:reindex :deferred,
+   :reason
+   "indexed; the KG re-projection runs on its own and settles the commit"},
+  :settled
+  {:reindex :error,
+   :reason
+   "KG re-projection reported errors: lsp down; its commit stays owed for reconcile"},
+  :owed? true}}

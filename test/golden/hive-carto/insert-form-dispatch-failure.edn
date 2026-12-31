@@ -1,0 +1,3 @@
+{:no-handler
+ {:unchanged? true, :ok? false, :says-nothing-written? true},
+ :throws {:unchanged? true, :ok? false, :says-nothing-written? true}}

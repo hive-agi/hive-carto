@@ -1,0 +1,54 @@
+# hive-carto
+
+Code as data for Clojure, and an index of it. hive-carto scans a code base into
+a graph of forms, answers questions about that graph, and edits source one form
+at a time instead of one line at a time. It is an addon of
+[hive-mcp](https://github.com/hive-agi/hive-mcp) and adds the `carto` commands
+to its `code` tool.
+
+## Install
+
+```clojure
+io.github.hive-agi/hive-carto {:mvn/version "0.5.1"}
+```
+
+## What it does
+
+- **Read**: one form by its qualified name, a namespace surface, a file range.
+- **Search**: by text, by name, by structure; callers, callees and references.
+- **Edit**: write, insert and delete a form, edit an `ns` declaration, rename a
+  symbol, extract a namespace, apply several edits as one transaction.
+- **Detect**: code smells, with built-in detectors and the ones you register.
+
+## How it attaches
+
+```
+hive-mcp  <-  hive.knowledge  <-  hive.carto
+ (host)        (addon)            (addon)
+```
+
+The host finds addons through `META-INF/hive-addons/*.edn` on the classpath and
+starts them in the order of `:addon/dependencies`. Calls from hive-carto into the
+host are resolved late: when the host is absent, a call degrades and does not
+throw.
+
+## Extension points
+
+| capability | register with |
+|---|---|
+| `:type-dialects` | `hive-carto.cartography.types.registry/register!` |
+| `:detectors` | `hive-carto.cartography.detectors.core/register!` |
+
+## Test
+
+```
+clojure -M:test          # the suite
+clojure -M:test:e2e      # the tests that start a JVM of their own
+```
+
+The JVM needs `--add-modules=jdk.incubator.vector`; the `:test` alias sets it.
+
+## License
+
+[MIT + No Capture License 1.1](LICENSE) (`LicenseRef-MITNC-1.1`). Source-available,
+not OSI open source.

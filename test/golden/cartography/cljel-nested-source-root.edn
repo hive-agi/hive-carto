@@ -1,0 +1,4 @@
+{:metadata "typed-test.clj.analyzer.property-test"
+ :nested "typed-test.clj.analyzer.property-test"
+ :declared "demo.core"
+ :cljel "clojure-elisp.runtime"}

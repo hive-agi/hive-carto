@@ -1,0 +1,13 @@
+{:conflict "changed since",
+ :conflict-raw
+ "carto write refused: expected sha256:a but disk holds sha256:b",
+ :landed nil,
+ :landed-raw nil,
+ :no-handler
+ "carto write failed, nothing written: no :file/write handler is registered (dispatch-sync answered nil). Load carto-editing events.",
+ :no-handler-ok
+ "carto write failed, nothing written: no :file/write handler is registered (dispatch-sync answered nil). Load carto-editing events.",
+ :threw
+ "carto write failed, nothing written: the :file/write handler threw (disk full)",
+ :threw-bare
+ "carto write failed, nothing written: the :file/write handler threw (:handle-write-form-failed)"}

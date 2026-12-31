@@ -1,0 +1,166 @@
+{:preview-argument-fn-address
+ {:case :preview-argument-fn-address,
+  :observed
+  {:preview? true,
+   :mode :structural,
+   :new-content
+   "(ns hof.fixture)\n\n(defn compose2 [f g]\n  (fn [x] (f (g x))))\n\n(defn apply-twice [f x]\n  (f (f x)))\n\n(defn use-hof [xs]\n  (map (fn [y] (dec y)) xs))\n\n(defn use-lit [xs]\n  (mapv #(* 2 %) xs))\n\n(defn plain [x] (inc x))\n",
+   :line 10,
+   :col 8,
+   :ok true,
+   :end-line 10,
+   :end-col 24,
+   :old-sub-str "(fn [y] (inc y))",
+   :new-sub-str "(fn [y] (dec y))"},
+  :file-unchanged? true},
+ :preview-hof-qn
+ {:case :preview-hof-qn,
+  :observed
+  {:ok true,
+   :mode :single-file,
+   :qn "hof.fixture/compose2",
+   :preview? true,
+   :new-content
+   "(ns hof.fixture)\n\n(defn compose2 [f g] (comp f g))\n\n(defn apply-twice [f x]\n  (f (f x)))\n\n(defn use-hof [xs]\n  (map (fn [y] (inc y)) xs))\n\n(defn use-lit [xs]\n  (mapv #(* 2 %) xs))\n\n(defn plain [x] (inc x))\n",
+   :old-form-str "(defn compose2 [f g]\n  (fn [x] (f (g x))))",
+   :new-form-str "(defn compose2 [f g] (comp f g))"},
+  :file-unchanged? true},
+ :preview-plain-qn
+ {:case :preview-plain-qn,
+  :observed
+  {:ok true,
+   :mode :single-file,
+   :qn "hof.fixture/plain",
+   :preview? true,
+   :new-content
+   "(ns hof.fixture)\n\n(defn compose2 [f g]\n  (fn [x] (f (g x))))\n\n(defn apply-twice [f x]\n  (f (f x)))\n\n(defn use-hof [xs]\n  (map (fn [y] (inc y)) xs))\n\n(defn use-lit [xs]\n  (mapv #(* 2 %) xs))\n\n(defn plain [x] (dec x))\n",
+   :old-form-str "(defn plain [x] (inc x))",
+   :new-form-str "(defn plain [x] (dec x))"},
+  :file-unchanged? true},
+ :preview-reader-literal-address
+ {:case :preview-reader-literal-address,
+  :observed
+  {:preview? true,
+   :mode :structural,
+   :new-content
+   "(ns hof.fixture)\n\n(defn compose2 [f g]\n  (fn [x] (f (g x))))\n\n(defn apply-twice [f x]\n  (f (f x)))\n\n(defn use-hof [xs]\n  (map (fn [y] (inc y)) xs))\n\n(defn use-lit [xs]\n  (mapv #(* 3 %) xs))\n\n(defn plain [x] (inc x))\n",
+   :line 13,
+   :col 9,
+   :ok true,
+   :end-line 13,
+   :end-col 17,
+   :old-sub-str "#(* 2 %)",
+   :new-sub-str "#(* 3 %)"},
+  :file-unchanged? true},
+ :preview-returned-fn-address
+ {:case :preview-returned-fn-address,
+  :observed
+  {:preview? true,
+   :mode :structural,
+   :new-content
+   "(ns hof.fixture)\n\n(defn compose2 [f g]\n  (fn [x] (g (f x))))\n\n(defn apply-twice [f x]\n  (f (f x)))\n\n(defn use-hof [xs]\n  (map (fn [y] (inc y)) xs))\n\n(defn use-lit [xs]\n  (mapv #(* 2 %) xs))\n\n(defn plain [x] (inc x))\n",
+   :line 4,
+   :col 3,
+   :ok true,
+   :end-line 4,
+   :end-col 21,
+   :old-sub-str "(fn [x] (f (g x)))",
+   :new-sub-str "(fn [x] (g (f x)))"},
+  :file-unchanged? true},
+ :preview-returned-fn-coordinate
+ {:case :preview-returned-fn-coordinate,
+  :observed
+  {:new-form-str "(defn compose2 [f g]\n  (fn [x] (g (f x))))",
+   :sub-form? true,
+   :preview? true,
+   :mode :positional,
+   :new-content
+   "(ns hof.fixture)\n\n(defn compose2 [f g]\n  (fn [x] (g (f x))))\n\n(defn apply-twice [f x]\n  (f (f x)))\n\n(defn use-hof [xs]\n  (map (fn [y] (inc y)) xs))\n\n(defn use-lit [xs]\n  (mapv #(* 2 %) xs))\n\n(defn plain [x] (inc x))\n",
+   :ok true,
+   :old-form-str "(defn compose2 [f g]\n  (fn [x] (f (g x))))",
+   :old-sub-str "(fn [x] (f (g x)))",
+   :new-sub-str "(fn [x] (g (f x)))"},
+  :file-unchanged? true},
+ :read-anon-qn
+ {:case :read-anon-qn,
+  :observed {:refused true, :explains-address? false},
+  :file-unchanged? true},
+ :read-argument-fn-address
+ {:case :read-argument-fn-address,
+  :observed
+  {:content "(fn [y] (inc y))",
+   :mode :structural,
+   :line 10,
+   :col 8,
+   :ok true,
+   :end-line 10,
+   :end-col 24},
+  :file-unchanged? true},
+ :read-hof-arg-qn
+ {:case :read-hof-arg-qn,
+  :observed
+  {:mode :single-file,
+   :type :defn,
+   :qn "hof.fixture/apply-twice",
+   :content "(defn apply-twice [f x]\n  (f (f x)))",
+   :line 6,
+   :col 1,
+   :end-line 7},
+  :file-unchanged? true},
+ :read-hof-qn
+ {:case :read-hof-qn,
+  :observed
+  {:mode :single-file,
+   :type :defn,
+   :qn "hof.fixture/compose2",
+   :content "(defn compose2 [f g]\n  (fn [x] (f (g x))))",
+   :line 3,
+   :col 1,
+   :end-line 4},
+  :file-unchanged? true},
+ :read-plain-qn
+ {:case :read-plain-qn,
+  :observed
+  {:mode :single-file,
+   :type :defn,
+   :qn "hof.fixture/plain",
+   :content "(defn plain [x] (inc x))",
+   :line 15,
+   :col 1,
+   :end-line 15},
+  :file-unchanged? true},
+ :read-reader-literal-address
+ {:case :read-reader-literal-address,
+  :observed
+  {:content "#(* 2 %)",
+   :mode :structural,
+   :line 13,
+   :col 9,
+   :ok true,
+   :end-line 13,
+   :end-col 17},
+  :file-unchanged? true},
+ :read-returned-fn-address
+ {:case :read-returned-fn-address,
+  :observed
+  {:content "(fn [x] (f (g x)))",
+   :mode :structural,
+   :line 4,
+   :col 3,
+   :ok true,
+   :end-line 4,
+   :end-col 21},
+  :file-unchanged? true},
+ :search-fn-pattern
+ {:case :search-fn-pattern,
+  :observed
+  {:count 2,
+   :hits
+   [{:line 4, :col 3, :match-str "(fn [x] (f (g x)))"}
+    {:line 10, :col 8, :match-str "(fn [y] (inc y))"}]},
+  :file-unchanged? true},
+ :search-reader-literal
+ {:case :search-reader-literal,
+  :observed
+  {:count 1, :hits [{:line 13, :col 9, :match-str "#(* 2 %)"}]},
+  :file-unchanged? true}}

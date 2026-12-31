@@ -1,0 +1,5 @@
+{"aware-clean" nil,
+ "aware-edit-broke-it" :not-formatted,
+ "aware-input-unclean" :input-not-formatted,
+ "unaware-clean" nil,
+ "unaware-input-unclean" :not-formatted}

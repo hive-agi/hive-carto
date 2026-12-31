@@ -1,0 +1,10 @@
+{:file-leading ";;; licence\n\n;;; Next\n(ns demo)\n",
+ :flag-off "(ns demo)\n\n;;; Section\n\n;;; Next\n(defn kept [] 2)\n",
+ :followed-by-prose
+ "(ns demo)\n\n;;; Section\n\n;; a note about the section\n",
+ :prose-between "(ns demo)\n\n;;; Section\n;; section prose\n\n",
+ :shared-heading "(ns demo)\n\n;;; Section\n(defn other [] 2)\n",
+ :shared-heading-own-doc
+ "(ns demo)\n\n;;; Section\n\n(defn other [] 2)\n",
+ :sole-adjacent "(ns demo)\n\n\n;;; Next\n(defn kept [] 2)\n",
+ :sole-banner-gap-and-doc "(ns demo)\n\n"}

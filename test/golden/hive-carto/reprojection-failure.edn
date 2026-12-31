@@ -1,0 +1,9 @@
+{:collect-errors
+ "KG re-projection could not collect: /src/a.clj: outline exploded",
+ :done nil,
+ :errors "KG re-projection reported errors: lsp down",
+ :needs-rescan "KG re-projection needs a rescan",
+ :nil "KG re-projection did not complete",
+ :superseded
+ "KG re-projection projected superseded bytes of /src/a.clj; the newer write's own pass or reconcile converges",
+ :truthy-non-map "KG re-projection did not complete"}

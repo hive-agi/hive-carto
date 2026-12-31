@@ -1,0 +1,24 @@
+{:shared-on
+ {:ok? true,
+  :flag true,
+  :heading? false,
+  :shared? true,
+  :doc? false,
+  :kept? true,
+  :next? true},
+ :sole-off
+ {:ok? true,
+  :flag nil,
+  :heading? true,
+  :shared? false,
+  :doc? false,
+  :kept? true,
+  :next? true},
+ :sole-on
+ {:ok? true,
+  :flag true,
+  :heading? false,
+  :shared? false,
+  :doc? false,
+  :kept? true,
+  :next? true}}

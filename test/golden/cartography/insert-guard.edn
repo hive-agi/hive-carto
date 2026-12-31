@@ -1,0 +1,1 @@
+{:content-typo {:unknown ["content"]}, :other {:whatever 1}, :preview {:file "a.clj", :preview true, :dryRun true, :reindex? false}, :typo {:unknown ["after_qn"]}, :valid {:file "a.clj", :after "scene/alpha"}}

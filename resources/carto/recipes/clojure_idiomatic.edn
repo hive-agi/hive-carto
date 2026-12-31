@@ -1,0 +1,62 @@
+;; Carto data-recipe — common Clojure idiomatic simplifications.
+;;
+;; Each entry is a syntactic rewrite that does NOT change semantics for
+;; any input the human would actually write. Where there's a subtle
+;; type / laziness difference (e.g. (map first c) returns a lazy seq;
+;; (mapv first c) returns a vector), the recipe is INCLUDED only when
+;; the surrounding into-form already commits to the eager result.
+;;
+;; All recipes are guard-free — they apply project-wide. Per-file
+;; opt-out is via `(comment ...)` around the original site or a
+;; `^:no-recipe` metadata tag (loader doesn't honor that yet — TODO).
+
+[{:name        "when-not-of-not"
+  :description "(when (not ?p) ?body) → (when-not ?p ?body)"
+  :patterns    ["(when (not ?p) body) → (when-not ?p body)"]
+  :match       (when (not ?p) ?body)
+  :rewrite     (when-not ?p ?body)}
+
+ {:name        "if-not-of-not"
+  :description "(if (not ?p) ?then ?else) → (if-not ?p ?then ?else)"
+  :patterns    ["(if (not ?p) ?then ?else) → (if-not ?p ?then ?else)"]
+  :match       (if (not ?p) ?then ?else)
+  :rewrite     (if-not ?p ?then ?else)}
+
+ {:name        "into-vec-map-to-mapv"
+  :description "(into [] (map ?f ?coll)) → (mapv ?f ?coll)"
+  :patterns    ["(into [] (map f c)) → (mapv f c)"]
+  :match       (into [] (map ?f ?coll))
+  :rewrite     (mapv ?f ?coll)}
+
+ {:name        "into-vec-filter-to-filterv"
+  :description "(into [] (filter ?pred ?coll)) → (filterv ?pred ?coll)"
+  :patterns    ["(into [] (filter pred c)) → (filterv pred c)"]
+  :match       (into [] (filter ?pred ?coll))
+  :rewrite     (filterv ?pred ?coll)}
+
+ {:name        "eq-nil-to-nil-pred"
+  :description "(= nil ?x) → (nil? ?x)"
+  :patterns    ["(= nil x) → (nil? x)"]
+  :match       (= nil ?x)
+  :rewrite     (nil? ?x)}
+
+ {:name        "not-nil-pred-to-some"
+  :description "(not (nil? ?x)) → (some? ?x)"
+  :patterns    ["(not (nil? x)) → (some? x)"]
+  :match       (not (nil? ?x))
+  :rewrite     (some? ?x)}
+
+ ;; A fn literal is matched only by an explicit (?reader-fn ...) entry
+ ;; (strict containers): the predicates above have their #() twins below.
+
+ {:name        "eq-nil-to-nil-pred-reader-fn"
+  :description "#(= nil ?x) → #(nil? ?x)"
+  :patterns    ["#(= nil %) → #(nil? %)"]
+  :match       (?reader-fn = nil ?x)
+  :rewrite     (?reader-fn nil? ?x)}
+
+ {:name        "not-nil-pred-to-some-reader-fn"
+  :description "#(not (nil? ?x)) → #(some? ?x)"
+  :patterns    ["#(not (nil? %)) → #(some? %)"]
+  :match       (?reader-fn not (nil? ?x))
+  :rewrite     (?reader-fn some? ?x)}]

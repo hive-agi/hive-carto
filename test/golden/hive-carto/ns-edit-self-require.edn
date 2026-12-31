@@ -1,0 +1,12 @@
+{:add-refer-self
+ {:error
+  "ns-edit add-refer refused: demo.core is the namespace of the file being edited, and a namespace cannot require itself. Nothing was written."},
+ :add-require-other nil,
+ :add-require-self
+ {:error
+  "ns-edit add-require refused: demo.core is the namespace of the file being edited, and a namespace cannot require itself. Nothing was written."},
+ :remove-require nil,
+ :rename-to-self
+ {:error
+  "ns-edit rename-require refused: demo.core is the namespace of the file being edited, and a namespace cannot require itself. Nothing was written."},
+ :unknown-file-ns nil}

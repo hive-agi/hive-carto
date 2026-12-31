@@ -1,0 +1,10 @@
+{:comments
+ {:forms [{:qn "demo/f"}],
+  :relations {:fan-in 1},
+  :text "// preserve this",
+  :line-count 2},
+ :plain
+ {:forms [{:qn "demo/f"}],
+  :relations {:fan-in 1},
+  :text "fn f() {}",
+  :line-count 1}}

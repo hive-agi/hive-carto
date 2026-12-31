@@ -1,0 +1,6 @@
+{:default
+ {:status :ok
+  :baseline-first? true
+  :at-least-three-alternatives? true
+  :distinct? true
+  :all-schema-valid? true}}

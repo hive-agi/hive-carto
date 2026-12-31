@@ -1,0 +1,982 @@
+{:answer-resets
+ {:state {:state :open, :failures 2, :opened-at 400, :epoch 1},
+  :calls
+  [{:at 100, :sent? true, :outcome :expired, :state :closed}
+   {:at 200, :sent? true, :outcome :answered, :state :closed}
+   {:at 300, :sent? true, :outcome :expired, :state :closed}
+   {:at 400, :sent? true, :outcome :expired, :state :open}
+   {:at 500, :sent? false, :outcome nil, :state :open}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 0,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :closed,
+    :changed? true}
+   {:at 200,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 200,
+    :read 1,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? true}
+   {:at 300,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 300,
+    :read 2,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :closed,
+    :changed? true}
+   {:at 400,
+    :read 3,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 400,
+    :read 3,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 500,
+    :read 4,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 100}],
+  :window 1000,
+  :threshold 2},
+ :dead-store
+ {:state {:state :open, :failures 1, :opened-at 2100, :epoch 1},
+  :calls
+  [{:at 100, :sent? true, :outcome :expired, :state :open}
+   {:at 200, :sent? false, :outcome nil, :state :open}
+   {:at 300, :sent? false, :outcome nil, :state :open}
+   {:at 400, :sent? false, :outcome nil, :state :open}
+   {:at 500, :sent? false, :outcome nil, :state :open}
+   {:at 600, :sent? false, :outcome nil, :state :open}
+   {:at 700, :sent? false, :outcome nil, :state :open}
+   {:at 800, :sent? false, :outcome nil, :state :open}
+   {:at 900, :sent? false, :outcome nil, :state :open}
+   {:at 1000, :sent? false, :outcome nil, :state :open}
+   {:at 1100, :sent? true, :outcome :expired, :state :open}
+   {:at 1200, :sent? false, :outcome nil, :state :open}
+   {:at 1300, :sent? false, :outcome nil, :state :open}
+   {:at 1400, :sent? false, :outcome nil, :state :open}
+   {:at 1500, :sent? false, :outcome nil, :state :open}
+   {:at 1600, :sent? false, :outcome nil, :state :open}
+   {:at 1700, :sent? false, :outcome nil, :state :open}
+   {:at 1800, :sent? false, :outcome nil, :state :open}
+   {:at 1900, :sent? false, :outcome nil, :state :open}
+   {:at 2000, :sent? false, :outcome nil, :state :open}
+   {:at 2100, :sent? true, :outcome :expired, :state :open}
+   {:at 2200, :sent? false, :outcome nil, :state :open}
+   {:at 2300, :sent? false, :outcome nil, :state :open}
+   {:at 2400, :sent? false, :outcome nil, :state :open}
+   {:at 2500, :sent? false, :outcome nil, :state :open}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 0,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 200,
+    :read 1,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 100}
+   {:at 300,
+    :read 2,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 200}
+   {:at 400,
+    :read 3,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 300}
+   {:at 500,
+    :read 4,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 400}
+   {:at 600,
+    :read 5,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 500}
+   {:at 700,
+    :read 6,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 600}
+   {:at 800,
+    :read 7,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 700}
+   {:at 900,
+    :read 8,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 800}
+   {:at 1000,
+    :read 9,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 900}
+   {:at 1100,
+    :read 10,
+    :event :admit,
+    :sent? true,
+    :before :open,
+    :after :half-open,
+    :open-for 1000}
+   {:at 1100,
+    :read 10,
+    :event :settle,
+    :outcome :expired,
+    :before :half-open,
+    :after :open,
+    :changed? true}
+   {:at 1200,
+    :read 11,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 100}
+   {:at 1300,
+    :read 12,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 200}
+   {:at 1400,
+    :read 13,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 300}
+   {:at 1500,
+    :read 14,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 400}
+   {:at 1600,
+    :read 15,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 500}
+   {:at 1700,
+    :read 16,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 600}
+   {:at 1800,
+    :read 17,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 700}
+   {:at 1900,
+    :read 18,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 800}
+   {:at 2000,
+    :read 19,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 900}
+   {:at 2100,
+    :read 20,
+    :event :admit,
+    :sent? true,
+    :before :open,
+    :after :half-open,
+    :open-for 1000}
+   {:at 2100,
+    :read 20,
+    :event :settle,
+    :outcome :expired,
+    :before :half-open,
+    :after :open,
+    :changed? true}
+   {:at 2200,
+    :read 21,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 100}
+   {:at 2300,
+    :read 22,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 200}
+   {:at 2400,
+    :read 23,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 300}
+   {:at 2500,
+    :read 24,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 400}],
+  :window 1000,
+  :threshold 1},
+ :healthy-store
+ {:state {:state :closed, :failures 0, :opened-at nil, :epoch 0},
+  :calls
+  [{:at 100, :sent? true, :outcome :answered, :state :closed}
+   {:at 200, :sent? true, :outcome :answered, :state :closed}
+   {:at 300, :sent? true, :outcome :answered, :state :closed}
+   {:at 400, :sent? true, :outcome :answered, :state :closed}
+   {:at 500, :sent? true, :outcome :answered, :state :closed}
+   {:at 600, :sent? true, :outcome :answered, :state :closed}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 0,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 200,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 200,
+    :read 1,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 300,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 300,
+    :read 2,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 400,
+    :read 3,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 400,
+    :read 3,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 500,
+    :read 4,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 500,
+    :read 4,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 600,
+    :read 5,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 600,
+    :read 5,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}],
+  :window 1000,
+  :threshold 1},
+ :overlap-dead
+ {:state {:state :open, :failures 1, :opened-at 500, :epoch 1},
+  :calls
+  [{:at 100,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 500}
+   {:at 200,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 600}
+   {:at 300,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 700}
+   {:at 400,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 800}
+   {:at 500, :sent? false, :outcome nil, :state :open}
+   {:at 600, :sent? false, :outcome nil, :state :open}
+   {:at 700, :sent? false, :outcome nil, :state :open}
+   {:at 800, :sent? false, :outcome nil, :state :open}
+   {:at 900, :sent? false, :outcome nil, :state :open}
+   {:at 1000, :sent? false, :outcome nil, :state :open}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 200,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 300,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 400,
+    :read 3,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 500,
+    :read 0,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 500,
+    :read 4,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 0}
+   {:at 600,
+    :read 1,
+    :event :settle,
+    :outcome :expired,
+    :before :open,
+    :after :open,
+    :changed? false}
+   {:at 600,
+    :read 5,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 100}
+   {:at 700,
+    :read 2,
+    :event :settle,
+    :outcome :expired,
+    :before :open,
+    :after :open,
+    :changed? false}
+   {:at 700,
+    :read 6,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 200}
+   {:at 800,
+    :read 3,
+    :event :settle,
+    :outcome :expired,
+    :before :open,
+    :after :open,
+    :changed? false}
+   {:at 800,
+    :read 7,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 300}
+   {:at 900,
+    :read 8,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 400}
+   {:at 1000,
+    :read 9,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 500}],
+  :window 1000,
+  :threshold 1},
+ :recovery
+ {:state {:state :open, :failures 1, :opened-at 1202, :epoch 2},
+  :calls
+  [{:at 100, :sent? true, :outcome :expired, :state :open}
+   {:at 200, :sent? false, :outcome nil, :state :open}
+   {:at 1200, :sent? true, :outcome :answered, :state :closed}
+   {:at 1201, :sent? true, :outcome :answered, :state :closed}
+   {:at 1202, :sent? true, :outcome :expired, :state :open}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 0,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 200,
+    :read 1,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 100}
+   {:at 1200,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :open,
+    :after :half-open,
+    :open-for 1100}
+   {:at 1200,
+    :read 2,
+    :event :settle,
+    :outcome :answered,
+    :before :half-open,
+    :after :closed,
+    :changed? true}
+   {:at 1201,
+    :read 3,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 1201,
+    :read 3,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 1202,
+    :read 4,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 1202,
+    :read 4,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}],
+  :window 1000,
+  :threshold 1},
+ :stale-answer
+ {:state {:state :closed, :failures 0, :opened-at nil, :epoch 1},
+  :calls
+  [{:at 0,
+    :sent? true,
+    :outcome :answered,
+    :state :closed,
+    :settles-at 400}
+   {:at 0,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 100}
+   {:at 450, :sent? true, :outcome :answered, :state :closed}],
+  :events
+  [{:at 0,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 0,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 1,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 400,
+    :read 0,
+    :event :settle,
+    :outcome :answered,
+    :before :open,
+    :after :closed,
+    :changed? true}
+   {:at 450,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 450,
+    :read 2,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}],
+  :window 1000,
+  :threshold 1},
+ :stale-expiry
+ {:state {:state :closed, :failures 0, :opened-at nil, :epoch 1},
+  :calls
+  [{:at 0,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 700}
+   {:at 0,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 100}
+   {:at 350, :sent? true, :outcome :answered, :state :closed}
+   {:at 750, :sent? true, :outcome :answered, :state :closed}],
+  :events
+  [{:at 0,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 0,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 1,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 350,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :open,
+    :after :half-open,
+    :open-for 250}
+   {:at 350,
+    :read 2,
+    :event :settle,
+    :outcome :answered,
+    :before :half-open,
+    :after :closed,
+    :changed? true}
+   {:at 700,
+    :read 0,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 750,
+    :read 3,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 750,
+    :read 3,
+    :event :settle,
+    :outcome :answered,
+    :before :closed,
+    :after :closed,
+    :changed? false}],
+  :window 200,
+  :threshold 1},
+ :stale-throw
+ {:state {:state :open, :failures 1, :opened-at 650, :epoch 1},
+  :calls
+  [{:at 0,
+    :sent? true,
+    :outcome :threw,
+    :state :closed,
+    :settles-at 400}
+   {:at 0,
+    :sent? true,
+    :outcome :expired,
+    :state :closed,
+    :settles-at 100}
+   {:at 350,
+    :sent? true,
+    :outcome :expired,
+    :state :half-open,
+    :settles-at 650}
+   {:at 450, :sent? false, :outcome nil, :state :half-open}],
+  :events
+  [{:at 0,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 0,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 1,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 350,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :open,
+    :after :half-open,
+    :open-for 250}
+   {:at 400,
+    :read 0,
+    :event :settle,
+    :outcome :threw,
+    :before :half-open,
+    :after :half-open,
+    :changed? false}
+   {:at 450,
+    :read 3,
+    :event :admit,
+    :sent? false,
+    :before :half-open,
+    :after :half-open}
+   {:at 650,
+    :read 2,
+    :event :settle,
+    :outcome :expired,
+    :before :half-open,
+    :after :open,
+    :changed? true}],
+  :window 200,
+  :threshold 1},
+ :threshold-three
+ {:state {:state :open, :failures 3, :opened-at 300, :epoch 1},
+  :calls
+  [{:at 100, :sent? true, :outcome :expired, :state :closed}
+   {:at 200, :sent? true, :outcome :expired, :state :closed}
+   {:at 300, :sent? true, :outcome :expired, :state :open}
+   {:at 400, :sent? false, :outcome nil, :state :open}
+   {:at 500, :sent? false, :outcome nil, :state :open}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 0,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :closed,
+    :changed? true}
+   {:at 200,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 200,
+    :read 1,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :closed,
+    :changed? true}
+   {:at 300,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 300,
+    :read 2,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 400,
+    :read 3,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 100}
+   {:at 500,
+    :read 4,
+    :event :admit,
+    :sent? false,
+    :before :open,
+    :after :open,
+    :open-for 200}],
+  :window 1000,
+  :threshold 3},
+ :throwing-probe
+ {:state {:state :closed, :failures 0, :opened-at nil, :epoch 1},
+  :calls
+  [{:at 100, :sent? true, :outcome :expired, :state :open}
+   {:at 1100, :sent? true, :outcome :threw, :state :open}
+   {:at 1101, :sent? true, :outcome :answered, :state :closed}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 0,
+    :event :settle,
+    :outcome :expired,
+    :before :closed,
+    :after :open,
+    :changed? true}
+   {:at 1100,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :open,
+    :after :half-open,
+    :open-for 1000}
+   {:at 1100,
+    :read 1,
+    :event :settle,
+    :outcome :threw,
+    :before :half-open,
+    :after :open,
+    :changed? true}
+   {:at 1101,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :open,
+    :after :half-open,
+    :open-for 1001}
+   {:at 1101,
+    :read 2,
+    :event :settle,
+    :outcome :answered,
+    :before :half-open,
+    :after :closed,
+    :changed? true}],
+  :window 1000,
+  :threshold 1},
+ :throwing-store
+ {:state {:state :closed, :failures 0, :opened-at nil, :epoch 0},
+  :calls
+  [{:at 100, :sent? true, :outcome :threw, :state :closed}
+   {:at 200, :sent? true, :outcome :threw, :state :closed}
+   {:at 300, :sent? true, :outcome :threw, :state :closed}
+   {:at 400, :sent? true, :outcome :threw, :state :closed}
+   {:at 500, :sent? true, :outcome :threw, :state :closed}
+   {:at 600, :sent? true, :outcome :threw, :state :closed}],
+  :events
+  [{:at 100,
+    :read 0,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 100,
+    :read 0,
+    :event :settle,
+    :outcome :threw,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 200,
+    :read 1,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 200,
+    :read 1,
+    :event :settle,
+    :outcome :threw,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 300,
+    :read 2,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 300,
+    :read 2,
+    :event :settle,
+    :outcome :threw,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 400,
+    :read 3,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 400,
+    :read 3,
+    :event :settle,
+    :outcome :threw,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 500,
+    :read 4,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 500,
+    :read 4,
+    :event :settle,
+    :outcome :threw,
+    :before :closed,
+    :after :closed,
+    :changed? false}
+   {:at 600,
+    :read 5,
+    :event :admit,
+    :sent? true,
+    :before :closed,
+    :after :closed}
+   {:at 600,
+    :read 5,
+    :event :settle,
+    :outcome :threw,
+    :before :closed,
+    :after :closed,
+    :changed? false}],
+  :window 1000,
+  :threshold 1}}

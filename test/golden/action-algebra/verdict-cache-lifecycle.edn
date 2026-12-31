@@ -1,0 +1,8 @@
+{:first {:consumed "c1"},
+ :second {:already-consumed "c1"},
+ :entry
+ {:verdict {:patch :p},
+  :preconditions {"a/f" 1},
+  :consumed-commit-id "c1"},
+ :unknown {:error :verdict-expired},
+ :fetch-unknown nil}

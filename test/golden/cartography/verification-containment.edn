@@ -1,0 +1,123 @@
+{"[\"\" \"abc\" [\"true\"]]"
+ {:unit "hive-verify-abc.scope",
+  :argv
+  ["/usr/bin/systemd-run"
+   "--user"
+   "--scope"
+   "--quiet"
+   "--collect"
+   "--unit=hive-verify-abc.scope"
+   "-p"
+   "MemoryMax=1048576"
+   "-p"
+   "MemorySwapMax=0"
+   "-p"
+   "TasksMax=16"
+   "--"
+   "true"],
+  :shortfall #{"pids" "memory"},
+  :reap ["/usr/bin/systemctl" "--user" "stop" "hive-verify-abc.scope"],
+  :evidence
+  {:backend :systemd-user-scope,
+   :unit "hive-verify-abc.scope",
+   :enforced
+   {:memory-max 1048576, :memory-swap-max 0, :tasks-max 16}}},
+ "[\"cpu memory pids\" \"abc-123\" [\"java\" \"-version\"]]"
+ {:unit "hive-verify-abc-123.scope",
+  :argv
+  ["/usr/bin/systemd-run"
+   "--user"
+   "--scope"
+   "--quiet"
+   "--collect"
+   "--unit=hive-verify-abc-123.scope"
+   "-p"
+   "MemoryMax=1048576"
+   "-p"
+   "MemorySwapMax=0"
+   "-p"
+   "TasksMax=16"
+   "--"
+   "java"
+   "-version"],
+  :shortfall #{},
+  :reap
+  ["/usr/bin/systemctl" "--user" "stop" "hive-verify-abc-123.scope"],
+  :evidence
+  {:backend :systemd-user-scope,
+   :unit "hive-verify-abc-123.scope",
+   :enforced
+   {:memory-max 1048576, :memory-swap-max 0, :tasks-max 16}}},
+ "[\"cpu memory\" \"abc\" [\"true\"]]"
+ {:unit "hive-verify-abc.scope",
+  :argv
+  ["/usr/bin/systemd-run"
+   "--user"
+   "--scope"
+   "--quiet"
+   "--collect"
+   "--unit=hive-verify-abc.scope"
+   "-p"
+   "MemoryMax=1048576"
+   "-p"
+   "MemorySwapMax=0"
+   "-p"
+   "TasksMax=16"
+   "--"
+   "true"],
+  :shortfall #{"pids"},
+  :reap ["/usr/bin/systemctl" "--user" "stop" "hive-verify-abc.scope"],
+  :evidence
+  {:backend :systemd-user-scope,
+   :unit "hive-verify-abc.scope",
+   :enforced
+   {:memory-max 1048576, :memory-swap-max 0, :tasks-max 16}}},
+ "[\"memory pids\" \"--x\" [\"echo\" \"a b\"]]"
+ {:unit "hive-verify---x.scope",
+  :argv
+  ["/usr/bin/systemd-run"
+   "--user"
+   "--scope"
+   "--quiet"
+   "--collect"
+   "--unit=hive-verify---x.scope"
+   "-p"
+   "MemoryMax=1048576"
+   "-p"
+   "MemorySwapMax=0"
+   "-p"
+   "TasksMax=16"
+   "--"
+   "echo"
+   "a b"],
+  :shortfall #{},
+  :reap ["/usr/bin/systemctl" "--user" "stop" "hive-verify---x.scope"],
+  :evidence
+  {:backend :systemd-user-scope,
+   :unit "hive-verify---x.scope",
+   :enforced
+   {:memory-max 1048576, :memory-swap-max 0, :tasks-max 16}}},
+ "[nil \"ABC;rm -rf /\" [\"true\"]]"
+ {:unit "hive-verify-abcrm-rf.scope",
+  :argv
+  ["/usr/bin/systemd-run"
+   "--user"
+   "--scope"
+   "--quiet"
+   "--collect"
+   "--unit=hive-verify-abcrm-rf.scope"
+   "-p"
+   "MemoryMax=1048576"
+   "-p"
+   "MemorySwapMax=0"
+   "-p"
+   "TasksMax=16"
+   "--"
+   "true"],
+  :shortfall #{"pids" "memory"},
+  :reap
+  ["/usr/bin/systemctl" "--user" "stop" "hive-verify-abcrm-rf.scope"],
+  :evidence
+  {:backend :systemd-user-scope,
+   :unit "hive-verify-abcrm-rf.scope",
+   :enforced {:memory-max 1048576, :memory-swap-max 0, :tasks-max 16}}}}

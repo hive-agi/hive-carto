@@ -1,0 +1,10 @@
+{:parent
+ [".claude/worktrees/gone/src/demo/gone.clj"
+  ".claude/worktrees/live/src/demo/core.clj"
+  "src/demo/app.clj"
+  "src/demo/core.clj"],
+ :parent-path
+ [".claude/worktrees/gone/src/demo/gone.clj"
+  ".claude/worktrees/live/src/demo/core.clj"
+  "src/demo/app.clj"
+  "src/demo/core.clj"]}

@@ -1,0 +1,3 @@
+{:healthy {:skipped? false, :has-results? true, :reasons 0},
+ :stalled {:skipped? true, :has-results? true, :reasons 1},
+ :threw {:skipped? true, :has-results? true, :reasons 1}}

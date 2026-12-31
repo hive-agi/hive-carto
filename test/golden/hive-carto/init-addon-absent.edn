@@ -1,0 +1,20 @@
+{:id "hive.carto",
+ :caps [:health-reporting :tools],
+ :init-absent
+ {:success? false,
+  :errors
+  ["hive-knowledge carto entry points unreachable on classpath"]},
+ :init-broken
+ {:success? false,
+  :errors
+  ["hive-knowledge carto entry points unreachable on classpath"
+   "hive-carto: carto entry point hive-carto.cartography.tools failed to load: compile break"]},
+ :health
+ {:status :degraded,
+  :details
+  {:reason "hive-knowledge carto entry points unreachable",
+   :load-error
+   {:ns "hive-carto.cartography.tools",
+    :message "compile break",
+    :class "clojure.lang.ExceptionInfo"}}},
+ :tools []}

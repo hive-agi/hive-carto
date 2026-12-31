@@ -1,0 +1,16 @@
+{:parent-by-id
+ {:total-tracked 2,
+  :changed-count 0,
+  :added-detection :ok,
+  :foreign-files
+  [".claude/worktrees/gone/src/demo/gone.clj"
+   ".claude/worktrees/live/src/demo/core.clj"],
+  :stale-files []},
+ :parent-by-path
+ {:total-tracked 2,
+  :changed-count 0,
+  :added-detection :ok,
+  :foreign-files
+  [".claude/worktrees/gone/src/demo/gone.clj"
+   ".claude/worktrees/live/src/demo/core.clj"],
+  :stale-files []}}

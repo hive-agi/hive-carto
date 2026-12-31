@@ -1,0 +1,16 @@
+{:clean
+ {:same-forms? true,
+  :same-edges? true,
+  :baseline-edges 1,
+  :baseline-forms 2,
+  :restored? true,
+  :rollback-ok? true,
+  :failure? true},
+ :failed-verify
+ {:same-forms? true,
+  :same-edges? true,
+  :baseline-edges 1,
+  :baseline-forms 2,
+  :restored? true,
+  :rollback-ok? true,
+  :failure? true}}

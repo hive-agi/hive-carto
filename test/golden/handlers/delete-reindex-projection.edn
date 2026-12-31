@@ -1,0 +1,20 @@
+{:indexed-failed
+ {:reindexed? false,
+  :strategy :native,
+  :status :error,
+  :files 0,
+  :reindex-error "the polyglot leg reported :error"},
+ :indexed-ok
+ {:reindexed? true,
+  :strategy :native,
+  :status :ok,
+  :files 3,
+  :forms 9},
+ :no-leg
+ {:reindexed? false,
+  :reindex-error "the polyglot leg answered no report"},
+ :not-indexed
+ {:reindexed? false,
+  :strategy :native,
+  :reason "no engine",
+  :reindex-error "the polyglot leg did not index"}}

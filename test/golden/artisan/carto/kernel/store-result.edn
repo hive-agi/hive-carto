@@ -1,0 +1,32 @@
+{:case-0
+ {:out
+  {:error :carto/query-failed,
+   :carto/tag :carto/query-failed,
+   :stage :h,
+   :reason :store-unanswered,
+   :message
+   "the :carto store did not answer; the rows are incomplete"},
+  :in (true :h [])},
+ :case-1
+ {:out
+  {:error :carto/query-failed,
+   :carto/tag :carto/query-failed,
+   :stage :+,
+   :reason :store-unanswered,
+   :message
+   "the :carto store did not answer; the rows are incomplete"},
+  :in (true :+ [0])},
+ :case-2 {:out {:ok [0]}, :in (false :? [0])},
+ :case-3 {:out {:ok [-1 -1]}, :in (false :z [-1 -1])},
+ :case-4 {:out {:ok [-3]}, :in (false :.- [-3])},
+ :case-5 {:out {:ok []}, :in (false :_T [])},
+ :case-6 {:out {:ok [-9]}, :in (false :e- [-9])},
+ :case-7
+ {:out
+  {:error :carto/query-failed,
+   :carto/tag :carto/query-failed,
+   :stage :ss5,
+   :reason :store-unanswered,
+   :message
+   "the :carto store did not answer; the rows are incomplete"},
+  :in (true :ss5 [])}}

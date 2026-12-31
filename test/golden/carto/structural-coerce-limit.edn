@@ -1,0 +1,6 @@
+{:case-0 {:out 50, :in (-1)},
+ :case-1 {:out 50, :in (nil)},
+ :case-2 {:out 50, :in (:.r)},
+ :case-3 {:out 50, :in (nil)},
+ :case-4 {:out 7, :in ("7")},
+ :case-5 {:out 7, :in ("7")}}

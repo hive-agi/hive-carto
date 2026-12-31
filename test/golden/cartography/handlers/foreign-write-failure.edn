@@ -1,0 +1,10 @@
+{:conflict
+ {:error
+  "cannot write /x/a.go: file changed after read; nothing written. Re-read it and plan the edit again.",
+  :reason :changed-after-read},
+ :disk
+ {:error "cannot write /x/a.go: disk full; nothing written",
+  :reason :unwritable},
+ :locked
+ {:error "carto edit refused: locked. Nothing written.",
+  :reason :locked}}

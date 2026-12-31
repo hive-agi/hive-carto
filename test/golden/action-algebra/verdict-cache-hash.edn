@@ -1,0 +1,6 @@
+{:case-0 {:out nil, :in (nil)},
+ :case-1 {:out 0, :in ("")},
+ :case-2 {:out -1438076027, :in (-2)},
+ :case-3 {:out 0, :in (0)},
+ :case-4 {:out -392474328, :in ("(defn f [] 1)")},
+ :case-5 {:out -392474328, :in ("(defn f [] 1)")}}

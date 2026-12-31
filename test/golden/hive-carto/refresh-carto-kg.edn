@@ -1,0 +1,7 @@
+{:done {:succeeded? true, :superseded? false, :errors []},
+ :errors {:succeeded? false, :superseded? false, :errors ["lsp down"]},
+ :moved {:succeeded? false, :superseded? true, :errors []},
+ :threw
+ {:succeeded? false,
+  :superseded? false,
+  :errors ["KG re-projection threw: scan exploded"]}}

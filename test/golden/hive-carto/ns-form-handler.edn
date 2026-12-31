@@ -1,0 +1,5 @@
+{:read {:error? false :scope-named? false :docstring "old" :mode :ns-form :write-count 0 :any-count 0 :preserved? true :guarded? true}
+ :preview {:error? false :scope-named? false :docstring nil :mode :ns-docstring :write-count 0 :any-count 0 :preserved? true :guarded? true}
+ :write {:error? false :scope-named? false :docstring nil :mode :ns-docstring :write-count 1 :any-count 0 :preserved? true :guarded? true}
+ :read-miss {:error? true :scope-named? true :docstring nil :mode nil :write-count 0 :any-count 0 :preserved? true :guarded? true}
+ :write-miss {:error? true :scope-named? true :docstring nil :mode nil :write-count 0 :any-count 0 :preserved? true :guarded? true}}

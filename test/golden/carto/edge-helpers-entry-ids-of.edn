@@ -1,0 +1,8 @@
+{:case-0 {:out [], :in (nil)},
+ :case-1 {:out ["self"], :in ({:entry-id "self"})},
+ :case-2 {:out ["c"], :in ({:entry-ids ["c" "c"]})},
+ :case-3 {:out ["d"], :in ({:entry-id "d"})},
+ :case-4 {:out [], :in (nil)},
+ :case-5 {:out [], :in (nil)},
+ :case-6 {:out [], :in (nil)},
+ :case-7 {:out [], :in (nil)}}

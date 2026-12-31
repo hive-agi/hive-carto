@@ -1,0 +1,6 @@
+{:child-silent false,
+ :child-wins true,
+ :declared-false false,
+ :empty true,
+ :junk-ignored true,
+ :undeclared true}

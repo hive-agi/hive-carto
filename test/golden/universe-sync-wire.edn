@@ -1,0 +1,27 @@
+{:clean-no-changes
+ {:command "sync", :message "up to date", :changed 0, :baseline 3},
+ :reaped-no-changes
+ {:command "sync",
+  :message "up to date",
+  :changed 0,
+  :baseline 3,
+  :universe
+  {:retire-deferred [],
+   :deferred 0,
+   :retracted 2,
+   :foreign-files 2,
+   :rescan [],
+   :retire-candidates [],
+   :hash-rows 2,
+   :retire-renamed [],
+   :edges-retracted 0}},
+ :retired-incremental
+ {:deleted 0,
+  :uncertified 0,
+  :snippets 4,
+  :command "sync",
+  :forced-paths 0,
+  :synced-files 1,
+  :retracted 0,
+  :edges-retracted 0,
+  :message "synced"}}

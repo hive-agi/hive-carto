@@ -1,0 +1,7 @@
+{:replace {:mode :docstring, :line 1, :end-line 3, :docstring "new", :kept? true, :error? false}
+ :insert {:mode :docstring, :line 1, :end-line 2, :docstring "Added.", :kept? true, :error? false}
+ :leading-form {:mode :docstring, :line 3, :end-line 4, :docstring "new", :kept? true, :error? false}
+ :whole-form {:mode :form, :line 1, :end-line 3, :docstring nil, :kept? false, :error? false}
+ :bad-literal {:mode nil, :line nil, :end-line nil, :docstring nil, :kept? false, :error? true}
+ :no-ns {:mode nil, :line nil, :end-line nil, :docstring nil, :kept? false, :error? true}
+ :blank-body {:mode nil, :line nil, :end-line nil, :docstring nil, :kept? false, :error? true}}

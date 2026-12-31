@@ -1,0 +1,18 @@
+{:cancel
+ {:status :error,
+  :durable-status :error,
+  :scan-id "sid",
+  :response
+  "{\"error\":\"scan-polyglot: worker submission failed: cancelled\"}"},
+ :seed
+ {:status :error,
+  :durable-status :error,
+  :scan-id "sid",
+  :response
+  "{\"error\":\"scan-polyglot: worker submission failed: seed failed\"}"},
+ :submit
+ {:status :error,
+  :durable-status :error,
+  :scan-id "sid",
+  :response
+  "{\"error\":\"scan-polyglot: worker submission failed: executor rejected\"}"}}

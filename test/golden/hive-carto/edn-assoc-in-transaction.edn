@@ -1,0 +1,4 @@
+{:preview {:ok? true :ops 1 :edn-changed? false :comment? true :value? false :clj-changed? false :rollback? nil}
+ :mixed {:ok? true :ops 2 :edn-changed? true :comment? true :value? true :clj-changed? true :rollback? nil}
+ :rollback {:ok? false :ops 2 :edn-changed? false :comment? true :value? false :clj-changed? false :rollback? true}
+ :bad-edn {:ok? false :ops 2 :edn-changed? false :comment? true :value? false :clj-changed? false :rollback? true}}

@@ -1,0 +1,357 @@
+{:case-0
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:bf3eb0493da6c450294e7098", :a :carto/qn, :v "a.b/f"}
+    {:e "form:bf3eb0493da6c450294e7098",
+     :a :carto/content-hash,
+     :v
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851"}
+    {:from "ns:fd2265c58884a4533e71b801",
+     :relation :contains,
+     :to "form:bf3eb0493da6c450294e7098"}
+    {:from "form:bf3eb0493da6c450294e7098",
+     :relation :derived-from,
+     :to "form:29cfe411794e9d9fbd905314"}
+    {:from "form:bf3eb0493da6c450294e7098",
+     :relation :supersedes,
+     :to "form:29cfe411794e9d9fbd905314"}],
+   :resolved {:file "src/a.clj", :line 1, :old-body "(defn f [] 1)"},
+   :locations [{:file "src/a.clj", :line 1}],
+   :retracts
+   [{:e "form:29cfe411794e9d9fbd905314", :a :carto/active?, :v true}],
+   :intent {:qn "a.b/f", :new-body "(defn f [] 2)"},
+   :provenance
+   [{:from "form:bf3eb0493da6c450294e7098",
+     :relation :implements,
+     :to "form:29cfe411794e9d9fbd905314",
+     :source :cartography/write-form}
+    {:from "form:bf3eb0493da6c450294e7098",
+     :relation :supersedes,
+     :to "form:29cfe411794e9d9fbd905314",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:29cfe411794e9d9fbd905314",
+     :new-form-id "form:bf3eb0493da6c450294e7098",
+     :qn "a.b/f",
+     :old-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :new-hash
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851",
+     :changed? true}],
+   :kg.tx/id "kg-tx:d6c5d5875eaa706e3671e49a"},
+  :in
+  ({:qn "a.b/f", :new-body "(defn f [] 2)"}
+   {:file "src/a.clj", :line 1, :old-body "(defn f [] 1)"})},
+ :case-1
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:53d9a6c06592f011dbaa372b", :a :carto/qn, :v "x/y/z"}
+    {:e "form:53d9a6c06592f011dbaa372b",
+     :a :carto/content-hash,
+     :v
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851"}
+    {:from "ns:d3f0f49d38d827c2c248d795",
+     :relation :contains,
+     :to "form:53d9a6c06592f011dbaa372b"}
+    {:from "form:53d9a6c06592f011dbaa372b",
+     :relation :derived-from,
+     :to "form:6f0fef4090548eeda27df1a5"}
+    {:from "form:53d9a6c06592f011dbaa372b",
+     :relation :supersedes,
+     :to "form:6f0fef4090548eeda27df1a5"}],
+   :resolved {:file "src/a.clj", :line 1, :old-body "(def g :g)"},
+   :locations [{:file "src/a.clj", :line 1}],
+   :retracts
+   [{:e "form:6f0fef4090548eeda27df1a5", :a :carto/active?, :v true}],
+   :intent {:qn "x/y/z", :new-body "(defn f [] 2)"},
+   :provenance
+   [{:from "form:53d9a6c06592f011dbaa372b",
+     :relation :implements,
+     :to "form:6f0fef4090548eeda27df1a5",
+     :source :cartography/write-form}
+    {:from "form:53d9a6c06592f011dbaa372b",
+     :relation :supersedes,
+     :to "form:6f0fef4090548eeda27df1a5",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:6f0fef4090548eeda27df1a5",
+     :new-form-id "form:53d9a6c06592f011dbaa372b",
+     :qn "x/y/z",
+     :old-hash
+     "34408250b0688b9561987d719065c5379ddf33621e89d423772765fa157ed7f7",
+     :new-hash
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851",
+     :changed? true}],
+   :kg.tx/id "kg-tx:583e6145c0f07493f7add79e"},
+  :in
+  ({:qn "x/y/z", :new-body "(defn f [] 2)"}
+   {:file "src/a.clj", :line 1, :old-body "(def g :g)"})},
+ :case-2
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:c54cea5dae7d1ce8d6126c01", :a :carto/qn, :v "a.b/g"}
+    {:e "form:c54cea5dae7d1ce8d6126c01",
+     :a :carto/content-hash,
+     :v
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26"}
+    {:from "ns:fd2265c58884a4533e71b801",
+     :relation :contains,
+     :to "form:c54cea5dae7d1ce8d6126c01"}
+    {:from "form:c54cea5dae7d1ce8d6126c01",
+     :relation :derived-from,
+     :to "form:edce16e3bbefc2e981e13f52"}
+    {:from "form:c54cea5dae7d1ce8d6126c01",
+     :relation :supersedes,
+     :to "form:edce16e3bbefc2e981e13f52"}],
+   :resolved {:file "src/a.clj", :line 1, :old-body "(defn f [] 2)"},
+   :locations [{:file "src/a.clj", :line 1}],
+   :retracts
+   [{:e "form:edce16e3bbefc2e981e13f52", :a :carto/active?, :v true}],
+   :intent {:qn "a.b/g", :new-body "(defn f [] 1)"},
+   :provenance
+   [{:from "form:c54cea5dae7d1ce8d6126c01",
+     :relation :implements,
+     :to "form:edce16e3bbefc2e981e13f52",
+     :source :cartography/write-form}
+    {:from "form:c54cea5dae7d1ce8d6126c01",
+     :relation :supersedes,
+     :to "form:edce16e3bbefc2e981e13f52",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:edce16e3bbefc2e981e13f52",
+     :new-form-id "form:c54cea5dae7d1ce8d6126c01",
+     :qn "a.b/g",
+     :old-hash
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851",
+     :new-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :changed? true}],
+   :kg.tx/id "kg-tx:c53b1e71b7f2a759191d90ab"},
+  :in
+  ({:qn "a.b/g", :new-body "(defn f [] 1)"}
+   {:file "src/a.clj", :line 1, :old-body "(defn f [] 2)"})},
+ :case-3
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:3a654833e383ead888ca1c04", :a :carto/qn, :v "a.b/f"}
+    {:e "form:3a654833e383ead888ca1c04",
+     :a :carto/content-hash,
+     :v
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26"}
+    {:from "ns:fd2265c58884a4533e71b801",
+     :relation :contains,
+     :to "form:3a654833e383ead888ca1c04"}
+    {:from "form:3a654833e383ead888ca1c04",
+     :relation :derived-from,
+     :to "form:29cfe411794e9d9fbd905314"}
+    {:from "form:3a654833e383ead888ca1c04",
+     :relation :supersedes,
+     :to "form:29cfe411794e9d9fbd905314"}],
+   :resolved {:file "src/a.clj", :line 1, :old-body "(def g :g)"},
+   :locations [{:file "src/a.clj", :line 1}],
+   :retracts
+   [{:e "form:29cfe411794e9d9fbd905314", :a :carto/active?, :v true}],
+   :intent {:qn "a.b/f", :new-body "(defn f [] 1)"},
+   :provenance
+   [{:from "form:3a654833e383ead888ca1c04",
+     :relation :implements,
+     :to "form:29cfe411794e9d9fbd905314",
+     :source :cartography/write-form}
+    {:from "form:3a654833e383ead888ca1c04",
+     :relation :supersedes,
+     :to "form:29cfe411794e9d9fbd905314",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:29cfe411794e9d9fbd905314",
+     :new-form-id "form:3a654833e383ead888ca1c04",
+     :qn "a.b/f",
+     :old-hash
+     "34408250b0688b9561987d719065c5379ddf33621e89d423772765fa157ed7f7",
+     :new-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :changed? true}],
+   :kg.tx/id "kg-tx:f7fef1335299be481197eff1"},
+  :in
+  ({:qn "a.b/f", :new-body "(defn f [] 1)"}
+   {:file "src/a.clj", :line 1, :old-body "(def g :g)"})},
+ :case-4
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:3c5c3cdf613a784c3a73bcdc", :a :carto/qn, :v "x/y/z"}
+    {:e "form:3c5c3cdf613a784c3a73bcdc",
+     :a :carto/content-hash,
+     :v
+     "34408250b0688b9561987d719065c5379ddf33621e89d423772765fa157ed7f7"}
+    {:from "ns:d3f0f49d38d827c2c248d795",
+     :relation :contains,
+     :to "form:3c5c3cdf613a784c3a73bcdc"}
+    {:from "form:3c5c3cdf613a784c3a73bcdc",
+     :relation :derived-from,
+     :to "form:846580faffd0eb7e9d0ecd08"}
+    {:from "form:3c5c3cdf613a784c3a73bcdc",
+     :relation :supersedes,
+     :to "form:846580faffd0eb7e9d0ecd08"}],
+   :resolved {:file "src/a.clj", :line 4, :old-body "(defn f [] 1)"},
+   :locations [{:file "src/a.clj", :line 4}],
+   :retracts
+   [{:e "form:846580faffd0eb7e9d0ecd08", :a :carto/active?, :v true}],
+   :intent {:qn "x/y/z", :new-body "(def g :g)"},
+   :provenance
+   [{:from "form:3c5c3cdf613a784c3a73bcdc",
+     :relation :implements,
+     :to "form:846580faffd0eb7e9d0ecd08",
+     :source :cartography/write-form}
+    {:from "form:3c5c3cdf613a784c3a73bcdc",
+     :relation :supersedes,
+     :to "form:846580faffd0eb7e9d0ecd08",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:846580faffd0eb7e9d0ecd08",
+     :new-form-id "form:3c5c3cdf613a784c3a73bcdc",
+     :qn "x/y/z",
+     :old-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :new-hash
+     "34408250b0688b9561987d719065c5379ddf33621e89d423772765fa157ed7f7",
+     :changed? true}],
+   :kg.tx/id "kg-tx:ff7b2475d5ed1b60bb06d3d5"},
+  :in
+  ({:qn "x/y/z", :new-body "(def g :g)"}
+   {:file "src/a.clj", :line 4, :old-body "(defn f [] 1)"})},
+ :case-5
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:53d9a6c06592f011dbaa372b", :a :carto/qn, :v "x/y/z"}
+    {:e "form:53d9a6c06592f011dbaa372b",
+     :a :carto/content-hash,
+     :v
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851"}
+    {:from "ns:d3f0f49d38d827c2c248d795",
+     :relation :contains,
+     :to "form:53d9a6c06592f011dbaa372b"}
+    {:from "form:53d9a6c06592f011dbaa372b",
+     :relation :derived-from,
+     :to "form:0011494c0e7df097c67553a6"}
+    {:from "form:53d9a6c06592f011dbaa372b",
+     :relation :supersedes,
+     :to "form:0011494c0e7df097c67553a6"}],
+   :resolved {:file "src/a.clj", :line 7, :old-body "(defn f [] 1)"},
+   :locations [{:file "src/a.clj", :line 7}],
+   :retracts
+   [{:e "form:0011494c0e7df097c67553a6", :a :carto/active?, :v true}],
+   :intent {:qn "x/y/z", :new-body "(defn f [] 2)"},
+   :provenance
+   [{:from "form:53d9a6c06592f011dbaa372b",
+     :relation :implements,
+     :to "form:0011494c0e7df097c67553a6",
+     :source :cartography/write-form}
+    {:from "form:53d9a6c06592f011dbaa372b",
+     :relation :supersedes,
+     :to "form:0011494c0e7df097c67553a6",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:0011494c0e7df097c67553a6",
+     :new-form-id "form:53d9a6c06592f011dbaa372b",
+     :qn "x/y/z",
+     :old-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :new-hash
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851",
+     :changed? true}],
+   :kg.tx/id "kg-tx:2a78ced59cc2e094937d58db"},
+  :in
+  ({:qn "x/y/z", :new-body "(defn f [] 2)"}
+   {:file "src/a.clj", :line 7, :old-body "(defn f [] 1)"})},
+ :case-6
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:3055bea7f34a85c274c607dd", :a :carto/qn, :v "a.b/g"}
+    {:e "form:3055bea7f34a85c274c607dd",
+     :a :carto/content-hash,
+     :v
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26"}
+    {:from "ns:fd2265c58884a4533e71b801",
+     :relation :contains,
+     :to "form:3055bea7f34a85c274c607dd"}],
+   :resolved {:file "src/a.clj", :line 5, :old-body "(defn f [] 1)"},
+   :locations [{:file "src/a.clj", :line 5}],
+   :retracts [],
+   :intent {:qn "a.b/g", :new-body "(defn f [] 1)"},
+   :provenance
+   [{:from "form:3055bea7f34a85c274c607dd",
+     :relation :implements,
+     :to "form:3055bea7f34a85c274c607dd",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:3055bea7f34a85c274c607dd",
+     :new-form-id "form:3055bea7f34a85c274c607dd",
+     :qn "a.b/g",
+     :old-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :new-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :changed? false}],
+   :kg.tx/id "kg-tx:eb7e2935773f6c20eb3ea96f"},
+  :in
+  ({:qn "a.b/g", :new-body "(defn f [] 1)"}
+   {:file "src/a.clj", :line 5, :old-body "(defn f [] 1)"})},
+ :case-7
+ {:out
+  {:mode :indexed,
+   :adds
+   [{:e "form:31f57885784647b878ac270a", :a :carto/qn, :v "c.d/h"}
+    {:e "form:31f57885784647b878ac270a",
+     :a :carto/content-hash,
+     :v
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851"}
+    {:from "ns:7291f88cb984b2c4a23a37f9",
+     :relation :contains,
+     :to "form:31f57885784647b878ac270a"}
+    {:from "form:31f57885784647b878ac270a",
+     :relation :derived-from,
+     :to "form:e00826a3ae3d3c6611799d44"}
+    {:from "form:31f57885784647b878ac270a",
+     :relation :supersedes,
+     :to "form:e00826a3ae3d3c6611799d44"}],
+   :resolved {:file "src/a.clj", :line 1, :old-body "(defn f [] 1)"},
+   :locations [{:file "src/a.clj", :line 1}],
+   :retracts
+   [{:e "form:e00826a3ae3d3c6611799d44", :a :carto/active?, :v true}],
+   :intent {:qn "c.d/h", :new-body "(defn f [] 2)"},
+   :provenance
+   [{:from "form:31f57885784647b878ac270a",
+     :relation :implements,
+     :to "form:e00826a3ae3d3c6611799d44",
+     :source :cartography/write-form}
+    {:from "form:31f57885784647b878ac270a",
+     :relation :supersedes,
+     :to "form:e00826a3ae3d3c6611799d44",
+     :source :cartography/write-form}],
+   :kg.tx/op :kg.tx/replace-form,
+   :forms
+   [{:old-form-id "form:e00826a3ae3d3c6611799d44",
+     :new-form-id "form:31f57885784647b878ac270a",
+     :qn "c.d/h",
+     :old-hash
+     "9e1f6ad64dbca837c8327e0c0017fbc990f7c5bb923888a325f26b0bd72d5a26",
+     :new-hash
+     "3b6eebad4f6c7eb38f848eff061353ab28647e96ab56f668752e5120e8b1e851",
+     :changed? true}],
+   :kg.tx/id "kg-tx:bd5afb81d59b945e975cd283"},
+  :in
+  ({:qn "c.d/h", :new-body "(defn f [] 2)"}
+   {:file "src/a.clj", :line 1, :old-body "(defn f [] 1)"})}}

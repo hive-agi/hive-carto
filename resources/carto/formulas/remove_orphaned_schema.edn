@@ -1,0 +1,15 @@
+{:formula/id :remove-orphaned-schema
+ :formula/version 1
+ :name "remove-orphaned-schema"
+ :description "Delete a function-schema satellite whose subject resolves nowhere — a schema left dangling by a rename or a move. There is no function left for it to describe, so the only honest repair is removal; nothing can be generated from it. Addresses the satellite by POSITION, since an (m/=> subj ...) form has no qn, and re-reads the head and subject before emitting, because a stale index must never drive a deletion. Generates nothing. Refactor target: an orphan reported by the orphaned-schema detector."
+ :mechanism :defn
+ :lens #{:carto/verify-rung}
+ :modes #{:brownfield}
+ :params-schema :hive.formula/remove-orphaned-schema-params
+ :blueprint {:nses []}
+ :edges-fn :hive.formula.edges/remove-orphaned-schema
+ :rewrite-fn :hive.formula.rewrite/remove-orphaned-schema
+ :obligations #{}
+ :certify {:required-tier :structural
+           :post-tier :structural
+           :on-shortfall :needs-review}}

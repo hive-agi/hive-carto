@@ -1,0 +1,6 @@
+{:exact [:exact ["acme.core"] ["acme.core"] [true false]],
+ :literal-star [:exact ["acme.*"] ["acme.*"] [true false]],
+ :exact-miss [:exact [] [] [true false]],
+ :bare-prefix [:prefix ["acme.core" "acme.core.child"] ["acme.core" "acme.core.child"] [true false]],
+ :glob [:glob ["acme.core" "acme.core.child" "acme.other" "acme.*"] ["acme.*"] [true false]],
+ :blank [:all ["acme.core" "acme.core.child" "acme.other" "acme.*"] ["acme.core" "acme.core.child" "acme.other" "acme.*"] [true false]]}

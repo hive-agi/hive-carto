@@ -1,0 +1,6 @@
+{:at-max 86400000,
+ :capped 86400000,
+ :first 7200000,
+ :reset nil,
+ :second 14400000,
+ :third 28800000}

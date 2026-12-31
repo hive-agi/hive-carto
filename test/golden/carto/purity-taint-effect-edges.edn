@@ -1,0 +1,10 @@
+{:empty [],
+ :io-root [["acme.core/f" "clojure.core/println"]],
+ :missing-callee-ns [],
+ :missing-caller-fn [],
+ :mixed [["acme.core/f" "clojure.core/reset!"]],
+ :pure-callee-only [],
+ :state-root [["acme.core/f" "clojure.core/swap!"]],
+ :two-roots-one-caller
+ [["acme.core/f" "clojure.core/swap!"]
+  ["acme.core/f" "clojure.core/println"]]}

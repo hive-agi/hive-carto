@@ -1,0 +1,9 @@
+{:absent {:requested-scope "gamma" :entry-id nil :resolved-scope nil :neighbor nil}
+ :alpha {:requested-scope "alpha" :entry-id "a1" :resolved-scope "alpha"
+         :neighbor [{:qn "orphan" :id "orphan" :file nil :line nil :confidence 0.9 :missing-entry? true}]}
+ :beta {:requested-scope "beta" :entry-id "b1" :resolved-scope "beta"
+        :neighbor [{:qn "orphan" :id "orphan" :file nil :line nil :confidence 0.9 :missing-entry? true}]}
+ :global {:requested-scope nil :entry-id "a1" :resolved-scope "alpha"
+          :neighbor [{:qn "orphan" :id "orphan" :file nil :line nil :confidence 0.9 :missing-entry? true}]}
+ :all {:requested-scope "all" :entry-id "a1" :resolved-scope "alpha"
+       :neighbor [{:qn "orphan" :id "orphan" :file nil :line nil :confidence 0.9 :missing-entry? true}]}}

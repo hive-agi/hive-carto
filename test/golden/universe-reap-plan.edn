@@ -1,0 +1,15 @@
+{:empty-outline
+ {:keep {"/r/wt/a.clj" #{}}, :rescan ["/r/src/a.clj"], :deferred []},
+ :no-ns {:keep {"/r/x/c.txt" #{}}, :rescan [], :deferred []},
+ :shared-row
+ {:keep {"/r/wt/a.clj" #{"demo.a/f"}},
+  :rescan ["/r/src/a.clj"],
+  :deferred []},
+ :two-copies
+ {:keep
+  {"/r/wt/a.clj" #{"demo.a/g" "demo.a/f"},
+   "/r/wt2/a.clj" #{"demo.a/g" "demo.a/f"}},
+  :rescan ["/r/src/a.clj"],
+  :deferred []},
+ :unowned-ns {:keep {"/r/x/b.clj" #{}}, :rescan [], :deferred []},
+ :unreadable {:keep {}, :rescan [], :deferred ["/r/wt/a.clj"]}}

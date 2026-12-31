@@ -1,0 +1,41 @@
+{:formula/id :multi-dispatch
+ :formula/version 3
+ :name "multi-dispatch"
+ :description "Open dispatch port over a closed formula-local Malli value-object registry: defmulti on a value key (OCP), throwing defmethod stubs per variant, total dispatch via default err method, and a contract test enforcing LSP across variants. Refactor target: case/cond ladders switching on a :kind field."
+ :mechanism :defmulti
+ :lens #{:solid/ocp :solid/lsp :clojure/open-dispatch :ddd/value-object}
+ :modes #{:greenfield :brownfield}
+ :params-schema :hive.formula/multi-dispatch-params
+ :blueprint
+ {:nses
+  [{:role :value-objects :slot :schema
+    :ns "?base-ns.schema" :file "?src-dir/?base-path/schema.cljc"
+    :forms [{:gen :schema/register-all}]}
+   {:role :port :slot :multi
+    :ns "?base-ns.multi" :file "?src-dir/?base-path/multi.clj"
+    :forms [{:gen :poly/defmulti-open}]}
+   {:role :adapter :slot :methods
+    :ns "?base-ns.methods" :file "?src-dir/?base-path/methods.clj"
+    :forms [{:gen :poly/defmethod-stub :for-each :variants}]}
+   {:role :test :slot :multi-test
+    :ns "?base-ns.multi-test" :file "?test-dir/?base-path/multi_test.clj"
+    :forms [{:gen :test/multi-contract}]}]}
+ :edges-fn :hive.formula.edges/multi-dispatch
+ :obligations #{:hive.formula.law/additive-fresh-ns
+                 :hive.formula.law/preserves-total-domain}
+ :certify {:required-tier :structural
+           :post-tier :generative
+           :test-profile
+           {:required-facets #{:test/conformance
+                               :test/relation
+                               :test/contract
+                               :test/property
+                               :test/mutation
+                               :test/golden
+                               :test/lsp
+                               :test/integration}
+            :min-generative-cases 200}
+           :on-shortfall :needs-review}
+ :greenfield {:required-params [:base-ns :base-path :multi-name :dispatch-key :in-schema :out-schema :variants :value-objects]
+              :skip #{}}
+ :rewrite-fn :hive.formula.rewrite/delegate-to-multi}

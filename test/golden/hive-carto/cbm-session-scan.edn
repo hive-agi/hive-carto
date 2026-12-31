@@ -1,0 +1,18 @@
+{:empty-repo
+ {:opens 1,
+  :handle "p-1",
+  :node-count 0,
+  :labelled? true,
+  :edge-rows 0,
+  :tool-calls 31,
+  :handshakes 1,
+  :closed 1},
+ :three-functions
+ {:opens 1,
+  :handle "p-1",
+  :node-count 3,
+  :labelled? true,
+  :edge-rows 0,
+  :tool-calls 31,
+  :handshakes 1,
+  :closed 1}}
