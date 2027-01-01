@@ -2,6 +2,15 @@
 
 # hive-carto
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-carto.svg)](https://clojars.org/io.github.hive-agi/hive-carto)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-carto)](https://cljdoc.org/d/io.github.hive-agi/hive-carto/CURRENT)
+[![CI](https://github.com/hive-agi/hive-carto/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-carto/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 Code as data for Clojure, and an index of it. hive-carto scans a code base into
 a graph of forms, answers questions about that graph, and edits source one form
 at a time instead of one line at a time. It is an addon of
